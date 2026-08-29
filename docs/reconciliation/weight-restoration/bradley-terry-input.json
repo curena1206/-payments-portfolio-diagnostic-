@@ -1,0 +1,51 @@
+{
+  "model": "Jeffreys-smoothed Bradley-Terry",
+  "dimensions": [
+    { "id": "client-value", "name": "Client Value & Commercial Relevance" },
+    { "id": "governance", "name": "Governance & Operating Model" },
+    { "id": "revenue", "name": "Revenue Architecture" },
+    { "id": "multi-rail", "name": "Multi-Rail Strategy & Future Readiness" },
+    { "id": "balance-sheet", "name": "Balance Sheet Contribution" },
+    { "id": "margin-cost", "name": "Margin & Cost Structure" },
+    { "id": "growth-engine", "name": "Growth Engine Quality" }
+  ],
+  "smoothing": {
+    "description": "Add one half-win and one half-loss to every observed pair.",
+    "decisiveObservedCounts": { "winner": 1, "loser": 0 },
+    "decisiveSmoothedCounts": { "winner": 1.5, "loser": 0.5 },
+    "equivalentObservedCounts": { "first": 0.5, "second": 0.5 },
+    "equivalentSmoothedCounts": { "first": 1, "second": 1 }
+  },
+  "comparisons": [
+    { "first": "client-value", "relation": ">", "second": "governance", "source": "dominance" },
+    { "first": "client-value", "relation": ">", "second": "multi-rail", "source": "dominance" },
+    { "first": "client-value", "relation": ">", "second": "revenue", "source": "dominance" },
+    { "first": "client-value", "relation": ">", "second": "growth-engine", "source": "dominance" },
+    { "first": "client-value", "relation": ">", "second": "balance-sheet", "source": "dominance" },
+    { "first": "client-value", "relation": ">", "second": "margin-cost", "source": "dominance" },
+    { "first": "revenue", "relation": ">", "second": "multi-rail", "source": "dominance" },
+    { "first": "revenue", "relation": ">", "second": "growth-engine", "source": "dominance" },
+    { "first": "revenue", "relation": ">", "second": "balance-sheet", "source": "dominance" },
+    { "first": "revenue", "relation": ">", "second": "margin-cost", "source": "dominance" },
+    { "first": "multi-rail", "relation": ">", "second": "growth-engine", "source": "dominance" },
+    { "first": "balance-sheet", "relation": ">", "second": "growth-engine", "source": "dominance" },
+    { "first": "margin-cost", "relation": ">", "second": "growth-engine", "source": "dominance" },
+    { "first": "governance", "relation": ">", "second": "multi-rail", "source": "tradeoff" },
+    { "first": "governance", "relation": "=", "second": "revenue", "source": "tradeoff" },
+    { "first": "governance", "relation": ">", "second": "growth-engine", "source": "tradeoff" },
+    { "first": "governance", "relation": ">", "second": "balance-sheet", "source": "tradeoff" },
+    { "first": "governance", "relation": ">", "second": "margin-cost", "source": "tradeoff" },
+    { "first": "multi-rail", "relation": ">", "second": "balance-sheet", "source": "tradeoff" },
+    { "first": "multi-rail", "relation": ">", "second": "margin-cost", "source": "tradeoff" },
+    { "first": "balance-sheet", "relation": "=", "second": "margin-cost", "source": "equivalence" }
+  ],
+  "expectedDisplayWeightPercent": {
+    "client-value": 31.87,
+    "governance": 18.86,
+    "revenue": 18.86,
+    "multi-rail": 11.68,
+    "balance-sheet": 7.23,
+    "margin-cost": 7.23,
+    "growth-engine": 4.28
+  }
+}
