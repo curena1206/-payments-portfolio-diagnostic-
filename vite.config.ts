@@ -6,6 +6,11 @@ export default defineConfig({
   build: {
     outDir: "dist/pfi",
   },
+  server: {
+    proxy: {
+      "/pfi/api": "http://127.0.0.1:8765",
+    },
+  },
   plugins: [react()],
   test: {
     environment: "jsdom",

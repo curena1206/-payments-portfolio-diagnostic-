@@ -1,0 +1,550 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pfi.local/schemas/pfi-output-v0.4.0.json",
+  "title": "PFI Phase 2 Semantic Engine Output v0.4.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "engine_version",
+    "registry_version",
+    "dimension_results",
+    "composite_full_precision",
+    "published_result",
+    "classification",
+    "qes",
+    "signals",
+    "qer_evaluations",
+    "active_es4",
+    "examination_agenda"
+  ],
+  "properties": {
+    "engine_version": {
+      "const": "0.4.0"
+    },
+    "registry_version": {
+      "type": "string"
+    },
+    "dimension_results": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "CPV",
+        "GMC",
+        "RM",
+        "PFSR",
+        "PEAR",
+        "BSLE",
+        "MCE",
+        "CG"
+      ],
+      "properties": {
+        "CPV": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "GMC": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "RM": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "PFSR": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "PEAR": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "BSLE": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "MCE": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "CG": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "composite_full_precision": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "published_result": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "classification": {
+      "enum": [
+        "Reactive",
+        "Developing",
+        "Established",
+        "Disciplined",
+        "Strategic"
+      ]
+    },
+    "qes": {
+      "type": "array",
+      "minItems": 43,
+      "maxItems": 43,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "construct_id",
+          "dimension_code",
+          "response_state",
+          "level",
+          "path",
+          "anchor_text",
+          "inference_boundary"
+        ],
+        "properties": {
+          "construct_id": {
+            "enum": [
+              "CP1",
+              "CP2",
+              "CP3",
+              "CP4",
+              "CP5",
+              "CP6",
+              "GM1",
+              "GM2",
+              "GM3",
+              "GM4",
+              "GM5",
+              "RM1",
+              "RM2",
+              "RM3",
+              "RM4",
+              "RM5",
+              "RM6",
+              "NS1",
+              "NS2",
+              "NS3",
+              "PE1",
+              "PE2",
+              "PE3",
+              "PE4",
+              "PE5",
+              "PE6",
+              "PE7",
+              "BL1",
+              "BL2",
+              "BL3",
+              "BL4",
+              "BL5",
+              "MC1",
+              "MC2",
+              "MC3",
+              "MC4",
+              "MC5",
+              "CG1",
+              "CG2",
+              "CG3",
+              "CG4",
+              "CG5",
+              "CG6"
+            ]
+          },
+          "dimension_code": {
+            "enum": [
+              "CPV",
+              "GMC",
+              "RM",
+              "PFSR",
+              "PEAR",
+              "BSLE",
+              "MCE",
+              "CG"
+            ]
+          },
+          "response_state": {
+            "enum": [
+              "numeric",
+              "structural_na"
+            ]
+          },
+          "level": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 5
+          },
+          "path": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "capability",
+              "intentional_choice",
+              null
+            ]
+          },
+          "anchor_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "inference_boundary": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source",
+          "construct_id",
+          "level"
+        ],
+        "properties": {
+          "source": {
+            "enum": [
+              "ES-1S",
+              "ES-1U"
+            ]
+          },
+          "construct_id": {
+            "enum": [
+              "CP1",
+              "CP2",
+              "CP3",
+              "CP4",
+              "CP5",
+              "CP6",
+              "GM1",
+              "GM2",
+              "GM3",
+              "GM4",
+              "GM5",
+              "RM1",
+              "RM2",
+              "RM3",
+              "RM4",
+              "RM5",
+              "RM6",
+              "NS1",
+              "NS2",
+              "NS3",
+              "PE1",
+              "PE2",
+              "PE3",
+              "PE4",
+              "PE5",
+              "PE6",
+              "PE7",
+              "BL1",
+              "BL2",
+              "BL3",
+              "BL4",
+              "BL5",
+              "MC1",
+              "MC2",
+              "MC3",
+              "MC4",
+              "MC5",
+              "CG1",
+              "CG2",
+              "CG3",
+              "CG4",
+              "CG5",
+              "CG6"
+            ]
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    },
+    "qer_evaluations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "relationship_id",
+          "relationship_state",
+          "routeable_disconnect"
+        ],
+        "properties": {
+          "relationship_id": {
+            "enum": [
+              "CRR43-01",
+              "CRR43-02",
+              "CRR43-03",
+              "CRR43-04",
+              "CRR43-05",
+              "CRR43-06",
+              "CRR43-07",
+              "CRR43-08",
+              "CRR43-09",
+              "CRR43-10",
+              "CRR43-11",
+              "CRR43-12",
+              "CRR43-13",
+              "CRR43-14",
+              "CRR43-15",
+              "CRR43-16",
+              "CRR43-17",
+              "CRR43-18",
+              "CRR43-19",
+              "CRR43-20",
+              "CRR43-21",
+              "CRR43-22",
+              "CRR43-23"
+            ]
+          },
+          "relationship_state": {
+            "enum": [
+              "Disconnect",
+              "Alignment",
+              "None",
+              "Terminated"
+            ]
+          },
+          "routeable_disconnect": {
+            "type": "boolean"
+          },
+          "parent_state": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "constituent_index": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "authorized_relational_object": {
+            "type": "string"
+          },
+          "inference_boundary": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "terminated_by": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "CP1",
+                "CP2",
+                "CP3",
+                "CP4",
+                "CP5",
+                "CP6",
+                "GM1",
+                "GM2",
+                "GM3",
+                "GM4",
+                "GM5",
+                "RM1",
+                "RM2",
+                "RM3",
+                "RM4",
+                "RM5",
+                "RM6",
+                "NS1",
+                "NS2",
+                "NS3",
+                "PE1",
+                "PE2",
+                "PE3",
+                "PE4",
+                "PE5",
+                "PE6",
+                "PE7",
+                "BL1",
+                "BL2",
+                "BL3",
+                "BL4",
+                "BL5",
+                "MC1",
+                "MC2",
+                "MC3",
+                "MC4",
+                "MC5",
+                "CG1",
+                "CG2",
+                "CG3",
+                "CG4",
+                "CG5",
+                "CG6"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "active_es4": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "pattern": "^E4-[0-9]{2}$"
+      }
+    },
+    "examination_agenda": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "topic_id",
+          "topic_name",
+          "md_id",
+          "md_label",
+          "unresolved_determination",
+          "boundary_ceiling",
+          "provenance"
+        ],
+        "properties": {
+          "topic_id": {
+            "pattern": "^ET43-[0-9]{2}$"
+          },
+          "topic_name": {
+            "type": "string"
+          },
+          "md_id": {
+            "pattern": "^MD43-[0-9]{3}$"
+          },
+          "md_label": {
+            "type": "string"
+          },
+          "unresolved_determination": {
+            "type": "string"
+          },
+          "boundary_ceiling": {
+            "type": "string"
+          },
+          "provenance": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "source_family",
+                "source_id",
+                "route_id"
+              ],
+              "properties": {
+                "source_family": {
+                  "enum": [
+                    "ES-1S",
+                    "ES-1U",
+                    "ES-2",
+                    "ES-4"
+                  ]
+                },
+                "source_id": {
+                  "type": "string"
+                },
+                "route_id": {
+                  "type": "string"
+                },
+                "level": {
+                  "type": "integer"
+                },
+                "relationship_state": {
+                  "type": "string"
+                },
+                "parent_state": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "constituent_index": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "constructs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "CP1",
+                      "CP2",
+                      "CP3",
+                      "CP4",
+                      "CP5",
+                      "CP6",
+                      "GM1",
+                      "GM2",
+                      "GM3",
+                      "GM4",
+                      "GM5",
+                      "RM1",
+                      "RM2",
+                      "RM3",
+                      "RM4",
+                      "RM5",
+                      "RM6",
+                      "NS1",
+                      "NS2",
+                      "NS3",
+                      "PE1",
+                      "PE2",
+                      "PE3",
+                      "PE4",
+                      "PE5",
+                      "PE6",
+                      "PE7",
+                      "BL1",
+                      "BL2",
+                      "BL3",
+                      "BL4",
+                      "BL5",
+                      "MC1",
+                      "MC2",
+                      "MC3",
+                      "MC4",
+                      "MC5",
+                      "CG1",
+                      "CG2",
+                      "CG3",
+                      "CG4",
+                      "CG5",
+                      "CG6"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

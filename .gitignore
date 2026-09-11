@@ -1,5 +1,12 @@
 node_modules/
 dist/
 coverage/
+.venv/
+data/
+playwright-report/
+test-results/
+*.sqlite3
+__pycache__/
+*.pyc
 *.tsbuildinfo
 .DS_Store

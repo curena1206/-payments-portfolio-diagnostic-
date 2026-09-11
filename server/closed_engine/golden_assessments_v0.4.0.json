@@ -1,0 +1,369 @@
+{
+  "version": "0.4.0",
+  "fixtures": [
+    {
+      "id": "G01_ALL_LEVEL5",
+      "request": {
+        "responses": {
+          "CP1": 5,
+          "CP2": 5,
+          "CP3": 5,
+          "CP4": 5,
+          "CP5": 5,
+          "CP6": 5,
+          "GM1": 5,
+          "GM2": 5,
+          "GM3": 5,
+          "GM4": 5,
+          "GM5": 5,
+          "RM1": 5,
+          "RM2": 5,
+          "RM3": 5,
+          "RM4": 5,
+          "RM5": 5,
+          "RM6": 5,
+          "NS1": 5,
+          "NS2": 5,
+          "NS3": 5,
+          "PE1": 5,
+          "PE2": 5,
+          "PE3": 5,
+          "PE4": 5,
+          "PE5": 5,
+          "PE6": 5,
+          "PE7": 5,
+          "BL1": 5,
+          "BL2": 5,
+          "BL3": 5,
+          "BL4": 5,
+          "BL5": 5,
+          "MC1": 5,
+          "MC2": 5,
+          "MC3": 5,
+          "MC4": 5,
+          "MC5": 5,
+          "CG1": 5,
+          "CG2": 5,
+          "CG3": 5,
+          "CG4": 5,
+          "CG5": 5,
+          "CG6": 5
+        }
+      },
+      "expect": {
+        "published_result": 100,
+        "classification": "Strategic",
+        "active_es4": [],
+        "agenda_md_ids": []
+      }
+    },
+    {
+      "id": "G02_ALL_L2_REVENUE",
+      "request": {
+        "responses": {
+          "CP1": 5,
+          "CP2": 5,
+          "CP3": 5,
+          "CP4": 5,
+          "CP5": 5,
+          "CP6": 5,
+          "GM1": 5,
+          "GM2": 5,
+          "GM3": 5,
+          "GM4": 5,
+          "GM5": 5,
+          "RM1": 2,
+          "RM2": 2,
+          "RM3": 2,
+          "RM4": 2,
+          "RM5": 2,
+          "RM6": 2,
+          "NS1": 5,
+          "NS2": 5,
+          "NS3": 5,
+          "PE1": 5,
+          "PE2": 5,
+          "PE3": 5,
+          "PE4": 5,
+          "PE5": 5,
+          "PE6": 5,
+          "PE7": 5,
+          "BL1": 5,
+          "BL2": 5,
+          "BL3": 5,
+          "BL4": 5,
+          "BL5": 5,
+          "MC1": 5,
+          "MC2": 5,
+          "MC3": 5,
+          "MC4": 5,
+          "MC5": 5,
+          "CG1": 5,
+          "CG2": 5,
+          "CG3": 5,
+          "CG4": 5,
+          "CG5": 5,
+          "CG6": 5
+        }
+      },
+      "expect": {
+        "active_es4": [
+          "E4-04",
+          "E4-05"
+        ],
+        "agenda_md_ids": [
+          "MD43-018",
+          "MD43-020"
+        ]
+      }
+    },
+    {
+      "id": "G03_E407",
+      "request": {
+        "responses": {
+          "CP1": 5,
+          "CP2": 5,
+          "CP3": 5,
+          "CP4": 5,
+          "CP5": 5,
+          "CP6": 5,
+          "GM1": 5,
+          "GM2": 2,
+          "GM3": 5,
+          "GM4": 5,
+          "GM5": 5,
+          "RM1": 5,
+          "RM2": 5,
+          "RM3": 5,
+          "RM4": 5,
+          "RM5": 5,
+          "RM6": 5,
+          "NS1": 5,
+          "NS2": 5,
+          "NS3": 5,
+          "PE1": 5,
+          "PE2": 5,
+          "PE3": 5,
+          "PE4": 2,
+          "PE5": 5,
+          "PE6": 5,
+          "PE7": 2,
+          "BL1": 5,
+          "BL2": 5,
+          "BL3": 5,
+          "BL4": 5,
+          "BL5": 5,
+          "MC1": 5,
+          "MC2": 5,
+          "MC3": 5,
+          "MC4": 5,
+          "MC5": 5,
+          "CG1": 5,
+          "CG2": 5,
+          "CG3": 5,
+          "CG4": 5,
+          "CG5": 5,
+          "CG6": 5
+        }
+      },
+      "expect": {
+        "active_es4": [
+          "E4-07"
+        ],
+        "agenda_md_ids": [
+          "MD43-036"
+        ]
+      }
+    },
+    {
+      "id": "G04_NS3_IC",
+      "request": {
+        "responses": {
+          "CP1": 5,
+          "CP2": 5,
+          "CP3": 5,
+          "CP4": 5,
+          "CP5": 5,
+          "CP6": 5,
+          "GM1": 5,
+          "GM2": 5,
+          "GM3": 5,
+          "GM4": 5,
+          "GM5": 5,
+          "RM1": 5,
+          "RM2": 5,
+          "RM3": 5,
+          "RM4": 5,
+          "RM5": 5,
+          "RM6": 5,
+          "NS1": 5,
+          "NS2": 5,
+          "NS3": {
+            "state": "numeric",
+            "level": 5,
+            "path": "intentional_choice"
+          },
+          "PE1": 5,
+          "PE2": 5,
+          "PE3": 5,
+          "PE4": 5,
+          "PE5": 5,
+          "PE6": 5,
+          "PE7": 5,
+          "BL1": 5,
+          "BL2": 5,
+          "BL3": 5,
+          "BL4": 5,
+          "BL5": 5,
+          "MC1": 5,
+          "MC2": 5,
+          "MC3": 5,
+          "MC4": 5,
+          "MC5": 5,
+          "CG1": 5,
+          "CG2": 5,
+          "CG3": 5,
+          "CG4": 5,
+          "CG5": 5,
+          "CG6": 5
+        }
+      },
+      "expect": {
+        "published_result": 100,
+        "active_es4": [],
+        "agenda_md_ids": [],
+        "signal_construct_absent": "NS3"
+      }
+    },
+    {
+      "id": "G05_BALANCE_STRUCTURAL_NA",
+      "request": {
+        "responses": {
+          "CP1": 5,
+          "CP2": 5,
+          "CP3": 5,
+          "CP4": 5,
+          "CP5": 5,
+          "CP6": 5,
+          "GM1": 5,
+          "GM2": 5,
+          "GM3": 5,
+          "GM4": 5,
+          "GM5": 5,
+          "RM1": 5,
+          "RM2": 5,
+          "RM3": 5,
+          "RM4": 5,
+          "RM5": 5,
+          "RM6": 5,
+          "NS1": 5,
+          "NS2": 5,
+          "NS3": 5,
+          "PE1": 5,
+          "PE2": 5,
+          "PE3": 5,
+          "PE4": 5,
+          "PE5": 5,
+          "PE6": 5,
+          "PE7": 5,
+          "BL1": {
+            "state": "structural_na"
+          },
+          "BL2": {
+            "state": "structural_na"
+          },
+          "BL3": 5,
+          "BL4": 5,
+          "BL5": 5,
+          "MC1": 5,
+          "MC2": 5,
+          "MC3": 5,
+          "MC4": 5,
+          "MC5": 5,
+          "CG1": 5,
+          "CG2": 5,
+          "CG3": 5,
+          "CG4": 5,
+          "CG5": 5,
+          "CG6": 5
+        },
+        "relationship_states": {
+          "CRR43-12": "Disconnect"
+        }
+      },
+      "expect": {
+        "published_result": 100,
+        "agenda_md_ids": [],
+        "qer_state": "Terminated"
+      }
+    },
+    {
+      "id": "G06_DENSE_ZERO",
+      "request": {
+        "responses": {
+          "CP1": 0,
+          "CP2": 0,
+          "CP3": 0,
+          "CP4": 0,
+          "CP5": 0,
+          "CP6": 0,
+          "GM1": 0,
+          "GM2": 0,
+          "GM3": 0,
+          "GM4": 0,
+          "GM5": 0,
+          "RM1": 0,
+          "RM2": 0,
+          "RM3": 0,
+          "RM4": 0,
+          "RM5": 0,
+          "RM6": 0,
+          "NS1": 0,
+          "NS2": 0,
+          "NS3": 0,
+          "PE1": 0,
+          "PE2": 0,
+          "PE3": 0,
+          "PE4": 0,
+          "PE5": 0,
+          "PE6": 0,
+          "PE7": 0,
+          "BL1": 0,
+          "BL2": 0,
+          "BL3": 0,
+          "BL4": 0,
+          "BL5": 0,
+          "MC1": 0,
+          "MC2": 0,
+          "MC3": 0,
+          "MC4": 0,
+          "MC5": 0,
+          "CG1": 0,
+          "CG2": 0,
+          "CG3": 0,
+          "CG4": 0,
+          "CG5": 0,
+          "CG6": 0
+        },
+        "relationship_states": {
+          "CRR43-02": "Disconnect",
+          "CRR43-05": "Disconnect",
+          "CRR43-08": "Disconnect",
+          "CRR43-11": "Disconnect",
+          "CRR43-21": "Disconnect"
+        }
+      },
+      "expect": {
+        "published_result": 0,
+        "classification": "Reactive",
+        "agenda_min_count": 20,
+        "forbidden_agenda_fields": [
+          "priority",
+          "severity",
+          "rank",
+          "confidence"
+        ]
+      }
+    }
+  ]
+}

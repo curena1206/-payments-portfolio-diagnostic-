@@ -1,0 +1,81 @@
+{
+  "package": "PFI Phase 2 Engine",
+  "version": "0.4.0",
+  "files": [
+    {
+      "path": "GOVERNING_CONFLICT_AL2_RM.md",
+      "sha256": "638890038d258ed460c562e1b9be7a8390844026cb825602971e7e867795d38e",
+      "bytes": 1478
+    },
+    {
+      "path": "PHASE2_BUILD_RECORD.md",
+      "sha256": "54659b95423d5b551e90b96d635202b267662df1ff1b346f326a60212d2295a9",
+      "bytes": 3245
+    },
+    {
+      "path": "README.md",
+      "sha256": "7d26c130b0b07c88458be40b6e161549a46247d3937e4a019fe2507507d159ca",
+      "bytes": 1796
+    },
+    {
+      "path": "TEST_RUN_v0.4.0.txt",
+      "sha256": "ee2b484e25c1bdb981b4aa8679474bbc881fc60ea133c20bfd5dc6d97cdcbd4f",
+      "bytes": 174
+    },
+    {
+      "path": "examples/run_example.py",
+      "sha256": "c87a1d3c482ebdd16c183eed8fc6c743be1bc1056ed06499eafa91d3aef31c57",
+      "bytes": 365
+    },
+    {
+      "path": "golden_assessments_v0.4.0.json",
+      "sha256": "6706c556d9ff8ce343a25d455c1a86933ad9fbd240c4d3eaa0ca1f9cc8e06dcf",
+      "bytes": 7339
+    },
+    {
+      "path": "pfi_assessment_request_schema_v0.4.0.json",
+      "sha256": "aacfc23d232423bd10b50963c7f26a52c37a7a63df5cc4c6d5c154e7729718d3",
+      "bytes": 158980
+    },
+    {
+      "path": "pfi_engine/__init__.py",
+      "sha256": "876d46c5a868c26f189b362f8501bc4276258996176a42adb5850c79ef799904",
+      "bytes": 62
+    },
+    {
+      "path": "pfi_engine/__pycache__/__init__.cpython-313.pyc",
+      "sha256": "093c1fba08aa74a6d876bc1efbdcff0ca49d5febfc6396679a8ba82f31131828",
+      "bytes": 251
+    },
+    {
+      "path": "pfi_engine/__pycache__/engine.cpython-313.pyc",
+      "sha256": "a6f84c21b8ce912e3973c26b04f9a1bed01de6bfcd871850fc4b2afd5b86c949",
+      "bytes": 30385
+    },
+    {
+      "path": "pfi_engine/engine.py",
+      "sha256": "3468311600ec2606ad51b547f4d52b0a2bcf92114c96a2f33eda992cdee601c9",
+      "bytes": 20721
+    },
+    {
+      "path": "pfi_output_schema_v0.4.0.json",
+      "sha256": "f1950838d1e89218cd10baab0491c30d909d9cb99d5c64ead9e4f90c47ba23b7",
+      "bytes": 12441
+    },
+    {
+      "path": "pfi_registry_v1.1.1.json",
+      "sha256": "3df9f1bb3e59b5863a295939cb4356eafa829c9b32bd95bc8900274a2b4caa56",
+      "bytes": 267938
+    },
+    {
+      "path": "tests/__pycache__/test_engine.cpython-313.pyc",
+      "sha256": "a2583056a9e4f3739e26feb87b8652457fdc61608de7aa1bd9dc8b4561b240c6",
+      "bytes": 56013
+    },
+    {
+      "path": "tests/test_engine.py",
+      "sha256": "e23c67156ae911bbb193449ee57e46d007c850275aa7df2de80de00087215ea5",
+      "bytes": 21722
+    }
+  ]
+}

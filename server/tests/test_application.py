@@ -1,0 +1,157 @@
+from __future__ import annotations
+
+from http.client import HTTPConnection
+import json
+from pathlib import Path
+import tempfile
+import threading
+import unittest
+
+from server.app import PFIApplication, PFIServer
+from server.report import extract_pdf_text, generate_report
+
+
+class ApiHarness:
+    def __init__(self, root: Path):
+        static = root / "static"
+        static.mkdir(parents=True, exist_ok=True)
+        (static / "index.html").write_text("<!doctype html><title>PFI</title>")
+        self.app = PFIApplication(database_path=root / "pfi.sqlite3", static_root=static, secret="test-secret-that-is-longer-than-thirty-two-bytes", dev=True)
+        self.server = PFIServer(("127.0.0.1", 0), self.app)
+        self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
+        self.thread.start()
+        self.cookie = ""
+        self.csrf = ""
+
+    def close(self):
+        self.server.shutdown(); self.server.server_close(); self.thread.join(timeout=2)
+
+    def request(self, method: str, path: str, body=None, *, csrf=True):
+        connection = HTTPConnection("127.0.0.1", self.server.server_port, timeout=5)
+        headers = {}
+        encoded = None
+        if body is not None:
+            encoded = json.dumps(body)
+            headers["Content-Type"] = "application/json"
+        if self.cookie: headers["Cookie"] = self.cookie
+        if csrf and self.csrf: headers["X-PFI-CSRF"] = self.csrf
+        connection.request(method, path, body=encoded, headers=headers)
+        response = connection.getresponse(); payload = response.read(); response_headers = dict(response.getheaders()); connection.close()
+        if response_headers.get("Set-Cookie"): self.cookie = response_headers["Set-Cookie"].split(";", 1)[0]
+        content_type = response_headers.get("Content-Type", "")
+        value = json.loads(payload) if "json" in content_type else payload
+        return response.status, value, response_headers
+
+    def session(self):
+        status, value, _ = self.request("GET", "/pfi/api/session")
+        assert status == 200
+        self.csrf = value["csrfToken"]
+        return value
+
+    def create(self):
+        status, value, _ = self.request("POST", "/pfi/api/assessments", {})
+        assert status == 201
+        return value
+
+    def save_all(self, assessment, responses):
+        current = assessment
+        for construct_id, raw in responses.items():
+            response = raw if isinstance(raw, dict) else {"state": "numeric", "level": raw}
+            status, current, _ = self.request("PUT", f"/pfi/api/assessments/{assessment['id']}/responses/{construct_id}", {"response": response, "version": current["version"]})
+            assert status == 200, current
+        return current
+
+
+class ProductionApplicationTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.h = ApiHarness(Path(self.temp.name))
+        self.fixture = json.loads(Path("server/data/qa_fixture_responses.json").read_text())
+        self.h.session()
+
+    def tearDown(self):
+        self.h.close(); self.temp.cleanup()
+
+    def test_questionnaire_contract_is_exact_43_by_8(self):
+        status, value, _ = self.h.request("GET", "/pfi/api/questionnaire")
+        self.assertEqual(status, 200); self.assertEqual(len(value["questions"]), 43); self.assertEqual(len(value["dimensions"]), 8)
+        self.assertEqual([q["construct_id"] for q in value["questions"]], list(self.h.app.engine.constructs))
+
+    def test_full_pipeline_persists_and_reuses_one_canonical_result(self):
+        draft = self.h.save_all(self.h.create(), self.fixture)
+        status, result, _ = self.h.request("POST", f"/pfi/api/assessments/{draft['id']}/submit", {"version": draft["version"]})
+        self.assertEqual(status, 200); self.assertEqual(result["published_result"], 65); self.assertEqual(result["classification"], "Established")
+        self.assertEqual(len(result["dimension_results"]), 8); self.assertEqual(len(result["published_dimension_results"]), 8); self.assertEqual(len(result["signals"]), 2); self.assertEqual(len(result["examination_agenda"]), 7)
+        status, stored, _ = self.h.request("GET", f"/pfi/api/results/{draft['id']}")
+        self.assertEqual(status, 200); self.assertEqual(stored, result)
+        status, pdf, headers = self.h.request("GET", f"/pfi/api/results/{draft['id']}/report.pdf")
+        self.assertEqual(status, 200); self.assertEqual(headers["Content-Type"], "application/pdf")
+        text = extract_pdf_text(pdf)
+        self.assertIn(str(result["published_result"]), text); self.assertIn(result["classification"], text)
+        for dimension in self.h.app.dimensions:
+            self.assertIn(dimension["name"], text); self.assertIn(str(result["published_dimension_results"][dimension["code"]]), text)
+        for signal in result["signals"]: self.assertIn(f"{signal['source']}:{signal['construct_id']}", text)
+        for item in result["examination_agenda"]:
+            self.assertIn(item["md_id"], text)
+            for provenance in item["provenance"]: self.assertIn(provenance["source_id"], text)
+
+    def test_changed_response_changes_real_engine_output(self):
+        first = self.h.save_all(self.h.create(), self.fixture)
+        _, result_a, _ = self.h.request("POST", f"/pfi/api/assessments/{first['id']}/submit", {"version": first["version"]})
+        changed = dict(self.fixture); changed["CP1"] = 5
+        second = self.h.save_all(self.h.create(), changed)
+        _, result_b, _ = self.h.request("POST", f"/pfi/api/assessments/{second['id']}/submit", {"version": second["version"]})
+        self.assertNotEqual(result_a["composite_full_precision"], result_b["composite_full_precision"])
+        self.assertNotEqual(result_a["dimension_results"]["CPV"], result_b["dimension_results"]["CPV"])
+
+    def test_incomplete_malformed_and_invalid_ids_fail_safely(self):
+        draft = self.h.create()
+        status, _, _ = self.h.request("POST", f"/pfi/api/assessments/{draft['id']}/submit", {"version": draft["version"]})
+        self.assertEqual(status, 400)
+        status, _, _ = self.h.request("PUT", f"/pfi/api/assessments/{draft['id']}/responses/CP1", {"response": {"state": "numeric", "level": 8}, "version": draft["version"]})
+        self.assertEqual(status, 400)
+        status, _, _ = self.h.request("GET", "/pfi/api/results/not-a-real-assessment")
+        self.assertEqual(status, 404)
+
+    def test_structural_na_is_bounded_to_bl1_bl2(self):
+        draft = self.h.create()
+        for construct_id in ("BL1", "BL2"):
+            status, draft, _ = self.h.request("PUT", f"/pfi/api/assessments/{draft['id']}/responses/{construct_id}", {"response": {"state": "structural_na"}, "version": draft["version"]})
+            self.assertEqual(status, 200)
+        status, _, _ = self.h.request("PUT", f"/pfi/api/assessments/{draft['id']}/responses/BL3", {"response": {"state": "structural_na"}, "version": draft["version"]})
+        self.assertEqual(status, 400)
+
+    def test_intentional_choice_is_bounded_to_ns1_ns2_ns3(self):
+        draft = self.h.create()
+        for construct_id in ("NS1", "NS2", "NS3"):
+            status, draft, _ = self.h.request("PUT", f"/pfi/api/assessments/{draft['id']}/responses/{construct_id}", {"response": {"state": "numeric", "level": 3, "path": "intentional_choice"}, "version": draft["version"]})
+            self.assertEqual(status, 200)
+        status, _, _ = self.h.request("PUT", f"/pfi/api/assessments/{draft['id']}/responses/CP1", {"response": {"state": "numeric", "level": 3, "path": "intentional_choice"}, "version": draft["version"]})
+        self.assertEqual(status, 400)
+        status, _, _ = self.h.request("PUT", f"/pfi/api/assessments/{draft['id']}/responses/NS1", {"response": {"state": "numeric", "level": 2, "path": "intentional_choice"}, "version": draft["version"]})
+        self.assertEqual(status, 400)
+
+    def test_session_ownership_and_csrf_are_enforced(self):
+        draft = self.h.create()
+        status, _, _ = self.h.request("PUT", f"/pfi/api/assessments/{draft['id']}/responses/CP1", {"response": {"state": "numeric", "level": 2}, "version": draft["version"]}, csrf=False)
+        self.assertEqual(status, 403)
+        other = ApiHarness(Path(self.temp.name)); other.session()
+        try:
+            status, _, _ = other.request("GET", f"/pfi/api/assessments/{draft['id']}")
+            self.assertEqual(status, 404)
+        finally: other.close()
+
+    def test_dense_agenda_pdf_never_drops_qualified_items_or_provenance(self):
+        raw = self.h.app.engine.evaluate_request({"responses": {construct_id: 0 for construct_id in self.h.app.engine.constructs}})
+        result = self.h.app.canonical_result("dense-test", raw, "2026-09-10T00:00:00+00:00")
+        pdf = generate_report(result, self.h.app.dimensions, "dense-test", "2026-09-10T00:00:00+00:00")
+        text = extract_pdf_text(pdf)
+        self.assertGreater(len(result["examination_agenda"]), 7)
+        for item in result["examination_agenda"]:
+            self.assertIn(item["md_id"], text)
+            for source in item["provenance"]: self.assertIn(source["source_id"], text)
+        for signal in result["signals"]: self.assertIn(f"{signal['source']}:{signal['construct_id']}", text)
+
+
+if __name__ == "__main__":
+    unittest.main()

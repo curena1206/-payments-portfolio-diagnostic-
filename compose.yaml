@@ -1,0 +1,12 @@
+services:
+  pfi:
+    build: .
+    ports:
+      - "8765:8765"
+    environment:
+      PFI_SESSION_SECRET: ${PFI_SESSION_SECRET:?Set PFI_SESSION_SECRET}
+    volumes:
+      - pfi-data:/app/data
+    restart: unless-stopped
+volumes:
+  pfi-data:

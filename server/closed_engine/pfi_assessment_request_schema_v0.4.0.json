@@ -1,0 +1,5616 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pfi.local/schemas/pfi-assessment-request-v0.4.0.json",
+  "title": "PFI Phase 2 Assessment Request v0.4.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "responses"
+  ],
+  "properties": {
+    "responses": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "CP1",
+        "CP2",
+        "CP3",
+        "CP4",
+        "CP5",
+        "CP6",
+        "GM1",
+        "GM2",
+        "GM3",
+        "GM4",
+        "GM5",
+        "RM1",
+        "RM2",
+        "RM3",
+        "RM4",
+        "RM5",
+        "RM6",
+        "NS1",
+        "NS2",
+        "NS3",
+        "PE1",
+        "PE2",
+        "PE3",
+        "PE4",
+        "PE5",
+        "PE6",
+        "PE7",
+        "BL1",
+        "BL2",
+        "BL3",
+        "BL4",
+        "BL5",
+        "MC1",
+        "MC2",
+        "MC3",
+        "MC4",
+        "MC5",
+        "CG1",
+        "CG2",
+        "CG3",
+        "CG4",
+        "CG5",
+        "CG6"
+      ],
+      "properties": {
+        "CP1": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CP2": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CP3": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CP4": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CP5": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CP6": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "GM1": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "GM2": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "GM3": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "GM4": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "GM5": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "RM1": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "RM2": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "RM3": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "RM4": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "RM5": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "RM6": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "NS1": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                },
+                "path": {
+                  "enum": [
+                    "capability",
+                    "intentional_choice"
+                  ]
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "path": {
+                        "const": "intentional_choice"
+                      }
+                    },
+                    "required": [
+                      "path"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "level": {
+                        "minimum": 3,
+                        "maximum": 5
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "NS2": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                },
+                "path": {
+                  "enum": [
+                    "capability",
+                    "intentional_choice"
+                  ]
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "path": {
+                        "const": "intentional_choice"
+                      }
+                    },
+                    "required": [
+                      "path"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "level": {
+                        "minimum": 3,
+                        "maximum": 5
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "NS3": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                },
+                "path": {
+                  "enum": [
+                    "capability",
+                    "intentional_choice"
+                  ]
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "path": {
+                        "const": "intentional_choice"
+                      }
+                    },
+                    "required": [
+                      "path"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "level": {
+                        "minimum": 3,
+                        "maximum": 5
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "PE1": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "PE2": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "PE3": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "PE4": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "PE5": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "PE6": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "PE7": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "BL1": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "const": "structural_na"
+                }
+              }
+            }
+          ]
+        },
+        "BL2": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "const": "structural_na"
+                }
+              }
+            }
+          ]
+        },
+        "BL3": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "BL4": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "BL5": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "MC1": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "MC2": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "MC3": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "MC4": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "MC5": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CG1": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CG2": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CG3": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CG4": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CG5": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        },
+        "CG6": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "level"
+              ],
+              "properties": {
+                "state": {
+                  "const": "numeric"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "relationship_states": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "CRR43-01": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-02": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-03": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-04": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-05": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-06": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-07": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-08": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-09": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-10": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-11": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-12": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-13": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-14": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-15": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-16": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-17": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-18": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-19": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-20": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-21": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-22": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "CRR43-23": {
+          "oneOf": [
+            {
+              "enum": [
+                "Disconnect",
+                "Alignment",
+                "none"
+              ]
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "oneOf": [
+                  {
+                    "enum": [
+                      "Disconnect",
+                      "Alignment",
+                      "none"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "state"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Disconnect"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Disconnect"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "contains": {
+                    "oneOf": [
+                      {
+                        "const": "Alignment"
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "const": "Alignment"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state"
+              ],
+              "properties": {
+                "state": {
+                  "enum": [
+                    "Disconnect",
+                    "Alignment",
+                    "none"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "constituents"
+              ],
+              "properties": {
+                "state": {
+                  "const": "Mixed"
+                },
+                "constituents": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "Disconnect",
+                          "Alignment",
+                          "none"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "state"
+                        ],
+                        "properties": {
+                          "state": {
+                            "enum": [
+                              "Disconnect",
+                              "Alignment",
+                              "none"
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "allOf": [
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Disconnect"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Disconnect"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "contains": {
+                        "oneOf": [
+                          {
+                            "const": "Alignment"
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "state"
+                            ],
+                            "properties": {
+                              "state": {
+                                "const": "Alignment"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
