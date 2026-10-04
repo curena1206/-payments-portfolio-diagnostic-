@@ -1,20 +1,19 @@
 import { Link } from "react-router-dom";
-
-const dimensions = [
-  "Client & Proposition Value", "Governance & Management Control", "Revenue & Monetization",
-  "Payment Portfolio & Strategic Readiness", "Payment Execution, Access & Resilience",
-  "Balance Sheet & Liquidity Economics", "Margin & Cost Economics", "Commercialization & Growth",
-];
+import { FrozenFooter } from "../components";
 
 export function HomePage() {
-  return <>
-    <section className="home-hero">
-      <div><p className="eyebrow">Payments Franchise Index</p><h1>Payments growth can hide as much as it reveals.</h1><p className="lede">A structured assessment for examining the evidence behind a payments franchise—across client value, management control, economics, portfolio choices, execution and growth.</p><div className="actions"><Link className="button primary" to="/assessment">Begin assessment</Link><a className="button secondary" href="#how-it-works">How it works</a></div></div>
-      <aside className="hero-card"><p className="eyebrow">The assessment</p><strong>43</strong><span>governed evidence questions</span><strong>8</strong><span>connected franchise dimensions</span><strong>1</strong><span>examination agenda</span></aside>
-    </section>
-    <section className="section split"><div><p className="eyebrow">Why PFI</p><h2>A portfolio view, not a product scorecard.</h2></div><div><p>Payments performance is shaped by connected choices: who the franchise serves, how value is created, what the operating model can sustain, and where economics truly accrue.</p><p>PFI brings those choices into one evidence-led view. It does not diagnose root causes or prescribe action.</p></div></section>
-    <section className="section"><p className="eyebrow">Eight dimensions</p><h2>The full franchise in view.</h2><div className="dimension-list">{dimensions.map((name, index) => <div key={name}><span>{String(index + 1).padStart(2, "0")}</span><h3>{name}</h3></div>)}</div></section>
-    <section className="section process" id="how-it-works"><p className="eyebrow">How it works</p><h2>From evidence to examination.</h2><ol><li><span>01</span><h3>Assessment</h3><p>Select the statement that best reflects current, supportable evidence.</p></li><li><span>02</span><h3>Portfolio view</h3><p>See one composite and the complete eight-dimension profile.</p></li><li><span>03</span><h3>Examination</h3><p>Explore signals, response evidence and unresolved determinations.</p></li><li><span>04</span><h3>Detailed report</h3><p>Carry the same canonical result into a portable PDF.</p></li></ol></section>
-    <section className="section final-cta"><p className="eyebrow">Begin when ready</p><h2>Build an evidence-based view of the franchise.</h2><p>Your progress is saved automatically in this browser session.</p><Link className="button primary" to="/assessment">Begin assessment</Link></section>
-  </>;
+  return <div className="frozen-home">
+    <header className="frozen-header"><div className="frozen-brand"><a href="#about">Carlos Ureña</a><span>·</span><span>Payments Franchise Index</span></div><nav aria-label="Primary navigation"><a href="#about">About</a><a href="#receive">Results</a><a href="#preview">Preview</a></nav></header>
+    <section className="frozen-hero" id="about"><div className="frozen-container frozen-hero-inner">
+      <div className="frozen-hero-top"><div className="frozen-hero-content"><h1>Payments growth can hide as much as it reveals.</h1><p className="frozen-lede">PFI brings eight dimensions of the payments franchise into one structured view, helping management see where the evidence is well supported, where the picture is uneven, and where deeper examination could matter.</p>
+        <div className="fact-row" aria-label="PFI overview"><div><strong>43</strong><span>Evidence-based questions</span></div><div><strong>8</strong><span>Dimensions</span></div></div>
+      </div>
+      <aside className="frozen-receive" id="receive"><p className="frozen-eyebrow">What you'll receive</p><p>A clearer view of the business behind the result.</p><ul><li>PFI Composite, Classification and eight dimension results</li><li>Signals within the evidence</li><li>Supported connections across the assessment</li><li>Areas and questions for deeper examination</li></ul></aside>
+      </div>
+      <div className="frozen-how"><p className="frozen-eyebrow">How it works</p><div className="frozen-how-steps"><div><span>01</span><strong>Assess</strong><p>Consider the evidence. Respond thoughtfully to evidence-based statements about how the payments franchise operates today.</p></div><div><span>02</span><strong>See the picture</strong><p>Review the franchise together. Step back from individual answers and consider what the evidence shows when the franchise is viewed as a whole.</p></div><div><span>03</span><strong>Examine</strong><p>Know where to look next. Use the assessment to focus the questions that deserve a closer look, without turning the assessment into a diagnosis.</p></div></div></div>
+      <Link className="frozen-button" to="/assessment">Begin assessment</Link><p className="frozen-micro">Designed to support examination, not replace management judgment.</p>
+    </div></section>
+    <section className="frozen-preview" id="preview"><div className="frozen-container preview-inner"><p className="frozen-eyebrow">See what you'll receive</p><h2>A focused view of your payments franchise</h2><p>See how your profile’s composite, classification and eight dimensions come together to show what the evidence reveals about the payments franchise.</p><Link to="/illustrative-results">View illustrative result →</Link><small>Illustrative product preview · Not a benchmark or target state</small></div></section>
+    <FrozenFooter left="A structured view of the payments franchise" />
+  </div>;
 }

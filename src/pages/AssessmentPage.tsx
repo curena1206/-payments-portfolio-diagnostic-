@@ -1,7 +1,7 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ApiError, createAssessment, initializeSession, saveResponse, submitAssessment } from "../api";
-import { ErrorPanel, Loading, PageIntro } from "../components";
+import { ErrorPanel, FrozenFooter, Loading } from "../components";
 import { useQuestionnaire } from "../hooks";
 import { firstIncompleteIndex } from "../resultHelpers";
 import type { Assessment, AssessmentResponse, Question } from "../types";
@@ -33,11 +33,6 @@ export function AssessmentPage() {
   useEffect(() => { heading.current?.focus(); }, [index]);
 
   const question = questionnaire.status === "ready" ? questionnaire.value.questions[index] : undefined;
-  const dimensionCounts = useMemo(() => {
-    if (questionnaire.status !== "ready" || !assessment) return new Map<string, number>();
-    return new Map(questionnaire.value.dimensions.map((dimension) => [dimension.code, questionnaire.value.questions.filter((item) => item.dimension_code === dimension.code && item.construct_id in assessment.responses).length]));
-  }, [questionnaire, assessment]);
-
   async function commit(question: Question, response: AssessmentResponse) {
     if (!assessment) return;
     setSaveState("saving");
@@ -75,23 +70,19 @@ export function AssessmentPage() {
   if (loadError || !assessment || !question) return <ErrorPanel message={loadError || "Assessment unavailable."} onRetry={() => location.reload()} />;
   const current = assessment.responses[question.construct_id];
   const dimension = questionnaire.value.dimensions.find((item) => item.code === question.dimension_code)!;
-  const dimensionIndex = questionnaire.value.dimensions.findIndex((item) => item.code === dimension.code);
-  const questionInDimension = questionnaire.value.questions.filter((item) => item.dimension_code === dimension.code).findIndex((item) => item.construct_id === question.construct_id) + 1;
   const canAdvance = current !== undefined && saveState !== "saving";
+  const saveLabel = saveState === "saving" ? "Saving…" : saveState === "error" ? "Save failed · select again" : assessment.completedCount ? "✓ Saved" : "Autosave ready";
 
-  return <div className="assessment-page">
-    <PageIntro eyebrow="Payments Franchise Index" title="Assessment"><p>Select the evidence statement that best represents the franchise today.</p></PageIntro>
-    <div className="assessment-status" aria-live="polite"><strong>{assessment.completedCount} of 43 complete</strong><progress max="43" value={assessment.completedCount} /><span className={saveState === "error" ? "save-error" : ""}>{saveState === "saving" ? "Saving…" : saveState === "error" ? "Not saved — select again to retry" : "Saved automatically"}</span></div>
-    <nav className="dimension-nav" aria-label="Assessment dimensions">{questionnaire.value.dimensions.map((item, position) => <button key={item.code} className={item.code === dimension.code ? "active" : ""} onClick={() => setIndex(questionnaire.value.questions.findIndex((questionItem) => questionItem.dimension_code === item.code))}><span>{String(position + 1).padStart(2, "0")}</span><span>{item.name}</span><small>{dimensionCounts.get(item.code)} / {item.construct_count}</small></button>)}</nav>
-    <section className="question-card" aria-labelledby="question-heading">
-      <div className="question-context"><p className="eyebrow">Dimension {dimensionIndex + 1} · Question {questionInDimension} of {dimension.construct_count}</p><p>Question {index + 1} of 43</p></div>
-      <h2 id="question-heading" ref={heading} tabIndex={-1}>{question.question}</h2>
-      <p className="instruction">Select one statement. Choose only what can be supported by current evidence.</p>
-      <fieldset><legend className="sr-only">Response options for {question.construct_name}</legend>{question.options.map((option, optionIndex) => <label className={`option ${current?.state === "numeric" && current.level === option.value ? "selected" : ""}`} key={option.value}><input type="radio" name={question.construct_id} checked={current?.state === "numeric" && current.level === option.value} onChange={() => choose(option.value)} /><span className="radio" aria-hidden="true" /><span><small>Option {optionIndex + 1} of 6</small>{option.text}</span></label>)}</fieldset>
-      {question.structural_na_allowed && <div className="na-area"><p><strong>Structural applicability</strong></p><p>Use only when this construct is structurally absent from the franchise—not when evidence is limited or performance is weak.</p><button className="text-button" onClick={() => setPending({ question, response: { state: "structural_na" } })}>{current?.state === "structural_na" ? "Structural N/A confirmed" : "This construct is structurally not applicable"}</button></div>}
-      <div className="question-actions"><button className="button secondary" disabled={index === 0} onClick={() => setIndex(index - 1)}>Previous</button>{index < 42 ? <button className="button primary" disabled={!canAdvance} onClick={() => setIndex(index + 1)}>Next question</button> : <button className="button primary" disabled={assessment.completedCount !== 43 || submitting} onClick={() => { void finish(); }}>{submitting ? "Generating result…" : "Complete assessment"}</button>}</div>
+  return <div className="frozen-assessment">
+    <header className="frozen-header"><div className="frozen-brand"><a href="/pfi/">Carlos Ureña</a><span>·</span><span>Payments Franchise Index</span></div><a href="/pfi/">Exit assessment</a></header>
+    <section className="assessment-shell" aria-labelledby="question-heading">
+      <header className="assessment-meta"><div><p className="frozen-eyebrow">Current dimension</p><p>{dimension.name}</p></div><div><div className="assessment-progress-line"><span>Question {index + 1} of 43</span><span className={`assessment-save ${saveState}`} aria-live="polite">{saveLabel}</span></div><div className="assessment-progress" aria-label="Assessment progress"><span style={{ width: `${((index + 1) / 43) * 100}%` }} /></div></div></header>
+      <div className="assessment-question"><p className="frozen-eyebrow">Consider the evidence</p><h1 id="question-heading" ref={heading} tabIndex={-1}>{question.question}</h1></div>
+      <fieldset className="assessment-options"><legend className="sr-only">Response options for {question.construct_name}</legend>{question.options.map((option) => <label className={`assessment-option ${current?.state === "numeric" && current.level === option.value ? "selected" : ""}`} key={option.value}><input type="radio" name={question.construct_id} checked={current?.state === "numeric" && current.level === option.value} onChange={() => choose(option.value)} /><span className="radio" aria-hidden="true" /><span>{option.text}</span></label>)}</fieldset>
+      <div className="assessment-actions"><button className="frozen-secondary" disabled={index === 0} onClick={() => setIndex(index - 1)}>← Previous</button><div>{question.structural_na_allowed && <button className="assessment-na" onClick={() => setPending({ question, response: { state: "structural_na" } })}>{current?.state === "structural_na" ? "Structural N/A confirmed" : "This construct is structurally not applicable"}</button>}</div>{index < 42 ? <button className="frozen-button" disabled={!canAdvance} onClick={() => setIndex(index + 1)}>Next →</button> : <button className="frozen-button" disabled={assessment.completedCount !== 43 || submitting} onClick={() => { void finish(); }}>{submitting ? "Generating result…" : "Complete assessment"}</button>}</div>
       {index === 42 && assessment.completedCount !== 43 && <button className="text-button incomplete" onClick={() => setIndex(firstIncompleteIndex(questionnaire.value.questions, assessment.responses))}>Go to first unanswered question ({43 - assessment.completedCount} remaining)</button>}
     </section>
+    <FrozenFooter left="" />
     {pending && <div className="dialog-backdrop" role="presentation"><div className="dialog" role="dialog" aria-modal="true" aria-labelledby="confirmation-title"><p className="eyebrow">Confirmation required</p><h2 id="confirmation-title">{pending.response.state === "structural_na" ? "Confirm structural N/A" : "How should this response be recorded?"}</h2>{pending.response.state === "structural_na" ? <p>Confirm only if this construct is genuinely absent by structure. Limited evidence or weak performance is not structural N/A.</p> : <><p>The selected statement can reflect established capability or a deliberate, evidence-backed portfolio choice.</p><p>This confirmation does not change the numeric result. It preserves the evidence path for examination.</p></>}
       <div className="dialog-actions">{pending.response.state === "numeric" && <><button className="button primary" onClick={() => commitPendingNumeric("capability")}>Record as capability</button><button className="button secondary" onClick={() => commitPendingNumeric("intentional_choice")}>Confirm deliberate choice</button></>} {pending.response.state === "structural_na" && <button className="button primary" onClick={() => { void commit(pending.question, pending.response); setPending(null); }}>Confirm structural N/A</button>}<button className="text-button" onClick={() => setPending(null)}>Cancel</button></div></div></div>}
   </div>;

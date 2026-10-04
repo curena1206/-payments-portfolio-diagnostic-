@@ -3,6 +3,7 @@ import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-route
 import { Shell } from "./components";
 import { AssessmentPage } from "./pages/AssessmentPage";
 import { HomePage } from "./pages/HomePage";
+import { IllustrativeResultsPage } from "./pages/IllustrativeResultsPage";
 import { AgendaPage, DimensionPage, ReportPage, ResultsPage } from "./pages/ResultsPages";
 
 function ScrollToTop() {
@@ -15,6 +16,7 @@ export function App() {
   return <BrowserRouter basename="/pfi"><ScrollToTop /><Shell><Routes>
     <Route path="/" element={<HomePage />} />
     <Route path="/assessment" element={<AssessmentPage />} />
+    <Route path="/illustrative-results" element={<IllustrativeResultsPage />} />
     <Route path="/results/:assessmentId" element={<ResultsPage />} />
     <Route path="/results/:assessmentId/dimensions/:dimensionCode" element={<DimensionPage />} />
     <Route path="/results/:assessmentId/agenda" element={<AgendaPage />} />

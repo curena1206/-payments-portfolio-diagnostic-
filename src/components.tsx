@@ -1,8 +1,11 @@
 import type { PropsWithChildren, ReactNode } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import type { CanonicalResult, Dimension } from "./types";
 
 export function Shell({ children }: PropsWithChildren) {
+  const { pathname } = useLocation();
+  const frozenSurface = pathname === "/" || pathname === "/assessment" || pathname === "/illustrative-results";
+  if (frozenSurface) return <><a className="skip-link" href="#main">Skip to main content</a><main id="main">{children}</main></>;
   return (
     <>
       <a className="skip-link" href="#main">Skip to main content</a>
@@ -17,6 +20,10 @@ export function Shell({ children }: PropsWithChildren) {
       </footer>
     </>
   );
+}
+
+export function FrozenFooter({ left }: { left: string }) {
+  return <footer className="frozen-footer"><span>{left}</span><span>© 2026 Carlos Ureña</span></footer>;
 }
 
 export function PageIntro({ eyebrow, title, children }: PropsWithChildren<{ eyebrow: string; title: string }>) {
