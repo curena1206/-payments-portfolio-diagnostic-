@@ -2,7 +2,7 @@ node_modules/
 dist/
 coverage/
 .venv/
-data/
+/data/
 playwright-report/
 test-results/
 *.sqlite3
