@@ -61,6 +61,7 @@ test("complete governed journey persists and exposes drill-down, agenda and cano
 
   await page.locator(".profile-row").first().click();
   await expect(page.getByText("Governed response evidence")).toBeVisible();
+  await expect(page.getByText("Client payment needs and workflows are not captured in a way that gives the franchise a reliable view of what clients are trying to accomplish.", { exact: true })).toBeVisible();
   const dimensionUrl = page.url();
   await page.goBack(); await expect(page).toHaveURL(resultUrl);
   await page.goForward(); await expect(page.getByText("Governed response evidence")).toBeVisible();
@@ -120,15 +121,15 @@ test("approved homepage preview progresses to illustrative result and assessment
 test("tallest governed assessment screen fits 1366 by 768 without page scrolling", async ({ page }) => {
   await page.setViewportSize({ width: 1366, height: 768 });
   await page.goto("assessment");
-  for (let index = 0; index < 26; index += 1) {
+  for (let index = 0; index < 10; index += 1) {
     const savedResponse = page.waitForResponse((response) => response.request().method() === "PUT" && response.url().includes("/responses/"));
     await page.getByRole("radio").first().focus();
     await page.keyboard.press("Space");
     expect((await savedResponse).ok()).toBe(true);
     await page.getByRole("button", { name: "Next →", exact: true }).click();
   }
-  await expect(page.getByText("Question 27 of 43", { exact: true })).toBeVisible();
-  await expect(page.getByRole("heading", { name: /dependencies are critical to material payment delivery/i })).toBeVisible();
+  await expect(page.getByText("Question 11 of 43", { exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /regulatory and compliance requirements turned into specific product and operating requirements/i })).toBeVisible();
   await expect(page.getByRole("radio")).toHaveCount(6);
   await expect(page.getByRole("button", { name: "← Previous", exact: true })).toBeVisible();
   await expect(page.getByRole("button", { name: "Next →", exact: true })).toBeVisible();

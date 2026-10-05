@@ -39,7 +39,7 @@ LOGGER = logging.getLogger("pfi")
 MAX_BODY_BYTES = 96 * 1024
 SESSION_COOKIE = "pfi_session"
 BASE_PATH = "/pfi"
-QUESTIONNAIRE_VERSION = "43q-v0.3.0"
+QUESTIONNAIRE_VERSION = "43q-v0.7.4"
 EXPECTED_ENGINE_SHA256 = "3468311600ec2606ad51b547f4d52b0a2bcf92114c96a2f33eda992cdee601c9"
 EXPECTED_REGISTRY_SHA256 = "3df9f1bb3e59b5863a295939cb4356eafa829c9b32bd95bc8900274a2b4caa56"
 
@@ -93,10 +93,10 @@ class PFIApplication:
             raise ValueError("Questionnaire and closed engine registry do not bind exactly to 43 constructs.")
         for question in self.questions:
             construct = self.engine.constructs[question["construct_id"]]
-            actual = [option["text"] for option in question["options"]]
-            expected = [option["text"] for option in construct["response_anchors"]]
+            actual = [option["value"] for option in question["options"]]
+            expected = [option["level"] for option in construct["response_anchors"]]
             if actual != expected:
-                raise ValueError(f"Questionnaire anchor drift for {question['construct_id']}.")
+                raise ValueError(f"Questionnaire level binding drift for {question['construct_id']}.")
 
     def session_hash(self, session_id: str) -> str:
         return hmac.new(self.secret, session_id.encode("ascii"), hashlib.sha256).hexdigest()
@@ -104,8 +104,24 @@ class PFIApplication:
     def csrf(self, session_id: str) -> str:
         return hmac.new(self.secret, f"csrf:{session_id}".encode("ascii"), hashlib.sha256).hexdigest()
 
+    def respondent_result(self, result: dict[str, Any]) -> dict[str, Any]:
+        respondent_qes = []
+        for evidence in result["qes"]:
+            item = dict(evidence)
+            if item["response_state"] == "numeric":
+                level = item["level"]
+                question = self.question_by_id[item["construct_id"]]
+                option = question["options"][level]
+                if option["value"] != level:
+                    raise ValueError(f"Questionnaire level binding drift for {item['construct_id']}.")
+                item["anchor_text"] = option["text"]
+            else:
+                item["anchor_text"] = None
+            respondent_qes.append(item)
+        return {**result, "qes": respondent_qes}
+
     def canonical_result(self, assessment_id: str, engine_result: dict[str, Any], completed_at: str) -> dict[str, Any]:
-        return {
+        return self.respondent_result({
             **engine_result,
             "published_dimension_results": {
                 code: self.engine.publish_midpoint_exceedance(Decimal(str(value)))
@@ -116,7 +132,7 @@ class PFIApplication:
             "questionnaire_version": QUESTIONNAIRE_VERSION,
             "engine_sha256": self.engine_sha256,
             "registry_sha256": self.registry_sha256,
-        }
+        })
 
 
 class PFIRequestHandler(BaseHTTPRequestHandler):
@@ -289,7 +305,7 @@ class PFIRequestHandler(BaseHTTPRequestHandler):
                 record = self.app.store.get(assessment_id, session_hash)
                 if record.status != "complete" or not record.result or not record.completed_at:
                     return self._error(409, "result_unavailable", "Complete the assessment before generating a report.")
-                pdf = generate_report(record.result, self.app.dimensions, record.id, record.completed_at)
+                pdf = generate_report(self.app.respondent_result(record.result), self.app.dimensions, record.id, record.completed_at)
                 self.send_response(200)
                 self.send_header("Content-Type", "application/pdf")
                 self.send_header("Content-Disposition", f'attachment; filename="PFI-Report-{record.id[:8].upper()}.pdf"')
@@ -304,7 +320,7 @@ class PFIRequestHandler(BaseHTTPRequestHandler):
                 record = self.app.store.get(assessment_id, session_hash)
                 if record.status != "complete" or not record.result:
                     return self._error(409, "result_unavailable", "Complete the assessment before viewing results.")
-                return self._json(record.result)
+                return self._json(self.app.respondent_result(record.result))
             return self._serve_static(path)
         except PermissionError as exc:
             self._error(403, "session_invalid", str(exc))
@@ -356,7 +372,7 @@ class PFIRequestHandler(BaseHTTPRequestHandler):
                 assessment_id = path.removesuffix("/submit").rsplit("/", 1)[-1]
                 record = self.app.store.get(assessment_id, session_hash)
                 if record.status == "complete" and record.result:
-                    return self._json(record.result)
+                    return self._json(self.app.respondent_result(record.result))
                 if len(record.responses) != 43:
                     raise ValueError(f"All 43 questions are required; {len(record.responses)} are complete.")
                 engine_result = self.app.engine.evaluate_request({"responses": record.responses})

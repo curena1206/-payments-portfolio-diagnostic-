@@ -75,7 +75,36 @@ class ProductionApplicationTests(unittest.TestCase):
     def test_questionnaire_contract_is_exact_43_by_8(self):
         status, value, _ = self.h.request("GET", "/pfi/api/questionnaire")
         self.assertEqual(status, 200); self.assertEqual(len(value["questions"]), 43); self.assertEqual(len(value["dimensions"]), 8)
+        self.assertEqual(value["version"], "43q-v0.7.4")
         self.assertEqual([q["construct_id"] for q in value["questions"]], list(self.h.app.engine.constructs))
+        self.assertEqual([option["value"] for question in value["questions"] for option in question["options"]], list(range(6)) * 43)
+        self.assertEqual(value["questions"][0]["question"], "How do you know what payment needs and workflows matter most to the clients you serve or want to serve?")
+        mc3 = next(question for question in value["questions"] if question["construct_id"] == "MC3")
+        self.assertEqual(mc3["options"][5]["text"], "Emerging shifts in margin dispersion are detected early, before they are obscured by aggregate results or become large enough to stand out in standard segment cuts.")
+
+    def test_respondent_qes_uses_questionnaire_language_without_changing_analytics(self):
+        raw = self.h.app.engine.evaluate_request({"responses": self.fixture})
+        result = self.h.app.canonical_result("language-test", raw, "2026-10-05T00:00:00+00:00")
+        questions = self.h.app.question_by_id
+        for evidence in result["qes"]:
+            if evidence["response_state"] == "numeric":
+                self.assertEqual(evidence["anchor_text"], questions[evidence["construct_id"]]["options"][evidence["level"]]["text"])
+        self.assertNotEqual(raw["qes"][0]["anchor_text"], result["qes"][0]["anchor_text"])
+
+        original = questions["CP1"]["options"][1]["text"]
+        try:
+            questions["CP1"]["options"][1]["text"] = "Temporary respondent-only wording used to prove identity binding."
+            changed = self.h.app.canonical_result("language-test-2", raw, "2026-10-05T00:00:00+00:00")
+        finally:
+            questions["CP1"]["options"][1]["text"] = original
+        changed_cp1 = next(item for item in changed["qes"] if item["construct_id"] == "CP1")
+        self.assertEqual(changed_cp1["anchor_text"], "Temporary respondent-only wording used to prove identity binding.")
+        for field in ("dimension_results", "composite_full_precision", "published_result", "classification", "signals", "qer_evaluations", "active_es4", "examination_agenda"):
+            self.assertEqual(changed[field], result[field])
+
+        historical = self.h.app.respondent_result(raw)
+        historical_cp1 = next(item for item in historical["qes"] if item["construct_id"] == "CP1")
+        self.assertEqual(historical_cp1["anchor_text"], original)
 
     def test_full_pipeline_persists_and_reuses_one_canonical_result(self):
         draft = self.h.save_all(self.h.create(), self.fixture)

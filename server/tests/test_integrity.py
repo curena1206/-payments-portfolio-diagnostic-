@@ -11,7 +11,7 @@ from server.app import CLOSED_ENGINE_ROOT, EXPECTED_ENGINE_SHA256, EXPECTED_REGI
 class ClosedEngineIntegrityTests(unittest.TestCase):
     def test_phase_1_3_assessment_inputs_are_byte_exact(self):
         expected = {
-            "server/data/questions_43.json": "7faa29b19df18c21cd9d5d42f63872945a38118977288144a7f94cf75eff4626",
+            "server/data/questions_43.json": "27d2ef39df2ee0feed96f3ba3fbbc5d5e03517b37ecb621521c9b86413e4039b",
             "server/data/qa_fixture_responses.json": "ec8bf99a0cbd20ad80f7ed609f8af90239db5427bebb7ef66e4ae8ed04f5cd8b",
         }
         for filename, digest in expected.items():

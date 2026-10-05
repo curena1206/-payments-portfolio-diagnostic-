@@ -2,31 +2,31 @@
   {
     "construct_id": "CP1",
     "construct_name": "Client Payment Needs & Use-Case Visibility",
-    "question": "What evidence does the franchise use to understand the material payment needs, workflows and use cases of the commercial and institutional clients it serves or targets, including needs that current product usage may not reveal?",
+    "question": "How do you know what payment needs and workflows matter most to the clients you serve or want to serve?",
     "options": [
       {
         "value": 0,
-        "text": "Management lacks a reliable evidence base for the payment needs, workflows and use cases of material target client groups beyond current product usage or individual requests."
+        "text": "Client payment needs and workflows are not captured in a way that gives the franchise a reliable view of what clients are trying to accomplish."
       },
       {
         "value": 1,
-        "text": "Needs are understood mainly through individual clients, sales requests or episodic research; evidence is fragmented and not reliably representative of material target segments."
+        "text": "Individual teams or relationship managers bring forward client needs, but the picture depends heavily on anecdotes, requests or local knowledge."
       },
       {
         "value": 2,
-        "text": "Structured evidence exists for important client groups/use cases, but coverage, recency or translation into a coherent franchise view is inconsistent."
+        "text": "Research and client evidence exist for major segments or use cases, although coverage is uneven and important gaps remain across the portfolio."
       },
       {
         "value": 3,
-        "text": "Management has a defined and recurring evidence base for material client payment needs, workflows and use cases across most target segments, including needs not fully visible from current usage."
+        "text": "A current view of material client payment needs, workflows and use cases informs most portfolio and product decisions."
       },
       {
         "value": 4,
-        "text": "Client-need evidence is consistently segmented, refreshed and connected to proposition/portfolio decisions across material scope; meaningful differences among segments/use cases are explicit."
+        "text": "Client needs are tracked across segments and use cases, with changes in behavior or friction feeding directly into proposition and portfolio reviews."
       },
       {
         "value": 5,
-        "text": "Client payment needs are managed as an evolving evidence base: changes in workflows, operating models and payment expectations are detected early, validated across relevant segments and systematically incorporated into franchise decisions."
+        "text": "Changes in client workflows, technology and payment behavior are actively tested against the existing proposition so emerging needs can be recognized before they become isolated requests."
       }
     ],
     "structural_na_allowed": false,
@@ -37,31 +37,31 @@
   {
     "construct_id": "CP2",
     "construct_name": "Payment Proposition & Capability Fit",
-    "question": "To what extent does the current payment proposition fit validated client needs and use cases, rather than simply reflecting the capabilities the franchise happens to offer?",
+    "question": "How well do your payment products and capabilities match the needs and use cases your clients actually have?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably connect the current payment proposition and capabilities to validated client needs/use cases or identify material capability gaps."
+        "text": "The capabilities offered are not reliably connected to the payment needs or use cases of the clients the franchise serves."
       },
       {
         "value": 1,
-        "text": "Fit is inferred mainly from product availability, sales demand or individual client requests; gaps are handled reactively."
+        "text": "Fit is judged mainly through product availability, sales demand or individual client requests rather than a consistent view of use-case relevance."
       },
       {
         "value": 2,
-        "text": "Management can connect important capabilities to selected client needs/use cases and identify some gaps, but assessment is inconsistent across material segments or propositions."
+        "text": "Major capabilities are mapped to important client needs, but the connection is incomplete across segments, use cases or parts of the portfolio."
       },
       {
         "value": 3,
-        "text": "Across most material target segments/use cases, management can demonstrate how the payment proposition and capabilities align with validated client needs and can identify meaningful gaps or over-capability."
+        "text": "Most material capabilities have a clear role in addressing defined client payment needs and use cases."
       },
       {
         "value": 4,
-        "text": "Proposition fit is evaluated consistently across material scope and used to make capability, service, simplification and investment trade-offs; evidence distinguishes client value from mere feature availability."
+        "text": "Capability fit is reviewed across the portfolio, including where overlapping products, rails or features create duplication, gaps or weak client relevance."
       },
       {
         "value": 5,
-        "text": "Proposition fit is continuously tested as client workflows and payment models evolve; management can deliberately add, reshape, retire or avoid capabilities based on validated client value rather than feature accumulation."
+        "text": "As client needs and payment models change, the proposition is deliberately reshaped by adding, repositioning, partnering for or retiring capabilities when their role in the portfolio changes."
       }
     ],
     "structural_na_allowed": false,
@@ -72,31 +72,31 @@
   {
     "construct_id": "CP3",
     "construct_name": "Client Value vs Franchise Economics Trade-Offs",
-    "question": "When client value and franchise economics pull in different directions, how deliberately are those trade-offs evaluated and governed?",
+    "question": "When what is best for the client conflicts with the economics of the payment business, how is that trade-off decided?",
     "options": [
       {
         "value": 0,
-        "text": "Management lacks a defined basis for evaluating payment decisions when client value and franchise economics/resource demands conflict."
+        "text": "Client value and franchise economics are rarely considered together when material payment decisions are made."
       },
       {
         "value": 1,
-        "text": "Trade-offs are resolved case by case, primarily through escalation or commercial judgment, with limited common evidence or decision logic."
+        "text": "Trade-offs are recognized in some decisions, but the outcome often depends on commercial judgment or escalation without a shared economic view."
       },
       {
         "value": 2,
-        "text": "Relevant client-value and economic/resource considerations are visible for important decisions, but trade-off logic or application is inconsistent."
+        "text": "Important decisions consider both client value and franchise economics, although the trade-off is not consistently explicit or traceable."
       },
       {
         "value": 3,
-        "text": "Management uses a defined evidence basis to evaluate material client-value versus payments-economics/resource trade-offs across most relevant decisions and can explain why exceptions are made."
+        "text": "Material decisions make the client benefit and economic consequence visible to the accountable decision-maker, including cases where management deliberately favors one over the other."
       },
       {
         "value": 4,
-        "text": "Trade-offs are consistently evaluated across material segments/propositions using connected client and economic evidence, and recurring tensions inform proposition, pricing, service or investment decisions."
+        "text": "Trade-offs are evaluated consistently across pricing, proposition, service and investment decisions, with the rationale for material exceptions made explicit."
       },
       {
         "value": 5,
-        "text": "The franchise systematically tests whether its client-value/economic trade-offs remain appropriate as client needs, costs, revenues, balance-sheet effects and strategic priorities change, with feedback incorporated into decision rules."
+        "text": "The balance between client value and franchise economics is revisited as client behavior, competitive conditions, costs or strategic priorities change rather than relying on assumptions that were valid when the proposition was created."
       }
     ],
     "structural_na_allowed": false,
@@ -107,31 +107,31 @@
   {
     "construct_id": "CP4",
     "construct_name": "Payment Adoption & Utilization Visibility",
-    "question": "To what extent can the franchise distinguish payment capability availability from actual client adoption and meaningful use?",
+    "question": "After clients have access to a payment product, how do you know whether they are actually using it?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably establish adoption or meaningful utilization of material payment capabilities beyond aggregate volume or anecdotal feedback."
+        "text": "No reliable way to tell."
       },
       {
         "value": 1,
-        "text": "Basic usage/volume is visible for selected products or clients, but activation, utilization or migration against intended use is not consistently understood."
+        "text": "Mostly through client conversations or when an issue comes up."
       },
       {
         "value": 2,
-        "text": "Adoption/utilization evidence exists for important capabilities or segments, but definitions, segmentation, targets/expectations or decision use are inconsistent."
+        "text": "Transaction activity is measured for selected products or client groups."
       },
       {
         "value": 3,
-        "text": "Management can distinguish availability, activation and meaningful utilization across most material payment capabilities/target segments and uses that evidence in routine proposition/client decisions."
+        "text": "Across most major payment products, access, activation and actual transaction activity are tracked separately."
       },
       {
         "value": 4,
-        "text": "Adoption/utilization evidence is consistently segmented and connected to intended client use cases, migration expectations and proposition decisions; material differences trigger investigation rather than assumption."
+        "text": "Transaction volumes and activity trends are regularly reviewed by client segment and use case, showing where adoption is growing, stalling or declining."
       },
       {
         "value": 5,
-        "text": "The franchise continuously tests adoption and utilization against evolving client use cases and intended value, distinguishes structural from temporary patterns through evidence, and uses learning to adapt proposition, migration and commercialization decisions."
+        "text": "Early usage signals are tracked so shifts in client adoption can be identified before they become apparent in broader utilization results."
       }
     ],
     "structural_na_allowed": false,
@@ -142,31 +142,31 @@
   {
     "construct_id": "CP5",
     "construct_name": "Client Payment Experience & Friction Visibility",
-    "question": "Where do material clients encounter friction across the payment lifecycle, and how reliably can the franchise see those friction points?",
+    "question": "How do you know where clients are experiencing problems or friction across their payment journey?",
     "options": [
       {
         "value": 0,
-        "text": "Management lacks a reliable evidence base for where clients experience material payment friction across the lifecycle."
+        "text": "Material friction in the client payment experience is not visible in a reliable, franchise-wide way."
       },
       {
         "value": 1,
-        "text": "Friction is identified mainly through complaints, escalations or major client issues; evidence is reactive and fragmented."
+        "text": "Problems usually become visible through complaints, escalations or individual teams after the client has already experienced them."
       },
       {
         "value": 2,
-        "text": "Recurring friction is captured for important lifecycle points or client groups, but coverage, segmentation or linkage across operational/client evidence is incomplete."
+        "text": "Friction is measured at important points in the payment journey, but coverage or ownership is inconsistent across channels, products or service interactions."
       },
       {
         "value": 3,
-        "text": "Management has a recurring, multi-source view of material payment friction across most relevant lifecycle stages and target segments and can distinguish meaningful patterns from isolated issues."
+        "text": "Most material points of client friction are identifiable and connected to an accountable Product, Operations, Technology, Implementation or Client Service owner, depending on where the issue sits."
       },
       {
         "value": 4,
-        "text": "Friction evidence is consistently connected to client workflow, operational and access evidence and is used to inform service, proposition, process or investment decisions across material scope."
+        "text": "Evidence from service, implementation, processing and client interactions is brought together to distinguish recurring friction from isolated incidents and direct it to the appropriate owner."
       },
       {
         "value": 5,
-        "text": "The franchise continuously tests and learns from payment friction across the end-to-end client journey, verifies whether interventions change the relevant experience, and detects emerging friction as workflows and payment models evolve."
+        "text": "Shifts in client behavior, service demand and payment journeys are used to identify emerging friction early and to reassess whether existing ownership and experience measures still reflect how clients actually use the franchise."
       }
     ],
     "structural_na_allowed": false,
@@ -177,31 +177,31 @@
   {
     "construct_id": "CP6",
     "construct_name": "Client Evidence in Portfolio & Product Decisions",
-    "question": "When material portfolio, product, service and operating decisions are made, how consistently does client payment evidence influence the choice rather than simply being collected or discussed?",
+    "question": "When payment products or services are changed, how does client feedback and behavior affect the decision?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot demonstrate that client payment evidence materially enters portfolio, product, service or operating decisions."
+        "text": "Material portfolio or product decisions can be made without a reliable view of relevant client-payment evidence."
       },
       {
         "value": 1,
-        "text": "Client evidence reaches decisions mainly through individual advocates, escalations or major-client requests; use is inconsistent and difficult to trace."
+        "text": "Client input influences decisions mainly through individual relationships, sales feedback or prominent client requests."
       },
       {
         "value": 2,
-        "text": "Defined mechanisms bring client evidence into selected decisions, but coverage, evidence quality or traceability to decisions is inconsistent."
+        "text": "Structured client evidence is used in important decisions, but its role varies by product, segment or decision-maker."
       },
       {
         "value": 3,
-        "text": "Relevant client evidence is systematically incorporated into most material payment portfolio/product/service decisions, and management can show how it informed the decision even when the requested outcome was not adopted."
+        "text": "Relevant client-payment evidence is routinely considered alongside economic, operating, risk and strategic factors in material portfolio and product decisions."
       },
       {
         "value": 4,
-        "text": "Decision use is consistent across material scope, multiple forms of client evidence are reconciled with economics/operations/strategy, and management can distinguish representative evidence from isolated demand."
+        "text": "Decision records make clear how client evidence affected the choice, including cases where other franchise considerations legitimately outweighed the client preference."
       },
       {
         "value": 5,
-        "text": "Client evidence is embedded in a closed decision-learning loop: management can trace evidence to decisions, test whether resulting changes produced the intended client response, and update future decision logic accordingly."
+        "text": "Management revisits earlier client assumptions against subsequent adoption, behavior and outcomes so new evidence can change how future portfolio and product decisions are framed."
       }
     ],
     "structural_na_allowed": false,
@@ -212,31 +212,31 @@
   {
     "construct_id": "GM1",
     "construct_name": "Payments Decision Rights & Operating Accountability",
-    "question": "Are authority and accountability for material payments decisions clear when ownership crosses product, operations, technology, risk, compliance, sales or legal-entity boundaries?",
+    "question": "When a material payments decision crosses Product, Operations, Technology, Risk, Compliance or Sales, who has authority to decide and who is accountable for the outcome?",
     "options": [
       {
         "value": 0,
-        "text": "Material payments decisions lack reliably identifiable ownership or authority, particularly where responsibilities cross functions or entities."
+        "text": "Material payments decisions are split across functions or entities without one executive clearly accountable for the business decision."
       },
       {
         "value": 1,
-        "text": "Key owners are known informally, but authority/accountability depends materially on individuals, escalation or precedent and becomes unclear in cross-functional decisions."
+        "text": "One senior Payments leader is generally viewed as the business owner, although authority still shifts depending on the decision, function or people involved."
       },
       {
         "value": 2,
-        "text": "Decision rights and accountabilities are defined for important areas, but material overlaps, gaps or escalation ambiguity remain across parts of the franchise."
+        "text": "Executive ownership is formally assigned for major areas of Payments, but responsibility still changes depending on the product, function or legal entity involved. For some cross-functional decisions, it is not clear who has the final business call."
       },
       {
         "value": 3,
-        "text": "Management can establish clear decision authority, accountability and escalation ownership across most material payment activities and cross-functional decisions."
+        "text": "One Payments executive has clear accountability for the final business decision across material Payments matters. Other functions have defined roles in recommending, executing, approving or challenging those decisions."
       },
       {
         "value": 4,
-        "text": "Decision rights operate consistently across material scope, conflicts/overlaps are resolved through explicit mechanisms, and accountability is traceable through significant decisions and changes."
+        "text": "When decision authority overlaps across Product, Operations, Technology, Sales or other functions, defined escalation paths determine how conflicts are resolved and keep end-to-end business ownership clear."
       },
       {
         "value": 5,
-        "text": "Authority and accountability are deliberately adapted as the franchise, infrastructure, regulation and operating model change; recurring decision friction is used to refine the model rather than normalized."
+        "text": "Accountability stays clear as the business changes. New products, rails, regulations or operating models trigger an explicit review of who owns, participates in and approves material decisions."
       }
     ],
     "structural_na_allowed": false,
@@ -247,31 +247,31 @@
   {
     "construct_id": "GM2",
     "construct_name": "Payments Risk Sensing & Escalation",
-    "question": "When material payments risks emerge, how effectively are they detected and escalated to the right decision authority in time?",
+    "question": "When a material payments risk starts to emerge, how does it reach the person who can make a decision while there is still time to act?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish a reliable mechanism by which material emerging payments risks are identified and escalated to accountable decision-makers."
+        "text": "Material emerging payments risks can remain within individual teams or functions without a reliable route to the people who have authority to act."
       },
       {
         "value": 1,
-        "text": "Risks are surfaced mainly through incidents, individual expertise or formal control functions after issues become visible; escalation is reactive."
+        "text": "Escalation usually begins after an incident, control issue or specialist concern makes the risk visible."
       },
       {
         "value": 2,
-        "text": "Defined mechanisms exist for important risk types or activities, but coverage, trigger clarity or cross-functional escalation is inconsistent."
+        "text": "Defined escalation mechanisms cover major risk types, but triggers, ownership or cross-functional routing still vary across parts of the franchise."
       },
       {
         "value": 3,
-        "text": "Across most material payment activities, management can show how emerging risk conditions are identified, assessed and escalated to the appropriate authority through defined triggers and routes."
+        "text": "Material risk conditions have defined triggers and routes to the executive or function with authority to decide, act or formally accept the exposure."
       },
       {
         "value": 4,
-        "text": "Risk sensing draws on multiple relevant payment evidence sources, escalation is consistently calibrated to materiality, and recurring/emerging patterns inform portfolio, product, operating or change decisions."
+        "text": "Multiple sources of operating, client, control and external evidence are used to recognize developing risk patterns, and escalation reflects the nature and materiality of the decision required."
       },
       {
         "value": 5,
-        "text": "The franchise actively adapts risk sensing as payment models, rails, dependencies and threats evolve; management tests whether escalation mechanisms surface material conditions early enough for effective decision-making."
+        "text": "As rails, threats, dependencies and business models change, risk-sensing and escalation mechanisms are deliberately tested and updated to determine whether material conditions are reaching the right authority early enough."
       }
     ],
     "structural_na_allowed": false,
@@ -282,31 +282,31 @@
   {
     "construct_id": "GM3",
     "construct_name": "Payments Performance & Portfolio Decision Review",
-    "question": "What evidence is brought into recurring portfolio review, and can management trace that review to explicit decisions or deliberate decisions not to act?",
+    "question": "When the payments business is reviewed, how are client, operating, financial, risk and strategic information brought together to make decisions?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot demonstrate a recurring, evidence-based review through which material payments performance or portfolio conditions reach accountable decision-makers."
+        "text": "Payments performance is reported, but there is no recurring forum that reliably converts material evidence into accountable portfolio decisions."
       },
       {
         "value": 1,
-        "text": "Reviews occur, but are dominated by reporting/status, isolated metrics or issue escalation; resulting management decisions are not consistently traceable."
+        "text": "Regular reviews occur, although they function mainly as status updates, metric reviews or issue escalation rather than decision forums."
       },
       {
         "value": 2,
-        "text": "Recurring reviews use substantive evidence for important parts of the franchise and generate some decisions, but coverage, integration across evidence domains or follow-through is inconsistent."
+        "text": "Some reviews lead to substantive portfolio decisions, but the evidence brought together and the follow-through vary by topic or part of the franchise."
       },
       {
         "value": 3,
-        "text": "Across most material scope, recurring payments review integrates relevant client, operating, economic, risk and strategic evidence and produces traceable decisions, course corrections or explicit decisions to maintain the current position."
+        "text": "Recurring portfolio reviews combine relevant client, operating, economic, risk and strategic evidence and produce traceable decisions, including explicit decisions to maintain the current position."
       },
       {
         "value": 4,
-        "text": "Review consistently connects evidence across material domains, tests prior assumptions/decisions, distinguishes symptoms from unresolved questions and directs further examination or action where warranted."
+        "text": "Prior decisions and assumptions are revisited against new evidence, with unresolved questions separated from symptoms and directed to further examination or action when warranted."
       },
       {
         "value": 5,
-        "text": "Portfolio review operates as a management learning system: evidence, prior decisions and subsequent results are systematically compared, decision logic is updated, and emerging cross-franchise trade-offs are surfaced before they become isolated functional issues."
+        "text": "Review operates as a management learning loop: subsequent results are compared with earlier decisions, and that evidence changes how future trade-offs, assumptions and portfolio choices are considered."
       }
     ],
     "structural_na_allowed": false,
@@ -317,31 +317,31 @@
   {
     "construct_id": "GM4",
     "construct_name": "Payments Change & Launch Governance",
-    "question": "Before a material payment capability is launched, changed or retired, how comprehensively are its client, operating, technical, economic, risk, compliance and delivery implications evaluated?",
+    "question": "Before launching, materially changing or retiring a payment capability, how are the client, operating, technology, financial, risk and compliance impacts evaluated?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish a consistent payments-specific evaluation before material capabilities or changes are committed or exposed to clients/operations."
+        "text": "Material payment capabilities or changes can be committed before the relevant business and specialist implications have been evaluated together."
       },
       {
         "value": 1,
-        "text": "Evaluation occurs mainly through project approval or specialist sign-offs; material cross-franchise implications may be discovered late."
+        "text": "Project approvals and specialist sign-offs occur, but they do not consistently create an integrated view of the broader franchise implications before commitment."
       },
       {
         "value": 2,
-        "text": "Defined change/launch evaluation covers important payment changes, but relevant evidence domains or materiality thresholds are inconsistently applied."
+        "text": "A defined launch or change review covers major initiatives, although the evidence required or the threshold for deeper review varies across the portfolio."
       },
       {
         "value": 3,
-        "text": "Most material payment launches, changes and retirements are evaluated before commitment through a defined process that brings the relevant client, operating, technical, economic, risk, compliance and delivery considerations into the decision."
+        "text": "Before commitment, material launches, changes and retirements bring the relevant business owner together with Product, Operations, Technology, Risk, Compliance, Legal and other functions required for that decision."
       },
       {
         "value": 4,
-        "text": "Governance is proportionate to materiality, cross-domain trade-offs and unresolved assumptions are explicit, and post-change evidence is used to challenge future approval logic."
+        "text": "The depth of review is calibrated to the change, and unresolved assumptions, cross-functional trade-offs and approval conditions are explicit before the decision is made."
       },
       {
         "value": 5,
-        "text": "Change governance is adaptive and evidence-led: emerging payment models and structural changes can be evaluated without relying on legacy product templates, decision assumptions are traceable, and learning systematically updates future change criteria."
+        "text": "Governance adapts when emerging payment models or structural changes no longer fit existing approval assumptions, and lessons from prior changes are used to update how future decisions are evaluated."
       }
     ],
     "structural_na_allowed": false,
@@ -352,31 +352,31 @@
   {
     "construct_id": "GM5",
     "construct_name": "Payments Regulatory & Compliance Translation",
-    "question": "As products, rails, geographies and operating models change, how reliably are payments-related regulatory and compliance obligations translated into specific franchise requirements?",
+    "question": "When payment products, rails, markets or operating models change, how are regulatory and compliance requirements turned into specific product and operating requirements?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish a reliable payments-specific process for identifying applicable regulatory/compliance obligations and translating them into franchise requirements or decisions."
+        "text": "Regulatory or compliance obligations affecting Payments can reach the business without being translated into clear product, process, control, data or operating requirements."
       },
       {
         "value": 1,
-        "text": "Translation depends materially on specialist intervention, incidents or individual projects; requirements may reach the franchise late or without clear operational meaning."
+        "text": "Translation depends heavily on individual specialists or projects, so the business may receive requirements late or without a clear connection to the decision that must be made."
       },
       {
         "value": 2,
-        "text": "Defined translation mechanisms exist for important obligations/changes, but coverage, ownership or linkage to payment requirements and decisions is inconsistent."
+        "text": "Defined translation mechanisms exist for major obligations, but ownership, coverage or the path from interpretation to a specific Payments requirement remains inconsistent."
       },
       {
         "value": 3,
-        "text": "Across most material payment activities, relevant regulatory/compliance obligations are identified, interpreted with appropriate specialist input and translated into explicit product, process, control, data or operating requirements and accountable decisions."
+        "text": "Compliance, Legal or the appropriate specialist function interprets the obligation, and the accountable Payments, Product, Operations, Technology or other business owner translates that interpretation into explicit requirements and implementation decisions."
       },
       {
         "value": 4,
-        "text": "Translation is consistently integrated into material portfolio/change decisions, cross-jurisdiction or new-model implications are made explicit, and requirement interpretation is traceable to implementation choices."
+        "text": "Regulatory and compliance implications are incorporated into material portfolio and change decisions, with a traceable path from specialist interpretation through business requirements, approvals and implementation choices."
       },
       {
         "value": 5,
-        "text": "The franchise systematically anticipates how evolving regulation/compliance expectations interact with changing payment models, tests whether translated requirements remain fit for purpose and updates decision/change frameworks without conflating compliance ownership with business ownership."
+        "text": "Evolving obligations are considered alongside changes in rails, products, jurisdictions and operating models so translated requirements and decision frameworks are revisited before legacy assumptions become embedded in new activity."
       }
     ],
     "structural_na_allowed": false,
@@ -387,31 +387,31 @@
   {
     "construct_id": "RM1",
     "construct_name": "Payment Revenue-Driver Visibility",
-    "question": "Where does Commercial & Institutional Payments revenue actually come from, and how well can the franchise explain its drivers at a decision-useful level?",
+    "question": "How do you know where payments revenue is coming from and what is driving it?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably decompose material payments revenue into economically meaningful sources or drivers."
+        "text": "Revenue from material payment activities cannot be reliably traced to the fees, spreads, volumes, balances or other drivers that produce it."
       },
       {
         "value": 1,
-        "text": "Headline revenue is visible, but source/driver decomposition is fragmented, highly aggregated or dependent on manual analysis; material FX/spread contribution may be obscured where relevant."
+        "text": "Headline revenue is visible, but the contribution of individual drivers is understood mainly through local analysis, product knowledge or periodic investigation."
       },
       {
         "value": 2,
-        "text": "Important revenue sources and drivers are visible for major products or activities, but coverage, segmentation or consistency is incomplete across material clients, currencies, corridors or payment flows where relevant."
+        "text": "Major revenue drivers are identified for important products or segments, although attribution is incomplete or inconsistent across the portfolio."
       },
       {
         "value": 3,
-        "text": "Management can consistently decompose most material payments revenue into meaningful sources and drivers, including FX/other spread contribution where applicable, at a level usable for routine franchise decisions."
+        "text": "Most material payment revenue can be explained through its underlying drivers, including fee, spread, volume, balance or FX effects where relevant."
       },
       {
         "value": 4,
-        "text": "Revenue-driver evidence is consistently segmented across material scope and connected to changes in volume, mix, pricing, client behavior and relevant currency/corridor activity; management can distinguish structural from episodic movement."
+        "text": "Changes in revenue are routinely decomposed into the drivers behind them, allowing pricing, volume, mix and client behavior to be distinguished rather than treated as one movement."
       },
       {
         "value": 5,
-        "text": "Revenue-driver visibility operates as an adaptive management capability: source/driver changes are detected early, analytical levels can be flexed to the decision, and management can test whether commercial actions changed the intended revenue component."
+        "text": "When a specific driver begins to shift, such as a client behavior change, a rate movement or a volume trend, management can anticipate its likely effect on revenue before that effect is fully visible in reported results."
       }
     ],
     "structural_na_allowed": false,
@@ -422,31 +422,31 @@
   {
     "construct_id": "RM2",
     "construct_name": "Payment Pricing Architecture & Rationale",
-    "question": "What is the economic and commercial rationale behind material payment prices, fees and spread structures, and how explicit is that rationale?",
+    "question": "How do you decide what to charge for a payment product, service or transaction?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably explain the commercial rationale behind material payment prices, fees or spread structures."
+        "text": "Pricing is largely a collection of rates, fees or negotiated terms without a clear franchise-wide rationale for how material payment services should be priced."
       },
       {
         "value": 1,
-        "text": "Pricing is largely inherited, negotiated case by case or driven by precedent; rationale is difficult to trace beyond individual deals."
+        "text": "Pricing decisions rely heavily on precedent, sales negotiation or individual product practices, with limited consistency in the economic or client logic applied."
       },
       {
         "value": 2,
-        "text": "Defined pricing logic exists for important products/segments, but application, segmentation or linkage to commercial objectives/economics is inconsistent."
+        "text": "Defined pricing approaches exist for major products or client groups, but architecture, exception logic or economic rationale still varies materially across the franchise."
       },
       {
         "value": 3,
-        "text": "Across most material payment activity, management can trace pricing structures and decisions to defined commercial objectives and relevant client/economic considerations, including FX/spread treatment where applicable."
+        "text": "A coherent pricing architecture covers most material payment services, with clear logic for rates, fees, spreads, packages and material exceptions."
       },
       {
         "value": 4,
-        "text": "Pricing architecture is consistently differentiated where evidence supports it, exceptions are visible in context, and management tests whether structures remain aligned with proposition, economics and strategic objectives."
+        "text": "Pricing decisions consistently connect client value, competitive context and franchise economics, and exception authority is explicit enough to preserve the intended architecture."
       },
       {
         "value": 5,
-        "text": "Pricing architecture is deliberately adaptive: management can change structures as payment models, client behavior, costs, FX economics or competitive conditions evolve and can test whether changes deliver the intended commercial effect."
+        "text": "Pricing architecture is deliberately revisited as client behavior, costs, competition, rails and revenue models change, and realized outcomes are used to confirm whether pricing changes produced the intended commercial and economic effect."
       }
     ],
     "structural_na_allowed": false,
@@ -457,31 +457,31 @@
   {
     "construct_id": "RM3",
     "construct_name": "Revenue Concentration, Dependency & Sensitivity",
-    "question": "Where is payment revenue concentrated or dependent, and how well does the franchise understand its sensitivity to changes in clients, products, currencies, corridors, pricing mechanisms or external drivers?",
+    "question": "Where is payments revenue concentrated, and how do you know what could materially change it?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably identify material concentrations or dependencies in payments revenue or how key revenue drivers would respond to plausible change."
+        "text": "The franchise cannot reliably identify where payment revenue depends heavily on particular clients, products, flows, fee types, spreads or market conditions."
       },
       {
         "value": 1,
-        "text": "Major concentrations are known at a headline level, but dependency and sensitivity are assessed mainly after revenue moves or through ad hoc analysis."
+        "text": "Concentrations become visible mainly through large-client reviews, revenue events or ad hoc analysis rather than a recurring portfolio view."
       },
       {
         "value": 2,
-        "text": "Important client/product/driver concentrations and selected sensitivities are visible, but material currency, corridor, pricing, volume or behavioral dependencies are inconsistently evaluated."
+        "text": "Material concentrations are identified in important areas, but dependency and sensitivity are not consistently measured across the portfolio."
       },
       {
         "value": 3,
-        "text": "Management can identify material revenue concentrations and dependencies across most relevant scope and evaluate how important revenue components would respond to meaningful changes in key drivers."
+        "text": "Most significant revenue dependencies are visible by the relevant client, product, flow and revenue-driver dimensions, including how exposed they are to plausible changes."
       },
       {
         "value": 4,
-        "text": "Concentration/dependency evidence is consistently segmented and used in pricing, portfolio, investment and commercial decisions; interacting sensitivities and second-order effects are considered where material."
+        "text": "Concentration and sensitivity evidence is incorporated into pricing, client, portfolio and investment decisions rather than treated only as a reporting metric."
       },
       {
         "value": 5,
-        "text": "Revenue dependency is actively managed as the franchise evolves: emerging concentrations are detected early, sensitivity assumptions are tested against observed behavior, and management can distinguish diversification choices from concentrations it deliberately accepts."
+        "text": "As the revenue mix changes, the franchise actively tests where new dependencies are forming and whether diversification, pricing or portfolio assumptions still hold."
       }
     ],
     "structural_na_allowed": false,
@@ -492,31 +492,31 @@
   {
     "construct_id": "RM4",
     "construct_name": "Payment Monetization Depth",
-    "question": "Which economically relevant monetization opportunities are already embedded in payment activity and payment relationships, and how deliberately are they identified and evaluated?",
+    "question": "How do you identify the different ways a payment product or client relationship can generate economic value?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish a systematic way of identifying economically relevant monetization opportunities inherent in existing payment activity or relationships."
+        "text": "Payment capabilities are offered without a reliable view of whether the franchise captures the economic value those capabilities can reasonably support."
       },
       {
         "value": 1,
-        "text": "Opportunities are identified mainly through individual sales/pricing events or obvious fee actions; the franchise lacks a repeatable view of where payment activity itself may support economic value."
+        "text": "Monetization depends mainly on standard fees, negotiated pricing or individual commercial judgment, leaving important sources of value inconsistently captured."
       },
       {
         "value": 2,
-        "text": "Structured monetization analysis exists for important products/clients or revenue components, including FX where relevant, but coverage or decision use is inconsistent."
+        "text": "Additional monetization opportunities are recognized for major capabilities or client groups, but they are pursued unevenly or without a consistent economic rationale."
       },
       {
         "value": 3,
-        "text": "Across most material payment activity, management systematically identifies and evaluates legitimate monetization opportunities inherent in the payment proposition, usage or economics, while distinguishing them from general relationship expansion."
+        "text": "Across most material propositions, the franchise deliberately considers the relevant fee, spread, balance, FX or service-value opportunities rather than relying on a single revenue mechanism."
       },
       {
         "value": 4,
-        "text": "Monetization opportunities are evaluated consistently against client value, competitive context, realization, cost and strategic considerations, and management can explain why identified opportunities are pursued or deliberately not pursued."
+        "text": "Monetization choices are connected to client value, usage, competitive context and cost-to-serve, allowing the franchise to distinguish sustainable value capture from simple price expansion."
       },
       {
         "value": 5,
-        "text": "Monetization is managed as an adaptive franchise capability: management detects changes in payment value/economics, tests new revenue structures or value propositions where justified, measures realization, and avoids treating price extraction as a substitute for client value."
+        "text": "As payment models and client behaviors evolve, new monetization mechanisms are tested and legacy ones are reconsidered when they no longer reflect how value is created or consumed."
       }
     ],
     "structural_na_allowed": false,
@@ -527,31 +527,31 @@
   {
     "construct_id": "RM5",
     "construct_name": "Pricing & Revenue Realization Integrity",
-    "question": "To what extent does realized payment revenue match intended pricing, fee and spread economics after discounts, waivers, overrides, billing mechanics and other realization points?",
+    "question": "After pricing is approved, how do you check that the client is being billed as intended?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably reconcile intended material payment pricing/revenue terms with what is actually realized."
+        "text": "No reliable way to reconcile approved pricing with what the client is actually billed or charged."
       },
       {
         "value": 1,
-        "text": "Leakage is discovered mainly through client issues, billing corrections, deal reviews or ad hoc reconciliation; visibility is fragmented."
+        "text": "Differences are usually found through client disputes, billing reviews or manual checks."
       },
       {
         "value": 2,
-        "text": "Realization is monitored for important fees/products or selected spread components, but discounts, waivers, overrides, billing or FX realization are not consistently connected across material scope."
+        "text": "Pricing and billing exceptions are checked for important products or client arrangements, but coverage and follow-up vary."
       },
       {
         "value": 3,
-        "text": "Management can reconcile intended versus realized payment revenue across most material pricing components and identify meaningful discounts, waivers, overrides, billing leakage or spread-realization differences."
+        "text": "Across most material pricing, approved terms can be traced through setup and billing, with exceptions assigned to the appropriate owner."
       },
       {
         "value": 4,
-        "text": "Realization evidence is consistently segmented and used to distinguish deliberate commercial concessions from unintended leakage; recurring differences inform pricing, billing, control or client-management decisions."
+        "text": "Recurring billing differences, overrides and pricing exceptions are monitored across the portfolio and routed to the function responsible for the issue."
       },
       {
         "value": 5,
-        "text": "Revenue realization is managed as a closed loop: material intent-to-realization differences are detected early, root questions are routed to the appropriate owner for examination, remediation effectiveness is verified, and pricing architecture learns from recurring realization patterns."
+        "text": "Recurring issues are used to improve how pricing is approved, set up and billed as products and commercial arrangements change."
       }
     ],
     "structural_na_allowed": false,
@@ -562,31 +562,31 @@
   {
     "construct_id": "RM6",
     "construct_name": "Revenue-Model Adaptability",
-    "question": "As client behavior, market structure and payment models evolve, how adaptable is the franchise revenue model by deliberate management choice?",
+    "question": "When client behavior or payment models change, how do you decide whether the way you make money also needs to change?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish how the current payments revenue model would adapt if existing charging bases or revenue sources became less viable."
+        "text": "The franchise has little visibility into whether its current revenue model will remain viable as payment economics, client behavior or market structure change."
       },
       {
         "value": 1,
-        "text": "Revenue-model change is primarily reactive to competitive pressure, client demands or erosion in existing economics; alternatives are considered case by case."
+        "text": "Adaptation is mostly reactive, typically following margin pressure, competitive moves, regulatory change or the emergence of a new payment model."
       },
       {
         "value": 2,
-        "text": "Alternative revenue structures are evaluated for important products/use cases, but criteria, experimentation or franchise-wide applicability are inconsistent."
+        "text": "Alternative revenue approaches are considered for important areas, but evaluation is episodic or disconnected from a broader view of franchise economics."
       },
       {
         "value": 3,
-        "text": "Management can deliberately evaluate and implement alternative payment revenue structures across most material areas when client value, payment models or economics change."
+        "text": "Material changes in payment economics are assessed against the existing revenue model, and credible alternatives can be evaluated before the current model becomes untenable."
       },
       {
         "value": 4,
-        "text": "Revenue-model alternatives are tested against client value, realization, cost, risk and strategic implications, with explicit evidence for retaining as well as changing existing models."
+        "text": "Revenue-model choices are tested across client value, competitive position, cost, balance-sheet effects and implementation feasibility before material shifts are made."
       },
       {
         "value": 5,
-        "text": "The franchise maintains strategic monetization optionality: management systematically anticipates structural shifts, tests viable revenue models before legacy economics force change, and incorporates learning into future proposition and investment choices."
+        "text": "The franchise maintains strategic options for how it earns from payments and deliberately adjusts the revenue model as evidence shows that value creation, client behavior or market structure is changing."
       }
     ],
     "structural_na_allowed": false,
@@ -597,31 +597,31 @@
   {
     "construct_id": "NS1",
     "construct_name": "Payment Capability Portfolio Fit & Positioning",
-    "question": "Does the current payment capability portfolio and network/rail participation fit the franchise\u2019s material client needs, geographies, use cases and intended strategic position?",
+    "question": "How do you know whether your current payment products, rails and network access fit the clients, markets and use cases you want to serve?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish a reliable portfolio-level view of whether current payment capabilities and network participation fit the franchise's material client needs, geographies, use cases and strategic position."
+        "text": "The franchise does not have a reliable portfolio view of where its payment capabilities fit, overlap or leave material gaps against the clients and markets it intends to serve."
       },
       {
         "value": 1,
-        "text": "The portfolio is understood mainly as a list of available capabilities/rails; fit is inferred from historical presence, individual client demand or competitor activity."
+        "text": "Positioning is understood mainly product by product, making portfolio overlap, gaps and relative roles difficult to see consistently."
       },
       {
         "value": 2,
-        "text": "Management evaluates portfolio fit for important capabilities or markets using some client/market/competitive evidence, but material gaps, overlaps or positioning choices are inconsistently assessed."
+        "text": "Major capabilities have defined positions for important segments or use cases, but the overall portfolio logic remains incomplete or uneven."
       },
       {
         "value": 3,
-        "text": "Across most material scope, management can explain how the current payment-capability/network portfolio fits target client needs, geographies, use cases and intended strategic positioning, including meaningful gaps or deliberate non-participation."
+        "text": "Most material capabilities have a clear portfolio role tied to target clients, use cases and the proposition, including where multiple rails or products legitimately coexist."
       },
       {
         "value": 4,
-        "text": "Portfolio fit is consistently tested using client, market, competitive, adoption, economic and operating evidence; management can distinguish required capability from feature parity and can explain deliberate gaps or differentiation."
+        "text": "Portfolio positioning is used to make explicit choices about overlap, differentiation, simplification and where the franchise should or should not compete."
       },
       {
         "value": 5,
-        "text": "The portfolio is managed as an evolving strategic system: management detects shifts in client use cases, network economics and competitive alternatives early, continuously tests portfolio fit, and deliberately reshapes positioning without equating breadth with strength."
+        "text": "Positioning is deliberately re-tested as client needs, rails and competitive models evolve, allowing the franchise to reshape its capability portfolio without treating every new option as an automatic addition."
       }
     ],
     "structural_na_allowed": false,
@@ -632,31 +632,31 @@
   {
     "construct_id": "NS2",
     "construct_name": "Payment Capability Add / Maintain / Retire Decisions",
-    "question": "What evidence governs decisions to add, materially change, maintain, partner for or retire payment capabilities and network participation?",
+    "question": "What drives the decision to add, change, keep, partner for or retire a payment capability or rail connection?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish consistent criteria for adding, maintaining, partnering for or retiring material payment capabilities/network participation."
+        "text": "Capabilities are added, maintained or retired without a consistent basis for deciding what belongs in the payments portfolio."
       },
       {
         "value": 1,
-        "text": "Decisions are primarily triggered by individual client demands, competitor moves, vendor/network availability or urgent obsolescence, with limited common decision evidence."
+        "text": "Choices are driven mainly by client requests, competitive pressure, legacy commitments or individual sponsorship."
       },
       {
         "value": 2,
-        "text": "Defined criteria are used for important capability decisions, but relevant client, strategic, economic, technical, operating or dependency evidence is inconsistently integrated."
+        "text": "Defined criteria are used for major capability decisions, but economic, client, strategic, operating or dependency evidence is not consistently brought together."
       },
       {
         "value": 3,
-        "text": "Most material add/maintain/partner/retire decisions use explicit criteria that integrate the relevant client, strategic, economic, technical, operating and dependency considerations."
+        "text": "Material add, maintain and retire decisions use explicit evidence on client value, economics, strategic fit, operating implications and dependencies."
       },
       {
         "value": 4,
-        "text": "Decision criteria are consistently applied and prior capability decisions are revisited against adoption, economics, operating evidence and market change; management can defend both investment and deliberate non-investment."
+        "text": "Portfolio choices also make opportunity cost and the consequences of retaining legacy capabilities visible, including deliberate decisions to maintain something that is not expected to grow."
       },
       {
         "value": 5,
-        "text": "Capability lifecycle management is adaptive: management anticipates when existing participation or capabilities may lose strategic value, tests alternatives before forced change, and uses evidence from prior decisions to refine future portfolio choices."
+        "text": "The decision framework adapts as payment models change, and evidence from prior build, partner, maintain or exit choices is used to refine the criteria applied to future portfolio decisions."
       }
     ],
     "structural_na_allowed": false,
@@ -667,31 +667,31 @@
   {
     "construct_id": "NS3",
     "construct_name": "Emerging Payment Models & Strategic Optionality",
-    "question": "When emerging payment models or structural shifts appear, how deliberately does the franchise decide whether to observe, experiment, prepare, partner, invest or decline?",
+    "question": "When a new payment model or major market shift appears, how do you decide whether to watch it, test it, prepare for it, invest in it or stay out?",
     "options": [
       {
         "value": 0,
-        "text": "Management lacks a structured view of emerging payment models or structural shifts that could materially affect the franchise."
+        "text": "Emerging payment models are not assessed in a structured way, so the franchise has no reliable basis for deciding whether they matter."
       },
       {
         "value": 1,
-        "text": "Emerging models are monitored mainly through industry news, vendors, networks or isolated innovation activity; implications for the franchise are not consistently translated into decisions."
+        "text": "New models are followed mainly through market news, individual interest or competitor activity, with little connection to franchise decisions."
       },
       {
         "value": 2,
-        "text": "Management evaluates selected emerging models and can articulate some potential implications, but relevance criteria, evidence or links to portfolio/investment decisions are inconsistent."
+        "text": "Structured evaluation occurs for selected developments, but strategic relevance, timing or the appropriate posture is not consistently established."
       },
       {
         "value": 3,
-        "text": "Management systematically evaluates material emerging payment models and structural shifts against the franchise's client needs, economics, infrastructure, operating model and strategic position and can make explicit observe/prepare/experiment/invest/decline decisions."
+        "text": "Material emerging models are evaluated against client relevance, economics, risk, operating implications and strategic fit, leading to an explicit posture such as observe, prepare, experiment, partner, invest or decline."
       },
       {
         "value": 4,
-        "text": "Emerging-model decisions are evidence-based, revisited as external conditions change, and connected to technical, commercial and operating optionality without requiring premature product commitment."
+        "text": "Those positions are revisited as evidence changes, with dependencies and option value made explicit before larger commitments are made."
       },
       {
         "value": 5,
-        "text": "Strategic optionality is actively managed: management identifies structural change early, tests assumptions through proportionate evidence/experimentation, preserves viable options where warranted and can deliberately decline trends that do not create sufficient franchise value."
+        "text": "The franchise preserves strategic optionality by learning early and adjusting its posture as models mature, without requiring premature adoption or allowing legacy assumptions to close off credible future choices."
       }
     ],
     "structural_na_allowed": false,
@@ -702,31 +702,31 @@
   {
     "construct_id": "PE1",
     "construct_name": "Infrastructure & Technical Extensibility",
-    "question": "When material new capabilities, use cases or connectivity needs arise, how readily can the existing payment infrastructure support them without disproportionate foundational change?",
+    "question": "When a new payment capability, use case or connection is needed, how much change does the existing infrastructure require to support it?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish whether the current payment infrastructure could support material new capabilities, use cases or connectivity needs; architecture constraints and dependencies are largely unknown or undocumented."
+        "text": "The technical environment cannot reliably support material changes in payment products, rails or integration without significant bespoke effort or disruption."
       },
       {
         "value": 1,
-        "text": "Known constraints are identified mainly through individual projects or incidents. Management has partial technical knowledge but no reliable franchise view of where foundational change would be required."
+        "text": "Extensibility depends heavily on individual systems, teams or workarounds, making change effort difficult to predict."
       },
       {
         "value": 2,
-        "text": "Major platforms and constraints are understood for important parts of the franchise, and some reuse/extensibility is demonstrated, but assessment is inconsistent across material capabilities, geographies or connectivity patterns."
+        "text": "Important platforms support defined forms of extension, but constraints and dependencies remain uneven across the architecture."
       },
       {
         "value": 3,
-        "text": "Management has a defined, evidence-based view of material infrastructure dependencies and can assess whether significant new payment capabilities, use cases or connectivity can be supported through extension versus foundational change across most material scope."
+        "text": "Most material payment capabilities can be extended or integrated through understood interfaces, components and dependencies without redesigning the surrounding environment each time."
       },
       {
         "value": 4,
-        "text": "The extensibility view is consistently maintained across material scope and is used in architecture, investment and capability decisions, including explicit trade-offs among reuse, modernization, integration complexity and structural constraints."
+        "text": "Architecture choices explicitly consider reuse, interoperability and the cost of future change, and recurring constraints are visible in product and investment decisions."
       },
       {
         "value": 5,
-        "text": "Extensibility is treated as a managed franchise property: architecture evidence is current, decision use is consistent, material constraints are surfaced before commitments, and management can deliberately preserve or create optionality as payment requirements evolve."
+        "text": "Technical extensibility is deliberately reassessed as rails, standards and operating models evolve, allowing the franchise to adopt or integrate new capabilities without accumulating avoidable structural rigidity."
       }
     ],
     "structural_na_allowed": false,
@@ -737,31 +737,31 @@
   {
     "construct_id": "PE2",
     "construct_name": "Payment Processing & Service Performance Management",
-    "question": "What visibility does the franchise have into how material payment flows are executing and where processing or service performance differs meaningfully?",
+    "question": "How do you know when payment processing or service performance is not meeting expectations?",
     "options": [
       {
         "value": 0,
-        "text": "Management lacks reliable evidence on how material payment flows are executing. Processing/service issues are primarily discovered through incidents, complaints or ad hoc investigation."
+        "text": "No reliable way to tell across material payment activity."
       },
       {
         "value": 1,
-        "text": "A limited set of operational measures exists, but coverage is fragmented, definitions are inconsistent, or evidence is too aggregated to support a reliable franchise view."
+        "text": "Usually when there is an incident, client complaint or visible service problem."
       },
       {
         "value": 2,
-        "text": "Core processing/service measures are available for important flows and recurring issues can be identified, but material gaps remain in coverage, segmentation, consistency or linkage to management action."
+        "text": "Processing and service measures exist for important activities, but coverage, thresholds or ownership vary."
       },
       {
         "value": 3,
-        "text": "Management has a defined set of relevant processing/service evidence across most material flows and can distinguish meaningful patterns in execution, exceptions, investigations, timeliness or availability sufficiently to support routine management decisions."
+        "text": "Material payment activity is measured against defined expectations, with clear ownership for the results."
       },
       {
         "value": 4,
-        "text": "Evidence is consistently segmented at decision-useful levels across material scope, trends and concentrations are actively evaluated, and findings inform product, service, operating-model or client-management decisions where relevant."
+        "text": "Performance is reviewed alongside client impact, processing conditions and dependencies so recurring deterioration can be separated from isolated events and routed to the right owner."
       },
       {
         "value": 5,
-        "text": "Processing/service performance is managed as an integrated franchise capability: evidence is current and decision-useful, emerging changes are detected early, cross-functional decisions use the same operating facts, and management can test whether interventions actually changed the relevant execution state."
+        "text": "Early performance signals are tracked so emerging processing or service issues can be identified before they are fully reflected in client-facing outcomes."
       }
     ],
     "structural_na_allowed": false,
@@ -772,31 +772,31 @@
   {
     "construct_id": "PE3",
     "construct_name": "Payment Data & Message Value Realization",
-    "question": "To what extent is payment data and message information made usable for material payment purposes rather than merely captured or transported?",
+    "question": "How is payment data used beyond simply carrying or recording the transaction?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish what material payment data is retained, lost, transformed or usable across the payment lifecycle, and use of payment data is largely incidental."
+        "text": "Payment data and message content are treated primarily as processing inputs, with little reliable visibility into their broader operational, client or commercial value."
       },
       {
         "value": 1,
-        "text": "Useful payment data is available in isolated systems or use cases, but management lacks a consistent view of data quality, preservation or practical use across material flows."
+        "text": "Useful data is extracted for selected needs or investigations, but access and interpretation depend heavily on individual systems or teams."
       },
       {
         "value": 2,
-        "text": "Important payment data is usable for several operational or client purposes, but coverage is uneven and known gaps in structure, preservation, accessibility or ownership limit broader use."
+        "text": "Structured use exists for important data elements or message standards, although coverage and reuse are inconsistent across products or workflows."
       },
       {
         "value": 3,
-        "text": "Management understands the material payment data available across most core flows, known limitations are visible, and relevant data is deliberately used for multiple legitimate purposes such as processing, reconciliation, investigations, controls or client information."
+        "text": "Material payment data, including relevant message content such as ISO 20022 or SWIFT information where applicable, is accessible and used across defined operational, client, control or commercial purposes."
       },
       {
         "value": 4,
-        "text": "Payment data is consistently preserved/made usable across material scope and is intentionally reused across operational, control, client and management decisions, with material data limitations incorporated into change priorities."
+        "text": "Data is connected across the payment lifecycle so the franchise can derive reusable insight rather than repeatedly reconstructing the same information for individual use cases."
       },
       {
         "value": 5,
-        "text": "Payment data is managed as a reusable franchise asset: management can trace material data through the payment lifecycle, deliberately expand decision/use-case value, measure whether data improvements resolve identified limitations, and preserve optionality as standards and payment models evolve."
+        "text": "As message standards and data availability evolve, the franchise tests new uses and governance requirements, then uses realized outcomes to confirm whether those uses created the intended operational, client, control or commercial value."
       }
     ],
     "structural_na_allowed": false,
@@ -807,31 +807,31 @@
   {
     "construct_id": "PE4",
     "construct_name": "Payments Control Integration & Performance",
-    "question": "Are payment-specific controls integrated into the relevant workflows and data in a way that makes both their operating performance and the friction they create visible?",
+    "question": "How do you know whether payment controls are working as intended and where they are creating unnecessary friction?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish how material payment-specific controls operate within payment flows or what operating friction/performance they create; control operation is largely treated as a separate specialist domain."
+        "text": "Payment controls operate without a reliable view of whether they are integrated into the end-to-end processing environment or performing as intended."
       },
       {
         "value": 1,
-        "text": "Key controls are known, but integration with payment workflows/data and their operating consequences are visible mainly through incidents, escalations or specialist reports."
+        "text": "Control performance becomes visible mainly through incidents, testing findings or manual review after an issue has surfaced."
       },
       {
         "value": 2,
-        "text": "Management has evidence for important controls and can identify some workflow/data dependencies and friction, but visibility or joint evaluation is inconsistent across material payment flows."
+        "text": "Key controls and performance measures are defined for important activities, but integration, ownership or evidence is inconsistent across the payment flow."
       },
       {
         "value": 3,
-        "text": "Material payment-specific controls are mapped to relevant payment workflows/data across most core scope, and management can evaluate their operating performance and friction sufficiently to support routine control/operations decisions."
+        "text": "Material payment controls are embedded in the relevant process and have defined performance evidence, with accountability assigned to the appropriate Operations, Technology, Product, Risk or control owner."
       },
       {
         "value": 4,
-        "text": "Control integration and operating evidence are consistently evaluated across material scope; changes consider both control intent and payment-flow consequences, and recurring friction/performance patterns inform tuning, workflow or product decisions where permitted."
+        "text": "Control performance is evaluated alongside processing and dependency evidence so recurring weaknesses, overrides or friction can be distinguished and routed to the function that owns the condition."
       },
       {
         "value": 5,
-        "text": "Payment-control integration is managed as an end-to-end franchise property: relevant control and payment evidence is jointly understood, material changes are tested for intended and unintended operating effects, and management can distinguish control requirements from avoidable processing/client friction."
+        "text": "Early signals such as a rising rate of exceptions, overrides or near-miss patterns are monitored so emerging control weakness or friction surfaces before it accumulates into incidents, audit findings or client impact."
       }
     ],
     "structural_na_allowed": false,
@@ -842,31 +842,31 @@
   {
     "construct_id": "PE5",
     "construct_name": "Payment Access & Connectivity Fit",
-    "question": "Do the ways clients initiate, authorize, receive, manage and integrate payment activity fit their material workflows and use cases?",
+    "question": "How well do the ways clients initiate, approve, receive and manage payments fit how they actually work?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish how target clients need to initiate, authorize, receive, manage or integrate payment activity, or whether current access mechanisms fit those workflows."
+        "text": "Client access and connectivity options are not reliably matched to the workflows, capabilities or operating needs they are intended to support."
       },
       {
         "value": 1,
-        "text": "Access needs are understood for selected clients or channels, but the franchise relies mainly on product/channel availability rather than a consistent view of workflow fit."
+        "text": "Access choices are driven mainly by available channels, existing connections or individual client requests."
       },
       {
         "value": 2,
-        "text": "Material access/connectivity needs are understood for important segments/use cases and known gaps can be identified, but coverage, segmentation or decision use is inconsistent."
+        "text": "Fit is evaluated for important channels or client groups, but workflow, integration, security or service implications are not consistently considered together."
       },
       {
         "value": 3,
-        "text": "Management has a defined view of payment access/connectivity requirements across most target segments and material use cases and can assess whether current mechanisms fit those workflows, including known gaps or workarounds."
+        "text": "Most material clients and use cases have access and connectivity options that fit the intended payment workflow and capability, with relevant technical and operating requirements understood."
       },
       {
         "value": 4,
-        "text": "Access/connectivity fit is consistently evaluated across material scope and informs proposition, onboarding, integration and investment decisions without favoring a particular technology or channel."
+        "text": "Access choices are evaluated across client experience, integration effort, resilience, control and economics, making trade-offs among channels and connectivity models explicit."
       },
       {
         "value": 5,
-        "text": "Access/connectivity is managed as an evolving client-workflow capability: evidence from client use, onboarding/integration and changing workflows is continuously incorporated into decisions, and management can deliberately distinguish where new access is valuable from where existing mechanisms are sufficient."
+        "text": "As client technology and payment models change, connectivity strategy is deliberately revisited so new access methods can be adopted, partnered for or avoided based on evidence rather than channel proliferation."
       }
     ],
     "structural_na_allowed": false,
@@ -877,31 +877,31 @@
   {
     "construct_id": "PE6",
     "construct_name": "Clearing, Settlement & Routing Architecture",
-    "question": "What does the franchise understand about how material flows reach clearing and settlement, including direct and indirect access, correspondents, intermediaries and routing trade-offs?",
+    "question": "How well do you understand how your payment flows reach clearing and settlement and the trade-offs in the routes they take?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish the material clearing, settlement and routing paths used by the franchise or the key intermediaries/dependencies involved."
+        "text": "Clearing, settlement and routing choices are not managed through a consistent view of their operational, economic, liquidity or resilience implications."
       },
       {
         "value": 1,
-        "text": "Major paths and counterparties are known operationally, but arrangements are largely inherited or managed transactionally and trade-offs are not evaluated through a consistent franchise lens."
+        "text": "Routes are determined mainly by legacy configuration, local expertise or immediate processing requirements."
       },
       {
         "value": 2,
-        "text": "Management understands material delivery paths for important flows and evaluates some route/access considerations, but coverage or comparison of reach, service, economics, liquidity, transparency and dependency trade-offs is incomplete."
+        "text": "Alternative routes and settlement options are understood for important flows, but the criteria for choosing among them are inconsistent or incomplete."
       },
       {
         "value": 3,
-        "text": "Management has a defined view of material clearing, settlement and routing architecture across most core flows and uses explicit criteria to evaluate relevant trade-offs among access, reach, service, economics, liquidity, transparency and dependency."
+        "text": "Material payment flows have defined routing and settlement logic that considers service requirements, cost, liquidity, risk and operational dependencies."
       },
       {
         "value": 4,
-        "text": "Architecture choices are consistently evaluated across material currencies/flows and are revisited when volumes, client needs, economics, infrastructure or dependencies change; route/access decisions are traceable to evidence."
+        "text": "Routing choices are actively compared where alternatives exist, and changes in volume, cost, liquidity or resilience conditions can trigger a different route or settlement approach."
       },
       {
         "value": 5,
-        "text": "Clearing, settlement and routing are managed as a deliberate franchise architecture: management can compare meaningful alternatives, understand second-order trade-offs, identify structural concentrations or constraints before they become commitments, and adapt delivery paths as conditions change."
+        "text": "The architecture is re-evaluated as rails, correspondent options, liquidity conditions and market infrastructure evolve, preserving the ability to change routing without treating historical configuration as permanent."
       }
     ],
     "structural_na_allowed": false,
@@ -912,31 +912,31 @@
   {
     "construct_id": "PE7",
     "construct_name": "Payment Delivery Resilience & Dependency",
-    "question": "Which dependencies are critical to material payment delivery, and how well are continuity, substitution and recovery arrangements understood and tested around them?",
+    "question": "Which dependencies could interrupt material payment delivery, and how do you know the business can continue or recover if one fails?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably identify critical dependencies sustaining material payment delivery and cannot establish workable continuity/recovery arrangements for them."
+        "text": "Material dependencies that could disrupt payment delivery are not visible in a reliable end-to-end view."
       },
       {
         "value": 1,
-        "text": "Selected dependencies or recovery procedures are known, but one or both sides are largely reactive, person-dependent or untested; material dependencies may lack credible fallback."
+        "text": "Dependencies become clear mainly during incidents, outages or supplier problems, when the impact is already being experienced."
       },
       {
         "value": 2,
-        "text": "Critical dependencies and continuity/recovery arrangements are defined for important services or flows, but coverage, concentration/substitutability analysis, testing or linkage between dependency and recovery is materially incomplete."
+        "text": "Critical dependencies are identified for important services, but cross-functional ownership, concentration or recovery implications are not consistently understood."
       },
       {
         "value": 3,
-        "text": "Across most material payment delivery, management identifies critical internal/external/people/knowledge dependencies, understands material concentration or substitutability, and maintains tested continuity, fallback or recovery arrangements linked to those dependencies."
+        "text": "Material payment services have an end-to-end dependency view covering relevant internal platforms, operations, third parties, market infrastructure and cyber-related delivery dependencies, with accountable owners identified."
       },
       {
         "value": 4,
-        "text": "Dependency and recovery evidence is consistently integrated: material concentrations and substitution options are evaluated, recovery/fallback arrangements are tested against realistic disruption scenarios, and test/incident learning changes dependency or continuity decisions."
+        "text": "Concentration, substitution and recovery constraints are evaluated across those dependencies so resilience decisions reflect the actual delivery chain rather than individual component availability."
       },
       {
         "value": 5,
-        "text": "The franchise adaptively manages delivery resilience as an integrated system: emerging dependencies and concentrations are detected early, viable substitution/recovery options are deliberately preserved, testing validates restoration assumptions, and learning systematically updates architecture, sourcing and continuity choices."
+        "text": "Dependency and resilience assumptions are actively tested as architecture, providers, threats and payment models change, and material shifts trigger reassessment of recovery and substitution options."
       }
     ],
     "structural_na_allowed": false,
@@ -947,31 +947,31 @@
   {
     "construct_id": "BL1",
     "construct_name": "Payment-Generated Balance Quality, Behavior & Stability",
-    "question": "Where payment-associated balances are relevant, how well does the franchise understand their nature, behavior and stability?",
+    "question": "For balances generated or held because of payment activity, how well do you understand how those balances behave and how stable they are?",
     "options": [
       {
         "value": 0,
-        "text": "Where payment-associated balances are economically relevant, management cannot reliably distinguish their nature, behavior or stability."
+        "text": "The franchise cannot reliably distinguish which payment-associated balances are operationally connected to client payment activity or how stable those balances are."
       },
       {
         "value": 1,
-        "text": "Balances are visible at headline relationship/product level, but their behavior, persistence or connection to payment activity is largely inferred or examined reactively."
+        "text": "Balance behavior is inferred mainly from aggregate deposits or relationship knowledge, with limited separation of payment-driven funds from other balances."
       },
       {
         "value": 2,
-        "text": "Management can characterize balance behavior for important payment relationships/segments, but segmentation, attribution to payment activity, stability evidence or stress behavior is inconsistent."
+        "text": "Operational balance patterns are identified for important clients or segments, but definitions, segmentation or stability measures are inconsistent."
       },
       {
         "value": 3,
-        "text": "Across most material payment-associated balances, management can distinguish relevant balance types/behaviors and assess persistence, volatility and stability using recurring evidence."
+        "text": "Most material payment-associated balances can be identified and their behavior assessed by relevant client, product or use-case characteristics."
       },
       {
         "value": 4,
-        "text": "Balance behavior is consistently segmented and connected to client/payment activity, seasonality and changing conditions; management can distinguish structural value from transient balances and uses that evidence in franchise decisions."
+        "text": "Balance quality and stability are analyzed through changes in flows, seasonality and client behavior, allowing operational balances to be distinguished from less durable funding."
       },
       {
         "value": 5,
-        "text": "Payment-associated balance behavior is managed as an adaptive evidence set: assumptions about persistence/stability are tested against observed and stressed behavior, changes are detected early, and management updates commercial/economic treatment accordingly."
+        "text": "The franchise continuously re-tests balance behavior as client activity, rates and payment models change, so assumptions about operational value are updated before they become embedded in commercial or funding decisions."
       }
     ],
     "structural_na_allowed": true,
@@ -982,31 +982,31 @@
   {
     "construct_id": "BL2",
     "construct_name": "Institutional Funding Value of Payment-Associated Balances",
-    "question": "What evidence supports the institutional funding value attributed to payment-associated balances and to the payments franchise?",
+    "question": "How do you determine the funding value created by balances associated with the payments business?",
     "options": [
       {
         "value": 0,
-        "text": "Where payment-associated balances are relevant, management cannot establish their funding value or how that value is attributed to the payments franchise."
+        "text": "The institution cannot reliably establish the funding value, if any, of balances associated with payment activity."
       },
       {
         "value": 1,
-        "text": "Funding value is recognized conceptually or through broad transfer-pricing conventions, but attribution to material payment relationships/activity is highly aggregated or opaque."
+        "text": "Funding value is inferred mainly from aggregate deposit levels or broad treasury assumptions rather than payment-specific balance behavior."
       },
       {
         "value": 2,
-        "text": "Funding value is quantified for important balance pools or relationships, but methodology, behavioral assumptions, segmentation or franchise attribution is inconsistent."
+        "text": "Important payment-associated balances are evaluated for funding value, but treatment, transfer pricing or behavioral assumptions vary across segments or products."
       },
       {
         "value": 3,
-        "text": "Management can establish the funding value of most material payment-associated balances using defined methodology and can connect that value to the payments franchise at a decision-useful level."
+        "text": "Treasury/Finance and the Payments business use a defined basis for recognizing the funding value of material payment-associated balances, including relevant behavioral and liquidity characteristics."
       },
       {
         "value": 4,
-        "text": "Funding value is consistently evaluated using current behavioral/economic assumptions, differences across material balance types/segments are visible, and changes in funding conditions are incorporated into franchise economics."
+        "text": "Funding value is consistently reflected in commercial and portfolio decisions where material, with the assumptions and ownership between Payments and Treasury/Finance explicit."
       },
       {
         "value": 5,
-        "text": "Funding-value attribution is adaptive and decision-useful: assumptions are tested against observed behavior and institutional funding conditions, material changes are reflected promptly, and management can distinguish payments-generated value from value attributable to other relationship components."
+        "text": "Behavioral and funding assumptions are re-tested as rates, liquidity conditions, client behavior and regulation change, allowing recognized value to move when the evidence changes."
       }
     ],
     "structural_na_allowed": true,
@@ -1017,31 +1017,31 @@
   {
     "construct_id": "BL3",
     "construct_name": "Payment Liquidity, Capital & Balance-Sheet Resource Consumption",
-    "question": "How visible are the liquidity, intraday liquidity, prefunding, settlement, credit, capital and other balance-sheet resources consumed by the payments franchise and its delivery model?",
+    "question": "How do you know how much liquidity, prefunding, credit, capital and other balance-sheet capacity the payments business consumes?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably establish the material liquidity, settlement, credit, capital or other balance-sheet resources consumed by the payments franchise."
+        "text": "The franchise cannot reliably identify the liquidity, capital or other balance-sheet resources consumed by material payment activities."
       },
       {
         "value": 1,
-        "text": "Major resource demands are known operationally or at aggregate level, but attribution to payment activities, flows or delivery arrangements is fragmented."
+        "text": "Resource consumption becomes visible mainly through Treasury, Finance or Risk analysis after products or flows are already established."
       },
       {
         "value": 2,
-        "text": "Important resource consumption is quantified for selected products/rails/currencies/flows, including some intraday/prefunding effects where relevant, but coverage or analytical consistency is incomplete."
+        "text": "Measures exist for important activities, but attribution and linkage to products, clients or routing choices remain incomplete."
       },
       {
         "value": 3,
-        "text": "Across most material payment activity, management can quantify relevant liquidity, intraday, prefunding, settlement, credit, capital or other balance-sheet resource consumption at a level usable for franchise decisions."
+        "text": "Material payment activities have a defined view of relevant liquidity, capital and balance-sheet resource consumption, with Treasury/Finance, Risk and Payments responsibilities clear."
       },
       {
         "value": 4,
-        "text": "Resource evidence is consistently segmented and connected to volume, timing, routing/access, client behavior and operating choices; management can evaluate material trade-offs across alternative delivery/commercial decisions."
+        "text": "Resource consumption is connected to pricing, routing, client and portfolio decisions when it is economically material rather than treated only as a central balance-sheet metric."
       },
       {
         "value": 5,
-        "text": "Resource consumption is managed as an adaptive franchise economic input: material changes are detected early, scenario effects are evaluated, and resource implications are incorporated before significant client, routing, product or investment commitments."
+        "text": "As payment flows, regulations and market conditions change, resource assumptions are re-tested so commercial decisions reflect current rather than historical balance-sheet economics."
       }
     ],
     "structural_na_allowed": false,
@@ -1052,31 +1052,31 @@
   {
     "construct_id": "BL4",
     "construct_name": "Balance-Sheet Economics in Payment Commercial Decisions",
-    "question": "When material payment pricing, client, proposition and investment decisions are made, how consistently do balance contribution, funding value and resource consumption enter the decision?",
+    "question": "When making payment pricing, client, product or investment decisions, how are balance value and balance-sheet costs taken into account?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot demonstrate that relevant payments balance-sheet economics materially enter commercial or investment decisions."
+        "text": "Material payment commercial decisions can be made without making the associated balance-sheet economics visible."
       },
       {
         "value": 1,
-        "text": "Balance-sheet considerations enter selected large deals or escalations, but use is inconsistent, highly aggregated or dependent on specialist intervention."
+        "text": "Balance-sheet effects are considered mainly for unusually large clients, products or escalations rather than through a consistent decision process."
       },
       {
         "value": 2,
-        "text": "Defined economic inputs are used for important decisions, but balance contribution, funding value and resource consumption are not consistently connected or applied across material scope."
+        "text": "Relevant balance-sheet evidence enters important decisions, but ownership, valuation or the point at which it is considered varies across the franchise."
       },
       {
         "value": 3,
-        "text": "Relevant balance-sheet contribution and resource economics are incorporated into most material payment pricing, client, proposition and investment decisions at a decision-useful level."
+        "text": "Where material, pricing, client and portfolio decisions explicitly incorporate payment-related balance, liquidity and capital economics alongside other commercial factors."
       },
       {
         "value": 4,
-        "text": "Decision use is consistent across material scope, trade-offs are explicit, assumptions are traceable, and management can explain when balance-sheet value justifies a different commercial decision and when it does not."
+        "text": "Payments and Treasury/Finance use traceable assumptions and decision rights for incorporating balance-sheet value or consumption, including cases where commercial considerations outweigh it."
       },
       {
         "value": 5,
-        "text": "Balance-sheet economics are embedded in a closed decision-learning loop: assumptions and realized behavior are compared, decision rules adapt as funding/resource conditions change, and material commercial choices reflect current rather than inherited economic treatment."
+        "text": "The role of balance-sheet economics is deliberately recalibrated as rates, liquidity, regulation and client behavior change, preventing legacy funding assumptions from silently driving current commercial choices."
       }
     ],
     "structural_na_allowed": false,
@@ -1087,31 +1087,31 @@
   {
     "construct_id": "BL5",
     "construct_name": "Payments Balance-Sheet Model Dependency & Structural Fit",
-    "question": "To what extent does the payments business model depend on particular balance-sheet contributions, funding assumptions or resource conditions, and how well is that dependency understood?",
+    "question": "How dependent is the payments business on particular balance levels, funding assumptions or balance-sheet conditions?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish whether the payments business model materially depends on particular balance contributions, funding assumptions or balance-sheet resource conditions."
+        "text": "The franchise cannot reliably identify where its payments proposition or economics depend on a particular balance-sheet model."
       },
       {
         "value": 1,
-        "text": "Major dependencies are recognized qualitatively, but their structural importance is not consistently quantified or tested."
+        "text": "Dependencies are understood mainly through individual products, markets or Treasury relationships rather than a coherent franchise view."
       },
       {
         "value": 2,
-        "text": "Important dependencies are visible and selected sensitivities are evaluated, but linkage to franchise strategy, payment mix or alternative operating/commercial models is incomplete."
+        "text": "Major dependencies are recognized, but their strategic implications or sensitivity to changing funding and liquidity conditions are not consistently assessed."
       },
       {
         "value": 3,
-        "text": "Management can identify the material balance-sheet/funding dependencies embedded in the payments business model and evaluate whether they remain coherent with the franchise's current strategy and payment mix."
+        "text": "The material ways in which the payments franchise depends on deposits, liquidity, capital or legal-entity balance sheets are explicit and understood in portfolio decisions."
       },
       {
         "value": 4,
-        "text": "Structural dependencies are consistently tested against changing funding conditions, client behavior, payment mix and resource requirements; management can distinguish deliberately accepted dependency from unexamined legacy economics."
+        "text": "Alternative structures and sensitivities are evaluated where dependencies could constrain growth, pricing, routing or proposition choices."
       },
       {
         "value": 5,
-        "text": "The franchise actively manages balance-sheet-model dependency: material structural shifts are anticipated, alternative commercial/delivery models are evaluated before constraints force change, and strategy adapts when prior economic assumptions cease to hold."
+        "text": "As the institution's funding model, regulation or payment architecture changes, the franchise re-tests whether its balance-sheet dependencies still support the intended strategy or require a different commercial or operating approach."
       }
     ],
     "structural_na_allowed": false,
@@ -1122,31 +1122,31 @@
   {
     "construct_id": "MC1",
     "construct_name": "Integrated Payment Margin Drivers",
-    "question": "What connects the principal revenue and cost components that actually drive payment margin, and is that view available at a common decision-useful level?",
+    "question": "How do you bring payments revenue and cost together to understand what is actually driving margin?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably connect material payment revenue and cost components at a common analytical level to establish what drives margin."
+        "text": "The franchise cannot reliably explain payment margin through the combined effects of revenue, direct cost, processing cost, liquidity or other material economic drivers."
       },
       {
         "value": 1,
-        "text": "Headline margin or contribution is visible, but underlying drivers are highly aggregated, manually assembled or inconsistent across material payment activity."
+        "text": "Margin is visible mainly at aggregate product or business-line level, with limited ability to explain what is moving it."
       },
       {
         "value": 2,
-        "text": "Revenue and cost components can be connected for important products, clients or flows, but analytical levels, definitions or coverage are inconsistent; cross-border/FX economics may remain disconnected where relevant."
+        "text": "Important margin drivers are identified for major products or segments, but attribution remains incomplete or inconsistent across the portfolio."
       },
       {
         "value": 3,
-        "text": "Across most material payment activity, management can connect the relevant revenue and cost components at a common analytical level and identify the principal drivers of margin."
+        "text": "Most material payment margin can be decomposed into the relevant revenue and cost drivers, including balance-sheet effects where economically applicable."
       },
       {
         "value": 4,
-        "text": "Margin-driver evidence is consistently segmented at decision-useful levels, including relevant client/product/flow/currency/corridor views, and management can distinguish structural drivers from episodic movements."
+        "text": "Changes in margin are routinely traced to pricing, volume, mix, processing, service, liquidity and other material drivers so management can distinguish structural movement from noise."
       },
       {
         "value": 5,
-        "text": "Margin-driver visibility operates as an adaptive economic system: management can flex analytical levels to the decision, detect emerging driver changes early, test assumptions against realized results and trace the effects of material commercial or operating changes."
+        "text": "When revenue and cost drivers begin to move in offsetting or reinforcing ways, that divergence is identified early, before its combined effect on margin would otherwise only become clear in hindsight."
       }
     ],
     "structural_na_allowed": false,
@@ -1157,31 +1157,31 @@
   {
     "construct_id": "MC2",
     "construct_name": "Payment Cost-to-Serve & Attribution Integrity",
-    "question": "How complete and decision-useful is the franchise\u2019s view of cost to serve across material payment products, clients, transaction types and flows?",
+    "question": "How well can you determine what it costs to serve different payment products, clients, transaction types and flows?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably establish the economically relevant cost to serve material payment activity or how major direct/indirect costs are attributed."
+        "text": "The cost of serving material payment clients, products or flows cannot be reliably attributed to the activities that create it."
       },
       {
         "value": 1,
-        "text": "Selected direct costs or broad allocations are visible, but technology, operations, support, third-party, exception/investigation or other material delivery costs are fragmented or weakly attributed."
+        "text": "Cost is understood mainly through broad allocations or local estimates, making client, product and activity economics difficult to compare."
       },
       {
         "value": 2,
-        "text": "Cost-to-serve is established for important products/clients/transaction types using defined attribution, but material cost pools, allocation logic or granularity remain inconsistent."
+        "text": "More specific cost attribution exists for important activities, but coverage, allocation logic or treatment of shared costs remains inconsistent."
       },
       {
         "value": 3,
-        "text": "Across most material payment activity, management can establish cost-to-serve using defined and explainable attribution of economically relevant direct and indirect costs at a decision-useful level."
+        "text": "Most material payment activity has a defensible cost-to-serve view that connects relevant processing, operations, technology, service and other costs to the products, clients or flows consuming them."
       },
       {
         "value": 4,
-        "text": "Attribution is consistently tested for materiality and causal relevance, differences across clients/products/flows are visible, and management can distinguish true cost variation from allocation artifacts."
+        "text": "Cost attribution is sufficiently consistent to support pricing, client, routing and portfolio decisions, with material shared-cost assumptions made explicit rather than hidden in allocations."
       },
       {
         "value": 5,
-        "text": "Cost-to-serve is managed as an adaptive evidence capability: attribution changes as delivery models and cost structures change, assumptions are validated against operational evidence, and analytical granularity can be flexed without creating false precision."
+        "text": "Cost models are recalibrated as automation, volumes, architecture and service models change, and realized cost outcomes are used to test whether attribution assumptions still reflect how the franchise is actually delivered."
       }
     ],
     "structural_na_allowed": false,
@@ -1192,31 +1192,31 @@
   {
     "construct_id": "MC3",
     "construct_name": "Payment Margin Dispersion & Variability",
-    "question": "Where do meaningful differences and changes in margin exist across clients, products, flows and other economically relevant segments, and can the franchise see them without relying on aggregate averages?",
+    "question": "How do you see where payment margins differ or change across clients, products and flows instead of relying on averages?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably establish whether margin differs materially across relevant payment clients, products or flows."
+        "text": "The franchise cannot reliably see how payment margins vary across clients, products, segments, channels or flows."
       },
       {
         "value": 1,
-        "text": "Aggregate or product-level margin is visible, but dispersion within material segments or changes over time are largely obscured."
+        "text": "Material differences are discovered mainly through individual deal reviews, repricing exercises or unusual losses."
       },
       {
         "value": 2,
-        "text": "Margin differences are visible for important segments and selected changes can be tracked, but coverage, comparability or interpretation of variability is inconsistent."
+        "text": "Margin dispersion is visible for important areas, but segmentation, comparability or the reasons behind variation are incomplete."
       },
       {
         "value": 3,
-        "text": "Management can consistently identify meaningful margin dispersion and variability across most material payment segments and distinguish those differences from aggregate portfolio averages."
+        "text": "Margin variation is visible across the dimensions that matter to the franchise, allowing materially different economics to be distinguished rather than averaged together."
       },
       {
         "value": 4,
-        "text": "Dispersion is evaluated alongside relevant revenue, cost and activity evidence; management can identify persistent versus episodic differences and uses that evidence to direct commercial or operating examination."
+        "text": "Dispersion is connected to pricing, mix, cost-to-serve, balance-sheet effects and client behavior so management can separate explainable variation from conditions that warrant examination."
       },
       {
         "value": 5,
-        "text": "Margin dispersion is managed as a dynamic evidence set: emerging shifts are detected early, comparisons remain analytically consistent as mix changes, and management can test whether interventions or structural changes altered the relevant margin pattern."
+        "text": "Emerging shifts in margin dispersion are detected early, before they are obscured by aggregate results or become large enough to stand out in standard segment cuts."
       }
     ],
     "structural_na_allowed": false,
@@ -1227,31 +1227,31 @@
   {
     "construct_id": "MC4",
     "construct_name": "Payment Cost Structure Scalability & Sensitivity",
-    "question": "What happens to cost structure and unit economics when volume, mix, technology, processing model, third-party charges or operating requirements change?",
+    "question": "How do you know what happens to payment costs and unit economics when volume, mix, technology, processing models or third-party charges change?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably establish how material payment costs or unit economics would respond to changes in volume, mix or structural cost drivers."
+        "text": "The franchise cannot reliably establish how payment costs will behave as volumes, products, service demands or infrastructure requirements change."
       },
       {
         "value": 1,
-        "text": "Cost behavior is inferred from historical totals or isolated business cases; fixed/variable/semi-variable characteristics and major sensitivities are poorly understood."
+        "text": "Cost response is inferred mainly from historical budgets or after capacity and service pressure appears."
       },
       {
         "value": 2,
-        "text": "Cost behavior is understood for important products/platforms or selected drivers, but scalability, step-costs, third-party exposure or operating-model sensitivities are inconsistently evaluated."
+        "text": "Scalability and sensitivity are estimated for important activities, but fixed, variable and step-change effects are not consistently distinguished."
       },
       {
         "value": 3,
-        "text": "Across most material payment activity, management can establish how key cost components and unit economics respond to meaningful changes in volume, mix, technology, third-party charges or operating requirements."
+        "text": "Material payment cost structures have an understood response to changes in volume, complexity, service and infrastructure demand."
       },
       {
         "value": 4,
-        "text": "Cost sensitivities are consistently used in capacity, sourcing, architecture, pricing and investment decisions; nonlinear/step-cost behavior and material concentration in cost drivers are explicitly considered."
+        "text": "Cost sensitivity is incorporated into growth, pricing, architecture and investment decisions, including where scale creates savings, new capacity thresholds or additional complexity."
       },
       {
         "value": 5,
-        "text": "The franchise actively manages cost-structure optionality: structural sensitivities are stress-tested, alternative delivery/technology models are evaluated before economics force change, and realized cost behavior is used to update future scaling assumptions."
+        "text": "Cost assumptions are stress-tested as delivery models, automation and payment rails evolve, and realized cost behavior is compared with prior assumptions to confirm whether expected scale economics actually materialized."
       }
     ],
     "structural_na_allowed": false,
@@ -1262,31 +1262,31 @@
   {
     "construct_id": "MC5",
     "construct_name": "Margin Economics in Payment Decisions",
-    "question": "When material pricing, client, product, service, sourcing and investment decisions are made, how consistently are margin and cost economics incorporated?",
+    "question": "When making pricing, client, product, sourcing or investment decisions, how are payment margin and cost economics used?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot demonstrate that relevant payment margin and cost evidence materially enters commercial, operating or investment decisions."
+        "text": "Material payment decisions can be made without a reliable view of their margin implications."
       },
       {
         "value": 1,
-        "text": "Economics are used mainly for major deals, budget events or escalations; decision use is inconsistent and often dependent on specialist analysis."
+        "text": "Margin enters decisions mainly through finance review, deal escalation or broad profitability thresholds rather than a consistent decision framework."
       },
       {
         "value": 2,
-        "text": "Defined margin/cost evidence is used for important decisions, but analytical level, coverage or consistency across pricing, client, product and investment choices remains incomplete."
+        "text": "Margin evidence is used in important pricing, client or portfolio decisions, but definitions, ownership or treatment of exceptions varies."
       },
       {
         "value": 3,
-        "text": "Across most material payments decisions, management systematically incorporates relevant margin and cost evidence at a decision-useful level and can trace how the economics informed the choice."
+        "text": "Most material commercial and portfolio decisions make the relevant margin economics visible to the accountable decision-maker alongside client, strategic and operating considerations."
       },
       {
         "value": 4,
-        "text": "Decision use is consistent across material scope, competing economic/client/strategic considerations are explicit, and management can explain deliberate decisions to accept lower margin or higher cost where justified."
+        "text": "Decision records make explicit when management accepts lower margin, invests ahead of return or protects a strategic relationship, so the economic trade-off is understood rather than hidden."
       },
       {
         "value": 5,
-        "text": "Margin economics operate in a closed decision-learning loop: assumptions are compared with realized economics, decision criteria adapt as cost/revenue structures change, and management can distinguish deliberate strategic investment from unmanaged economic deterioration."
+        "text": "Subsequent margin outcomes are compared with the assumptions behind earlier decisions, allowing the franchise to change pricing, investment and portfolio logic when realized economics differ materially from what was expected."
       }
     ],
     "structural_na_allowed": false,
@@ -1297,31 +1297,31 @@
   {
     "construct_id": "CG1",
     "construct_name": "Payment Growth Opportunity, Targeting & Strategic Focus",
-    "question": "Where are the franchise\u2019s most credible growth opportunities, and how clearly are they translated into explicit target segments, use cases, geographies, capabilities or payment flows?",
+    "question": "How do you identify the payment growth opportunities worth pursuing and turn them into specific target clients, use cases, markets or flows?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish a reliable evidence basis for where material payments growth opportunities exist or which opportunities the franchise is deliberately targeting."
+        "text": "The franchise does not have a reliable evidence-based view of where material new Payments growth opportunities exist."
       },
       {
         "value": 1,
-        "text": "Growth opportunities are driven mainly by individual sales demand, broad market themes, competitor activity or annual targets; strategic focus is weak or diffuse."
+        "text": "Targets are driven mainly by broad sales goals, relationship coverage or market enthusiasm rather than payment-specific opportunity evidence."
       },
       {
         "value": 2,
-        "text": "Evidence-based opportunities and target areas are defined for important segments/use cases, but prioritization, specificity or connection to franchise capabilities/economics is inconsistent."
+        "text": "Structured opportunity evidence exists for important segments, use cases or capabilities, but focus and qualification remain inconsistent."
       },
       {
         "value": 3,
-        "text": "Management can identify and prioritize credible payments growth opportunities across most material scope and translate them into explicit target segments, use cases, geographies, capabilities or flows."
+        "text": "Most material growth priorities are grounded in explicit evidence about target clients, use cases, capabilities and commercial potential."
       },
       {
         "value": 4,
-        "text": "Growth targeting consistently integrates client need, market/competitive evidence, capability fit, economics and execution feasibility; management can explain both chosen priorities and opportunities deliberately not pursued."
+        "text": "Growth choices also incorporate proposition fit, economics, competitive position and delivery feasibility so attractive-looking opportunities can be distinguished from credible franchise opportunities."
       },
       {
         "value": 5,
-        "text": "Growth focus is dynamically managed: assumptions are tested against market/client response, emerging opportunities are detected early, priorities adapt as economics/capabilities change, and management avoids allowing isolated demand to fragment strategic focus."
+        "text": "Targeting is continually refined as market evidence and realized outcomes change, allowing the franchise to redirect attention before legacy growth assumptions become embedded in plans."
       }
     ],
     "structural_na_allowed": false,
@@ -1332,31 +1332,31 @@
   {
     "construct_id": "CG2",
     "construct_name": "Payment Acquisition Pipeline & Conversion Discipline",
-    "question": "What discipline governs the path from a targeted payment opportunity through qualification, pipeline progression, conversion and learning from the outcome?",
+    "question": "Once a payment growth opportunity is targeted, how is it qualified, moved through the pipeline and reviewed after the outcome is known?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably establish the pipeline, qualification state or conversion of targeted new Commercial & Institutional Payments opportunities."
+        "text": "The franchise cannot reliably trace targeted new Payments opportunities through qualification, pipeline stage and conversion."
       },
       {
         "value": 1,
-        "text": "Pipeline exists primarily as sales activity/deal reporting; payment-specific qualification, stage integrity or reasons for conversion/non-conversion are inconsistent."
+        "text": "Pipeline is primarily sales activity reporting, with inconsistent payment-specific qualification or explanation of why opportunities convert or fail."
       },
       {
         "value": 2,
-        "text": "Defined qualification/stages and conversion evidence exist for important payment opportunities, but coverage, data quality, segmentation or learning from outcomes is inconsistent."
+        "text": "Defined stages and qualification criteria exist for important opportunities, but data quality, stage discipline or learning from outcomes varies."
       },
       {
         "value": 3,
-        "text": "Across most material acquisition activity, management can trace qualified payments opportunities through a defined pipeline, distinguish meaningful stages and evaluate conversion/non-conversion using payment-relevant evidence."
+        "text": "Most material acquisition opportunities move through a defined Payments pipeline with meaningful qualification and traceable conversion or non-conversion outcomes."
       },
       {
         "value": 4,
-        "text": "Pipeline and conversion evidence is consistently segmented by relevant client/use-case/capability dimensions and informs targeting, proposition, pricing, enablement or resource decisions."
+        "text": "Pipeline evidence is segmented by relevant client, use-case and capability factors and is used to adjust targeting, proposition, pricing, enablement or resource decisions."
       },
       {
         "value": 5,
-        "text": "Acquisition operates as a commercial learning system: qualification assumptions and conversion drivers are tested against outcomes, stage definitions adapt where needed, and evidence systematically improves future targeting and pursuit decisions."
+        "text": "Qualification assumptions and conversion drivers are tested against outcomes, and stage definitions or pursuit logic change when evidence shows that the existing commercial process is not predicting success."
       }
     ],
     "structural_na_allowed": false,
@@ -1367,31 +1367,31 @@
   {
     "construct_id": "CG3",
     "construct_name": "Payment Growth Investment Prioritization",
-    "question": "How are scarce investment dollars and management capacity allocated among competing payments growth opportunities?",
+    "question": "When several payment growth opportunities compete for funding and management attention, how do you decide where to invest?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish consistent criteria for allocating investment or management capacity among competing payments growth opportunities."
+        "text": "Investment and management capacity are allocated among Payments growth opportunities without a consistent basis for comparing them."
       },
       {
         "value": 1,
-        "text": "Investment follows budget cycles, senior sponsorship, client commitments or urgent competitive needs with limited comparable evidence across opportunities."
+        "text": "Funding follows budget cycles, senior sponsorship, client commitments or urgent competitive needs more than comparable opportunity evidence."
       },
       {
         "value": 2,
-        "text": "Defined criteria are used for important growth investments, but client value, economics, strategic fit, capability dependencies or execution feasibility are inconsistently compared."
+        "text": "Defined criteria are used for major investments, but client value, economics, strategic fit, dependencies or execution feasibility are not consistently weighed together."
       },
       {
         "value": 3,
-        "text": "Most material payments growth investments are prioritized using explicit, comparable evidence across client value, economics, strategic fit, capability requirements and execution feasibility."
+        "text": "Most material growth investments are compared on explicit evidence covering client value, economics, strategic fit, capability needs and execution feasibility."
       },
       {
         "value": 4,
-        "text": "Prioritization is consistently portfolio-based, opportunity costs and dependencies are explicit, and prior investment assumptions/results are used when reallocating resources."
+        "text": "Portfolio-level prioritization makes opportunity cost, dependencies and prior investment results visible when resources are allocated or reallocated."
       },
       {
         "value": 5,
-        "text": "Growth investment is dynamically reallocated as evidence changes; management can stop, defer or accelerate initiatives without treating sunk cost or prior sponsorship as sufficient justification."
+        "text": "Resources can be stopped, deferred or accelerated as evidence changes, without sunk cost or prior sponsorship being treated as sufficient reason to continue."
       }
     ],
     "structural_na_allowed": false,
@@ -1402,31 +1402,31 @@
   {
     "construct_id": "CG4",
     "construct_name": "Existing-Client Payment Expansion Management",
-    "question": "Where are the evidence-backed opportunities to deepen or broaden payment activity with existing clients, and how systematically are they identified and pursued?",
+    "question": "How do you identify and pursue opportunities to expand payment activity with existing clients?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably identify or manage opportunities to expand payment activity with existing clients beyond individual sales initiative."
+        "text": "Existing-client payment expansion depends mainly on individual sales initiative rather than a reliable view of where additional use cases or flows could be won."
       },
       {
         "value": 1,
-        "text": "Expansion is driven mainly by relationship-manager knowledge, client requests or broad cross-sell campaigns; payment-specific opportunity evidence is fragmented."
+        "text": "Relationship knowledge, client requests and broad cross-sell activity identify opportunities, but payment-specific evidence is fragmented."
       },
       {
         "value": 2,
-        "text": "Structured evidence identifies expansion opportunities for important clients/segments, but coverage, qualification or linkage to payment use cases/capabilities is inconsistent."
+        "text": "Structured evidence identifies expansion opportunities for important clients or segments, although qualification and connection to actual use cases remain inconsistent."
       },
       {
         "value": 3,
-        "text": "Across most material existing-client activity, management systematically identifies and pursues evidence-backed opportunities to expand payment usage, use cases, capabilities or relevant flows."
+        "text": "Most material existing-client opportunities are identified and pursued using evidence about client needs, current usage and credible additional payment use cases or flows."
       },
       {
         "value": 4,
-        "text": "Expansion evidence is consistently connected to client needs, current utilization, proposition fit, economics and delivery feasibility; management distinguishes credible wallet/use-case expansion from generic cross-sell."
+        "text": "Expansion choices also consider proposition fit, economics and delivery feasibility, helping the franchise distinguish genuine wallet or use-case opportunity from generic cross-sell."
       },
       {
         "value": 5,
-        "text": "Existing-client expansion operates as a learning system: management tests opportunity hypotheses against client response and realized use, detects emerging use cases early, and feeds learning back into targeting, proposition and commercialization decisions."
+        "text": "Client response and realized usage are fed back into targeting, allowing emerging use cases to be recognized and weak expansion assumptions to be abandoned rather than repeatedly pursued."
       }
     ],
     "structural_na_allowed": false,
@@ -1437,31 +1437,31 @@
   {
     "construct_id": "CG5",
     "construct_name": "Payments Growth Execution Capacity & Constraint Management",
-    "question": "Does the franchise understand whether it has the commercial, product, implementation, operational, technology and management capacity to execute its material growth priorities before commitments are made?",
+    "question": "Before committing to a payment growth plan, how do you know the organization has the sales, product, implementation, operations and technology capacity to deliver it?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot reliably establish whether the franchise has the capacity required to execute material payments growth priorities or where critical constraints exist."
+        "text": "Growth commitments are made without a reliable view of whether the franchise has the commercial, product, implementation, operational, technology and management capacity to deliver them."
       },
       {
         "value": 1,
-        "text": "Constraints become visible mainly through delayed implementations, service pressure, technology queues, staffing issues or escalations after growth commitments are made."
+        "text": "Constraints become visible mainly through implementation delays, service pressure, technology queues or staffing problems after commitments have been made."
       },
       {
         "value": 2,
-        "text": "Capacity/constraint evidence exists for important functions or initiatives, but cross-functional dependencies and implications for growth commitments are inconsistently understood."
+        "text": "Capacity evidence exists for important functions or initiatives, but cross-functional dependencies and their implications for growth choices remain incomplete."
       },
       {
         "value": 3,
-        "text": "Across most material growth priorities, management can identify relevant commercial, product, implementation, operations, technology and management constraints before or as commitments are made."
+        "text": "Before or as material growth commitments are made, the relevant capacity constraints across Sales, Product, Implementation, Operations, Technology and management are visible to the accountable decision-maker."
       },
       {
         "value": 4,
-        "text": "Capacity evidence is consistently incorporated into growth and investment decisions; cross-functional bottlenecks, sequencing and trade-offs are explicit and resource choices are adjusted as constraints change."
+        "text": "Sequencing, bottlenecks and resource trade-offs are incorporated into growth and investment choices, and commitments are adjusted when constraints materially change."
       },
       {
         "value": 5,
-        "text": "Execution capacity is actively managed as a growth-system property: leading indicators surface constraints early, alternative sequencing/sourcing/capability choices are evaluated, and realized execution evidence continuously updates future growth commitments."
+        "text": "Leading indicators surface emerging constraints early enough to evaluate alternatives, and realized execution outcomes are used to update how future growth commitments are sized and sequenced."
       }
     ],
     "structural_na_allowed": false,
@@ -1472,31 +1472,31 @@
   {
     "construct_id": "CG6",
     "construct_name": "Client Payment Migration & Adoption Enablement",
-    "question": "What enables material clients to move from commercial commitment or legacy behavior into effective use of intended payment capabilities through onboarding, migration and adoption enablement?",
+    "question": "After a client commits to a payment product, how do you help them move through onboarding or migration into actual use?",
     "options": [
       {
         "value": 0,
-        "text": "Management cannot establish a repeatable capability for moving material clients from payment commitment/legacy behavior into effective use of intended capabilities."
+        "text": "Clients can move from commercial commitment or legacy payment behavior into effective use of intended capabilities only through ad hoc effort."
       },
       {
         "value": 1,
-        "text": "Migration/adoption depends mainly on individual implementation teams, client persistence or reactive issue resolution; recurring barriers are not systematically visible."
+        "text": "Successful migration depends heavily on individual implementation teams, client persistence or reactive issue resolution, and recurring barriers are not consistently visible."
       },
       {
         "value": 2,
-        "text": "Defined onboarding/migration/adoption practices exist for important capabilities or client groups, but barriers, segmentation, ownership or learning are inconsistent."
+        "text": "Defined onboarding and migration practices exist for important capabilities or client groups, but ownership, segmentation or learning from barriers remains uneven."
       },
       {
         "value": 3,
-        "text": "Across most material payment capabilities/client groups, management can deliberately enable onboarding, migration and adoption, identify recurring barriers and connect them to the appropriate product, access, process or client action."
+        "text": "Most material migrations have a deliberate path from commitment through implementation to effective use, with recurring barriers assigned to the appropriate Product, Implementation, Operations, Technology, Client Service or client owner."
       },
       {
         "value": 4,
-        "text": "Enablement is consistently tailored to material client/workflow differences, adoption barriers are tracked through resolution, and evidence informs proposition, implementation and commercialization decisions."
+        "text": "Enablement is tailored to material client and workflow differences, and barriers are tracked through resolution with evidence feeding proposition, implementation and commercialization decisions."
       },
       {
         "value": 5,
-        "text": "Migration/adoption enablement operates as a closed learning system: management anticipates barriers before rollout, tests enablement approaches, measures effective use rather than technical activation alone, and feeds learning into future capability and client-migration strategies."
+        "text": "Likely barriers are anticipated before rollout, enablement approaches are tested, and success is measured by effective use rather than technical activation alone so learning improves future migrations."
       }
     ],
     "structural_na_allowed": false,
