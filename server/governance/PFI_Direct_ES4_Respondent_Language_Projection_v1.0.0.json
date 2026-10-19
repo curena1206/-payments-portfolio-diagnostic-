@@ -1,0 +1,451 @@
+{
+  "artifact_id": "PFI-DIRECT-ES4-RESPONDENT-LANGUAGE-PROJECTION-01",
+  "version": "1.0.0",
+  "status": "GENERATED NONEDITABLE RUNTIME PROJECTION",
+  "generation_rule": "Mechanically extracted exact approved fields; edit the approved source corpus, never this projection.",
+  "source_authorities": [
+    {
+      "family": "Direct",
+      "path": "docs/review/PFI_Respondent_Language_Humanization_H2B1_Direct_Corpus_v0.2.0.md",
+      "sha256": "3a15890276321a6908a1a9ade6394be900098d20df653307fcf079e8552bc2f6",
+      "record_count": 43
+    },
+    {
+      "family": "ES-4",
+      "path": "docs/review/PFI_Respondent_Language_Humanization_H2B2_ES4_Corpus_v0.2.0.md",
+      "sha256": "fdea86f2b4ea5d8a3dd7aa49d4f3dc5b4dae9a52e3984bb08ab77dbaf53e9e0e",
+      "record_count": 10
+    }
+  ],
+  "counts": {
+    "Direct": 43,
+    "ES-4": 10,
+    "total": 53
+  },
+  "records": [
+    {
+      "output_id": "ETR-D01",
+      "family": "Direct",
+      "title": "The view of client payment needs is fragmented.",
+      "explanation": "There is no consistent view of the payment needs and workflows that matter across client groups and use cases. Available understanding may depend on individual requests, anecdotes or local knowledge.",
+      "examination_direction": "Which client groups and use cases are well understood, and where do needs still depend on individual requests or local knowledge?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D02",
+      "family": "Direct",
+      "title": "Fit between payment capabilities and client needs is not clear.",
+      "explanation": "The current proposition is not consistently connected to validated client needs. Fit may be inferred from product availability, sales demand or individual requests rather than assessed across the clients and use cases the franchise intends to serve.",
+      "examination_direction": "Where can the franchise show a clear link between client need and capability fit, and where is that link still assumed?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D03",
+      "family": "Direct",
+      "title": "Client value and franchise economics lack a common decision basis.",
+      "explanation": "When client value and franchise economics pull in different directions, decisions lack a consistent evidence base or decision logic and may depend on escalation or commercial judgment.",
+      "examination_direction": "In recent trade-offs, what evidence was used, how was the issue escalated and who made the decision?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D04",
+      "family": "Direct",
+      "title": "Adoption and meaningful use are hard to see clearly.",
+      "explanation": "Aggregate volume or anecdotal feedback may be available, but they do not provide a consistent view of activation, meaningful use or, where tracked, migration against intended use.",
+      "examination_direction": "For each material capability, what shows that clients are actually using it rather than it merely being available or generating volume?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D05",
+      "family": "Direct",
+      "title": "Client friction lacks a consistent lifecycle view.",
+      "explanation": "Insight into client friction may be missing or come mainly from complaints, escalations and major client issues rather than a reliable view across the payment lifecycle.",
+      "examination_direction": "Where does client friction occur across the payment lifecycle, and how is it identified before it becomes a complaint or escalation?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D06",
+      "family": "Direct",
+      "title": "Client evidence is hard to trace into portfolio decisions.",
+      "explanation": "The link between client evidence and portfolio, product or service decisions is not consistently visible. Input may reach decisions through individual advocates, escalations or major-client requests.",
+      "examination_direction": "Take a recent portfolio decision: what client evidence was considered, where was it reviewed and what effect, if any, did it have on the decision?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D07",
+      "family": "Direct",
+      "title": "Accountability for material payment decisions is not clear.",
+      "explanation": "Authority, accountability and escalation ownership cannot be identified consistently, especially when decisions cross functions or legal entities.",
+      "examination_direction": "Who, if anyone, held authority and accountability at each stage of representative cross-functional decisions, and who owned the escalation when one occurred?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D08",
+      "family": "Direct",
+      "title": "Emerging payment risks lack a reliable path to decision-makers.",
+      "explanation": "There is no consistent mechanism for identifying emerging payment conditions and escalating them to accountable decision-makers. Available routes may depend on incidents or individual expertise.",
+      "examination_direction": "What path, if any, takes an emerging payment risk to an accountable decision-maker, and where is that path unclear today?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D09",
+      "family": "Direct",
+      "title": "Portfolio reviews do not consistently lead to traceable decisions.",
+      "explanation": "Recurring reviews may be absent or focused on reporting, isolated metrics and issue escalation. The decisions that follow, including decisions not to act, are not consistently visible.",
+      "examination_direction": "Which recent portfolio reviews led to a clear decision, owner or decision not to act, and which did not?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D10",
+      "family": "Direct",
+      "title": "Material changes can be committed before their wider implications are understood.",
+      "explanation": "Payment changes are not always evaluated across client, operating, technical, economic, risk, compliance and delivery considerations before commitment or launch.",
+      "examination_direction": "When were the wider franchise implications of recent changes considered, and which became visible only after commitment?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D11",
+      "family": "Direct",
+      "title": "Payment obligations do not consistently become clear business requirements.",
+      "explanation": "Regulatory and compliance obligations are not always translated into specific franchise requirements, decisions and ownership. The process may depend on specialists or individual projects.",
+      "examination_direction": "Take a recent payment obligation: what requirement, owner and decision, if any, resulted, and how did it get there?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D12",
+      "family": "Direct",
+      "title": "The drivers behind payment revenue are not reliably visible.",
+      "explanation": "Revenue cannot be consistently broken down into the fees, spreads, volumes and other drivers that produce it. Available analysis may be aggregated, local or manual.",
+      "examination_direction": "Which revenue sources and drivers can management explain, and where does the view remain too aggregated?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D13",
+      "family": "Direct",
+      "title": "Pricing rationale is hard to trace beyond individual deals.",
+      "explanation": "The commercial logic behind fees, prices and spread structures is not consistently explicit. Pricing may be inherited, negotiated case by case or driven by precedent.",
+      "examination_direction": "Across representative products and deals, where is the pricing logic explicit, and where does it rest on precedent or case by case negotiation?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D14",
+      "family": "Direct",
+      "title": "Revenue concentration and sensitivity are only partly understood.",
+      "explanation": "Management lacks a consistent view of where payment revenue is concentrated, what it depends on and how key drivers might respond to change.",
+      "examination_direction": "How would material revenue pools respond to changes in clients, flows, rates, spreads or other key drivers?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D15",
+      "family": "Direct",
+      "title": "The franchise lacks a consistent view of monetization opportunities in existing payment activity.",
+      "explanation": "Potential sources of economic value may be identified mainly through individual sales or pricing events rather than a repeatable view of payment activity and relationships. Leaving an opportunity unpursued is not, by itself, a problem.",
+      "examination_direction": "Where does existing payment activity create economic value that management can identify, and where, if anywhere, has the franchise deliberately chosen not to monetize it?",
+      "protection_classification": "Explicit item-level limitation."
+    },
+    {
+      "output_id": "ETR-D16",
+      "family": "Direct",
+      "title": "Intended pricing and realized revenue are not consistently reconciled.",
+      "explanation": "There is no reliable end-to-end view of whether agreed fees and spreads become realized revenue. Differences may surface through client issues, billing corrections or manual review.",
+      "examination_direction": "Across representative products and deals, what differences arise between intended pricing and realized revenue, and which of them can be explained?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D17",
+      "family": "Direct",
+      "title": "Revenue-model alternatives lack a consistent evaluation approach.",
+      "explanation": "The franchise cannot reliably assess how its revenue model would adapt if current charging bases or revenue sources became less viable. Alternatives may be considered mainly when competitive pressure, client demands or erosion in existing economics raise the question. This is not a view that the model should change.",
+      "examination_direction": "Which alternative revenue structures have been considered, what prompted the review and what evidence was used to compare them?",
+      "protection_classification": "Explicit item-level limitation."
+    },
+    {
+      "output_id": "ETR-D18",
+      "family": "Direct",
+      "title": "The intended role of payment capabilities is not clear at portfolio level.",
+      "explanation": "The portfolio may be understood mainly as a list of available capabilities and rails, without a consistent view of the role each is intended to play for target needs, markets and franchise position.",
+      "examination_direction": "What role is each material capability intended to play, and what evidence supports that role?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D19",
+      "family": "Direct",
+      "title": "Capability lifecycle decisions lack a common evidence base.",
+      "explanation": "Choices to add, maintain, partner for, change or retire capabilities are not supported by consistent criteria across the portfolio. They may be driven by immediate client, competitor, vendor or obsolescence pressures.",
+      "examination_direction": "What evidence and criteria shaped recent capability lifecycle decisions, and where did the approach differ?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D20",
+      "family": "Direct",
+      "title": "The franchise lacks a deliberate position on relevant emerging payment models.",
+      "explanation": "Emerging models may be monitored through industry, vendor, network or innovation activity without their implications being translated into a clear decision to participate, prepare, wait or stay out.",
+      "examination_direction": "For each emerging model that could materially affect the franchise, what decision, if any, has been taken to participate, prepare, wait or stay out, and on what evidence?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D21",
+      "family": "Direct",
+      "title": "Infrastructure constraints are not reliably understood at portfolio level.",
+      "explanation": "Architecture constraints, dependencies and extension paths may be unknown or discovered project by project rather than understood against the capabilities the franchise intends to support.",
+      "examination_direction": "Which intended capabilities or changes are constrained by the current architecture, and which dependencies are known before delivery begins?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D22",
+      "family": "Direct",
+      "title": "Processing performance lacks a coherent end-to-end view.",
+      "explanation": "Material processing and service conditions are not visible consistently across the payment lifecycle. The available picture may depend on incidents or selected measures.",
+      "examination_direction": "Which products, channels, client groups and lifecycle stages can management see end to end, and where are the gaps?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D23",
+      "family": "Direct",
+      "title": "How far payment data can be used across material flows is not reliably known.",
+      "explanation": "Management lacks a consistent view of what payment and message data is retained, transformed, accessible and put to practical use. Available use may be incidental or confined to isolated systems and use cases.",
+      "examination_direction": "Where is payment data available and usable today, and where is it lost, difficult to access or not applied in practice?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D24",
+      "family": "Direct",
+      "title": "Payment-control performance lacks a consistent operating view.",
+      "explanation": "Control performance may be unclear or visible mainly through incidents, escalations and specialist reports rather than recurring evidence across payment flows.",
+      "examination_direction": "What shows how material payment controls perform over time, including recurring exceptions and operating friction?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D25",
+      "family": "Direct",
+      "title": "Access and connectivity fit is not consistently understood across client workflows.",
+      "explanation": "The franchise cannot reliably show how access methods and connectivity fit the workflows that matter to clients. Fit may be addressed client by client or after issues arise.",
+      "examination_direction": "For the client workflows that matter most, which access and connectivity methods fit well, and where is fit still assumed?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D26",
+      "family": "Direct",
+      "title": "Routing and settlement choices lack a common view of their franchise implications.",
+      "explanation": "The paths, intermediaries and trade-offs behind routing, clearing and settlement choices are not consistently understood. Arrangements may be inherited or managed transaction by transaction.",
+      "examination_direction": "What service, dependency, resource and economic considerations shaped routing and settlement choices for representative flows?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D27",
+      "family": "Direct",
+      "title": "Critical delivery dependencies and recovery arrangements are not reliably established.",
+      "explanation": "The franchise cannot consistently identify the dependencies that sustain payment delivery and the continuity, fallback or recovery arrangements associated with them. Available procedures may be reactive, person-dependent or untested.",
+      "examination_direction": "Which dependencies are critical to payment delivery, what fallback or recovery arrangements exist and what has actually been tested?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D28",
+      "family": "Direct",
+      "title": "The behavior and stability of payment-associated balances are not reliably understood.",
+      "explanation": "Where these balances matter to the franchise, their nature, behavior, persistence and stability are not consistently understood. Available insight may be limited to headline relationship or product totals.",
+      "examination_direction": "What is known about the nature, behavior, persistence and stability of payment-associated balances, and where is that knowledge inferred or reactive rather than observed?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D29",
+      "family": "Direct",
+      "title": "The funding value of payment-associated balances remains unclear.",
+      "explanation": "The franchise cannot consistently attribute funding value to payment relationships or activity. Available treatment may be conceptual, aggregated or embedded in broad transfer-pricing conventions.",
+      "examination_direction": "How is funding value attributed to payment relationships and activity, and where does that attribution lose specificity?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D30",
+      "family": "Direct",
+      "title": "Payment-related balance-sheet resource use is not reliably attributed.",
+      "explanation": "Liquidity, settlement, credit, capital and other balance-sheet demands may be visible operationally or in aggregate without being connected to the payment activities, flows or delivery arrangements that create them.",
+      "examination_direction": "Which payment activities and flows use material balance-sheet resources, and how are those demands attributed?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D31",
+      "family": "Direct",
+      "title": "Balance-sheet economics are not consistently reflected in decisions.",
+      "explanation": "Relevant balance contribution, funding value and resource use may be absent from decisions or considered only in selected large deals and specialist escalations.",
+      "examination_direction": "Where, if anywhere, did balance-sheet economics enter recent commercial and investment decisions?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D32",
+      "family": "Direct",
+      "title": "How far the payment model depends on balance-sheet conditions is not clear.",
+      "explanation": "The franchise cannot consistently establish whether, or how far, payment economics depend on particular balances, funding assumptions or resource conditions. Where dependencies are recognized, they may not be quantified or tested.",
+      "examination_direction": "Which balance, funding and resource assumptions does the payment model depend on, and which have been quantified or tested?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D33",
+      "family": "Direct",
+      "title": "Revenue and cost are not reliably brought together into a margin view.",
+      "explanation": "Headline contribution may be visible, but the revenue and cost components beneath it are not consistently connected at the same analytical level.",
+      "examination_direction": "Which revenue and cost components can be brought together to explain margin, and where do definitions or coverage still differ?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D34",
+      "family": "Direct",
+      "title": "Cost to serve is only partly attributed to the activity that creates it.",
+      "explanation": "Direct costs or broad allocations may be visible while technology, operations, support, third-party and exception costs remain fragmented or weakly attributed.",
+      "examination_direction": "Which direct and indirect costs can be traced to representative payment activity, and where does attribution become too broad?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D35",
+      "family": "Direct",
+      "title": "Margin differences across clients, products and flows are not reliably visible.",
+      "explanation": "Aggregate or product-level views do not consistently show whether margin differs across relevant clients, products, flows or time.",
+      "examination_direction": "Across which portfolio cuts can management see how margin varies, and where do aggregate averages leave that unclear?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D36",
+      "family": "Direct",
+      "title": "How costs respond to scale and mix is not well understood.",
+      "explanation": "The franchise cannot consistently explain how payment costs or unit economics would change with volume, mix, delivery model or other structural drivers.",
+      "examination_direction": "How would the main cost pools and unit economics respond to plausible changes in volume, mix or delivery model?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D37",
+      "family": "Direct",
+      "title": "Margin evidence has no consistent place in decisions.",
+      "explanation": "Payment margin and cost evidence may be absent from decisions or used mainly for large deals, budgets and escalations rather than across commercial, operating and investment choices.",
+      "examination_direction": "Which recent decisions used margin and cost evidence, and where was that evidence unavailable or introduced only at escalation?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D38",
+      "family": "Direct",
+      "title": "Growth targets are not consistently grounded in payment evidence.",
+      "explanation": "Growth opportunities and target areas may be unclear or shaped mainly by sales demand, broad market themes, competitor activity and annual targets.",
+      "examination_direction": "What evidence supports the selected growth segments and use cases, and where are targets based mainly on demand or market narrative?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D39",
+      "family": "Direct",
+      "title": "The acquisition pipeline does not reliably explain qualification or conversion.",
+      "explanation": "Sales activity may be visible without consistent payment-specific qualification, stage integrity or reasons for conversion and loss.",
+      "examination_direction": "What evidence supports qualification, stage movement, conversion and loss for targeted opportunities?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D40",
+      "family": "Direct",
+      "title": "Growth investment decisions lack comparable evidence across opportunities.",
+      "explanation": "Investment and management capacity may follow budgets, sponsorship, client commitments or urgent competitive needs without a consistent basis for comparing opportunities.",
+      "examination_direction": "What evidence and criteria were used to compare payment growth opportunities in recent allocation decisions?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "ETR-D41",
+      "family": "Direct",
+      "title": "Existing-client expansion relies heavily on local relationship knowledge.",
+      "explanation": "Payment expansion opportunities are not identified and qualified consistently beyond individual sales initiative, client requests or broad cross-sell activity.",
+      "examination_direction": "How are payment expansion opportunities with existing clients identified, qualified and tracked?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D42",
+      "family": "Direct",
+      "title": "Growth execution capacity and constraints are not reliably visible.",
+      "explanation": "The franchise cannot consistently establish the commercial, product, implementation, operational, technology and management capacity required for material payment growth or where critical constraints exist.",
+      "examination_direction": "Which capacity requirements and constraints are visible for selected growth commitments, and which remain unclear?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "ETR-D43",
+      "family": "Direct",
+      "title": "Migration into effective use is not consistently repeatable.",
+      "explanation": "The path from commitment or legacy behavior to effective use is not consistently repeatable. Delivery may depend on individual implementation teams, client persistence or reactive issue resolution.",
+      "examination_direction": "Where do onboarding and migration stall for representative clients, who owns the barrier and how is effective use confirmed?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "E4-01",
+      "family": "ES-4",
+      "title": "The overall fit between client needs, capabilities and portfolio role is still unclear.",
+      "explanation": "Structured but incomplete evidence exists on client needs, how selected capabilities fit those needs and the role of important capabilities in the portfolio. Taken together, it does not yet show whether the current proposition fits the needs management intends to serve.",
+      "examination_direction": "Take a material proposition or use case: what evidence shows the client need, the capability meant to serve it and its intended portfolio role?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "E4-02",
+      "family": "ES-4",
+      "title": "Adoption, friction and migration evidence exists, but no link between them is shown.",
+      "explanation": "Adoption and use are measured for important areas, friction is captured at key journey points and migration practices exist. Definitions, coverage and ownership vary, so the evidence does not show how the three relate or that one causes another.",
+      "examination_direction": "For the same client journeys, what does the available evidence show about actual use, recurring friction and migration support, and where can those views be compared?",
+      "protection_classification": "Explicit item-level limitation."
+    },
+    {
+      "output_id": "E4-03",
+      "family": "ES-4",
+      "title": "Whether escalated issues reach portfolio review is not consistently shown.",
+      "explanation": "Defined escalation mechanisms and recurring portfolio reviews both exist for important areas, but coverage and follow-through vary. The evidence does not consistently show which escalated matters reach review, ownership and decision.",
+      "examination_direction": "Of recent escalated payment issues, which reached portfolio review, what evidence accompanied them and what, if anything, followed?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "E4-04",
+      "family": "ES-4",
+      "title": "Major revenue drivers are visible, but dependency and sensitivity are evaluated unevenly.",
+      "explanation": "Important revenue sources, drivers and concentrations are visible for major areas. Coverage is incomplete, and the effect of changes in clients, currencies, payment flows, pricing, volume or behavior is not evaluated consistently.",
+      "examination_direction": "Which dependencies and sensitivities can management quantify for the revenue pools that matter most, and which remain based on partial evidence?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "E4-05",
+      "family": "ES-4",
+      "title": "Whether pricing logic reconciles to realized revenue is unclear.",
+      "explanation": "Defined pricing logic exists for important products or segments, and realization is monitored for important fees, products or selected spread components. Application and coverage vary, so the evidence does not show whether intended pricing reconciles to realized revenue or why any differences arise.",
+      "examination_direction": "Compare intended fees and spreads with realized revenue for the same products or segments: what differences, if any, appear, and which can be explained?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "E4-06",
+      "family": "ES-4",
+      "title": "The handoff from capability decisions to change delivery is unclear.",
+      "explanation": "Defined criteria guide important capability decisions, and material changes go through a defined review. The evidence required in each process varies, leaving the path from an approved choice into evaluation, implementation and readiness unclear.",
+      "examination_direction": "Take a recent approved capability decision: how, if at all, did it enter change evaluation, and what evidence connects it to implementation and launch readiness?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "E4-07",
+      "family": "ES-4",
+      "title": "Control and resilience evidence exists, but its path to escalation is not shown.",
+      "explanation": "Evidence exists for important payment controls, critical delivery dependencies and escalation mechanisms, but coverage and evaluation vary. The assessment does not show consistently how control or resilience concerns reach accountable decision-makers.",
+      "examination_direction": "Take a recent material control or delivery concern: what evidence was available, was it escalated and how, and who, if anyone, became accountable for the response?",
+      "protection_classification": "Bounded wording."
+    },
+    {
+      "output_id": "E4-08",
+      "family": "ES-4",
+      "title": "The combined economics of routing choices are not clear.",
+      "explanation": "Routing options are understood for important flows, balance-sheet resource use is measured for selected activity and cost to serve is attributed in important areas. Coverage and linkage remain incomplete, so the evidence does not show the combined economics. Balance-sheet resource use is not operating cost.",
+      "examination_direction": "Across representative flows, what do routing choices, liquidity and other balance-sheet resources, and attributed operating costs each show, and where can the three be read together?",
+      "protection_classification": "Explicit item-level limitation."
+    },
+    {
+      "output_id": "E4-09",
+      "family": "ES-4",
+      "title": "How far margin drivers and variation shape decisions is not shown.",
+      "explanation": "Revenue and cost can be connected for important areas, margin variation is visible for selected segments and margin evidence is used in some decisions. Coverage and definitions vary, so the evidence does not consistently show whether, or how, margin drivers and variation feed into material choices.",
+      "examination_direction": "Looking at recent pricing, client, product or investment decisions, what margin drivers and variation were visible, and how, if at all, did they enter the decision?",
+      "protection_classification": "Section-level boundary."
+    },
+    {
+      "output_id": "E4-10",
+      "family": "ES-4",
+      "title": "How growth priorities align with investment and delivery capacity is unclear.",
+      "explanation": "Opportunity evidence, investment criteria and capacity information exist for important areas, but cross-functional dependencies and execution implications remain incomplete. The evidence does not consistently show how capacity compares with selected growth priorities and committed investment.",
+      "examination_direction": "For selected growth priorities, what investment and delivery capacity are required, and which constraints or cross-functional dependencies remain unclear?",
+      "protection_classification": "Section-level boundary."
+    }
+  ]
+}

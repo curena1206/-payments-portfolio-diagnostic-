@@ -1,0 +1,749 @@
+{
+  "artifact_id": "PFI-EXEC-OUTPUT-BIND-01",
+  "version": "1.0.0",
+  "status": "APPROVED FOR GOVERNANCE BINDING",
+  "authorization_basis": "Carlos Ure\u00f1a instruction on 2026-09-22 to close all remaining Tibor MVP governance items and create the Codex package.",
+  "review_basis": "89-object Executive Output Approval Review v0.1.0 reviewed against management usefulness, clarity, evidence discipline, deterministic-output boundaries, no-causation/no-priority rules, and CRR43-17 narrow-proposition safeguard.",
+  "counts": {
+    "atomic_findings": 73,
+    "higher_order_patterns": 16,
+    "total": 89
+  },
+  "runtime_rule": "Same evidence + same methodology version = same substantive output. A finding means worth examining, not proof of a problem.",
+  "language_corrections": {
+    "QERPAT-01": {
+      "examination_question": "Examine where client evidence enters the management chain, where traceability is lost, and whether that break is deliberate, immaterial, or limiting management visibility."
+    },
+    "QERPAT-11": {
+      "pfi_sees": "The combination can show that a growth thesis is not connecting to conversion evidence and is also disconnected from the resources or capacity needed to execute it."
+    },
+    "QERPAT-12": {
+      "title": "Established Front-End Growth with Downstream Investment/Execution Evidence Gap",
+      "pfi_sees": "The combination distinguishes a functioning targeting/conversion loop from a downstream evidence gap in investment or execution capacity, which neither relationship establishes alone."
+    },
+    "QERPAT-13": {
+      "pfi_sees": "The combination distinguishes established pricing-realization traceability from a downstream inability to connect realized revenue to costs and margin drivers."
+    }
+  },
+  "objects": [
+    {
+      "output_id": "QERO-01-A01",
+      "type": "Alignment",
+      "title": "Client evidence is connected to proposition and portfolio positioning.",
+      "pfi_sees": "Alignment: Client evidence is connected to proposition and portfolio positioning.\n",
+      "executive_sees": "The assessment indicates that validated client-need evidence is being carried into both proposition fit and payment-portfolio positioning.\n",
+      "examination_question": "Examine whether this connection remains consistent across priority segments, use cases and material portfolio choices.\n"
+    },
+    {
+      "output_id": "QERO-01-D02",
+      "type": "Disconnect",
+      "title": "Client evidence is established, but proposition fit is not comparably evidenced.",
+      "pfi_sees": "Disconnect: Client evidence is established, but proposition fit is not comparably evidenced.\n",
+      "executive_sees": "Management appears to have meaningful client-need evidence without equivalent evidence that the payment proposition is being tested or shaped against it.\n",
+      "examination_question": "Examine where client-need evidence is, or is not, translated into proposition choices for priority segments and use cases.\n"
+    },
+    {
+      "output_id": "QERO-01-D03",
+      "type": "Disconnect",
+      "title": "Client evidence is established, but portfolio positioning is not comparably evidenced.",
+      "pfi_sees": "Disconnect: Client evidence is established, but portfolio positioning is not comparably evidenced.\n",
+      "executive_sees": "Management appears to understand material client needs without equivalent evidence that those needs are consistently reflected in payment-capability and network positioning.\n",
+      "examination_question": "Examine which material portfolio choices are explicitly informed by client-need evidence and which remain disconnected from it.\n"
+    },
+    {
+      "output_id": "QERO-01-D04",
+      "type": "Disconnect",
+      "title": "Proposition and portfolio treatment are established without comparable client-evidence grounding.",
+      "pfi_sees": "Disconnect: Proposition and portfolio treatment are established without comparable client-evidence grounding.\n",
+      "executive_sees": "The assessment indicates functioning proposition and portfolio practices, while the underlying client-need evidence is not established to the same degree.\n",
+      "examination_question": "Examine what client evidence supports current proposition and portfolio choices and where assumptions remain untested.\n"
+    },
+    {
+      "output_id": "QERO-02-A01",
+      "type": "Alignment",
+      "title": "Adoption and friction evidence are connected to migration enablement.",
+      "pfi_sees": "Alignment: Adoption and friction evidence are connected to migration enablement.\n",
+      "executive_sees": "The assessment indicates that adoption or friction evidence is being used within a repeatable capability for moving clients into effective use.\n",
+      "examination_question": "Examine whether recurring adoption barriers are consistently carried through to proposition, implementation, access or client-action decisions.\n"
+    },
+    {
+      "output_id": "QERO-02-D02",
+      "type": "Disconnect",
+      "title": "Adoption evidence is established without comparable migration enablement.",
+      "pfi_sees": "Disconnect: Adoption evidence is established without comparable migration enablement.\n",
+      "executive_sees": "Management can see material adoption or utilization conditions, but the assessment does not show an equivalent capability for acting on that evidence through migration and enablement.\n",
+      "examination_question": "Examine where observed adoption conditions fail to translate into specific enablement actions or ownership.\n"
+    },
+    {
+      "output_id": "QERO-02-D03",
+      "type": "Disconnect",
+      "title": "Client-friction evidence is established without comparable migration enablement.",
+      "pfi_sees": "Disconnect: Client-friction evidence is established without comparable migration enablement.\n",
+      "executive_sees": "Management can identify material client friction, but the assessment does not show an equivalent capability for resolving those barriers through migration and adoption enablement.\n",
+      "examination_question": "Examine which recurring friction points have defined owners, resolution paths and evidence of follow-through.\n"
+    },
+    {
+      "output_id": "QERO-02-D04",
+      "type": "Disconnect",
+      "title": "Migration enablement is established without comparable adoption or friction evidence.",
+      "pfi_sees": "Disconnect: Migration enablement is established without comparable adoption or friction evidence.\n",
+      "executive_sees": "The franchise appears able to execute migration and enablement activity, while portfolio-level evidence about adoption and client friction remains limited.\n",
+      "examination_question": "Examine whether enablement activity is being directed by reliable evidence about where clients are adopting, stalling or encountering friction.\n"
+    },
+    {
+      "output_id": "QERO-03-A01",
+      "type": "Alignment",
+      "title": "Client evidence is connected to recurring portfolio review.",
+      "pfi_sees": "Alignment: Client evidence is connected to recurring portfolio review.\n",
+      "executive_sees": "The assessment indicates that client evidence enters material decisions and is also incorporated into recurring evidence-based portfolio review.\n",
+      "examination_question": "Examine whether the review process preserves traceability from client evidence to the decisions and follow-up actions it informs.\n"
+    },
+    {
+      "output_id": "QERO-03-D02",
+      "type": "Disconnect",
+      "title": "Client evidence enters decisions without comparable recurring portfolio review.",
+      "pfi_sees": "Disconnect: Client evidence enters decisions without comparable recurring portfolio review.\n",
+      "executive_sees": "Client evidence appears to influence material decisions, but the assessment does not show an equivalent recurring review mechanism for testing those decisions across the portfolio.\n",
+      "examination_question": "Examine how client-informed decisions are revisited, compared and challenged after they enter the portfolio.\n"
+    },
+    {
+      "output_id": "QERO-03-D03",
+      "type": "Disconnect",
+      "title": "Recurring portfolio review is established without comparable client-evidence use.",
+      "pfi_sees": "Disconnect: Recurring portfolio review is established without comparable client-evidence use.\n",
+      "executive_sees": "A recurring portfolio-review process is evident, while the assessment provides limited evidence that client evidence consistently enters material decisions.\n",
+      "examination_question": "Examine which client evidence is required in portfolio review and how its absence or weakness affects decision treatment.\n"
+    },
+    {
+      "output_id": "QERO-04-A01",
+      "type": "Alignment",
+      "title": "Client-value and franchise-economics trade-offs are connected to pricing and economic decision use.",
+      "pfi_sees": "Alignment: Client-value and franchise-economics trade-offs are connected to pricing and economic decision use.\n",
+      "executive_sees": "The assessment indicates that management explicitly weighs client value and franchise economics using established pricing rationale and margin/cost evidence.\n",
+      "examination_question": "Examine whether this trade-off discipline is applied consistently across material pricing, service and investment decisions.\n"
+    },
+    {
+      "output_id": "QERO-04-D02",
+      "type": "Disconnect",
+      "title": "Client/economic trade-off discipline is established without comparable pricing rationale.",
+      "pfi_sees": "Disconnect: Client/economic trade-off discipline is established without comparable pricing rationale.\n",
+      "executive_sees": "Management appears able to weigh client value against franchise economics, while the pricing rationale supporting those choices is not established to the same degree.\n",
+      "examination_question": "Examine whether material pricing decisions can be traced to explicit client-value and economic assumptions.\n"
+    },
+    {
+      "output_id": "QERO-04-D03",
+      "type": "Disconnect",
+      "title": "Client/economic trade-off discipline is established without comparable margin/cost decision use.",
+      "pfi_sees": "Disconnect: Client/economic trade-off discipline is established without comparable margin/cost decision use.\n",
+      "executive_sees": "Management appears to weigh client value and franchise economics, while the assessment shows limited use of margin and cost evidence in the resulting decisions.\n",
+      "examination_question": "Examine which economic evidence is actually used when client-value trade-offs affect service, pricing or investment.\n"
+    },
+    {
+      "output_id": "QERO-04-D04",
+      "type": "Disconnect",
+      "title": "Pricing and economic evidence are established without comparable client-value trade-off discipline.",
+      "pfi_sees": "Disconnect: Pricing and economic evidence are established without comparable client-value trade-off discipline.\n",
+      "executive_sees": "Pricing rationale and margin/cost decision evidence are present, while the assessment does not show an equivalent discipline for explicitly balancing those economics against client value.\n",
+      "examination_question": "Examine how client value is represented when pricing and economic evidence point toward competing commercial choices.\n"
+    },
+    {
+      "output_id": "QERO-05-A01",
+      "type": "Alignment",
+      "title": "Decision authority, escalation and recurring review form a connected governance chain.",
+      "pfi_sees": "Alignment: Decision authority, escalation and recurring review form a connected governance chain.\n",
+      "executive_sees": "The assessment indicates that decision authority, risk escalation and recurring portfolio review are all established as connected management capabilities.\n",
+      "examination_question": "Examine whether material issues can be traced from identification through escalation, decision ownership and subsequent review.\n"
+    },
+    {
+      "output_id": "QERO-05-D02",
+      "type": "Disconnect",
+      "title": "Escalation is established without comparable decision-authority clarity.",
+      "pfi_sees": "Disconnect: Escalation is established without comparable decision-authority clarity.\n",
+      "executive_sees": "Material issues can be escalated, but the assessment does not show equivalent clarity over who owns the resulting decisions and accountability.\n",
+      "examination_question": "Examine whether escalated payment issues reach clearly defined decision owners with explicit accountability.\n"
+    },
+    {
+      "output_id": "QERO-05-D03",
+      "type": "Disconnect",
+      "title": "Escalation is established without comparable recurring portfolio review.",
+      "pfi_sees": "Disconnect: Escalation is established without comparable recurring portfolio review.\n",
+      "executive_sees": "Material issues can be escalated, while the assessment provides limited evidence that they are systematically revisited through recurring portfolio review.\n",
+      "examination_question": "Examine how escalated issues, decisions and outcomes are carried into subsequent management review.\n"
+    },
+    {
+      "output_id": "QERO-05-D04",
+      "type": "Disconnect",
+      "title": "Authority and recurring review are established without comparable escalation capability.",
+      "pfi_sees": "Disconnect: Authority and recurring review are established without comparable escalation capability.\n",
+      "executive_sees": "Decision ownership and portfolio review are evident, but the assessment does not show an equivalent mechanism for identifying and escalating material issues into that governance structure.\n",
+      "examination_question": "Examine what operating, resilience, client and economic evidence can trigger escalation and how thresholds are calibrated.\n"
+    },
+    {
+      "output_id": "QERO-06-A01",
+      "type": "Alignment",
+      "title": "Change governance, obligation translation and payment-control treatment are connected.",
+      "pfi_sees": "Alignment: Change governance, obligation translation and payment-control treatment are connected.\n",
+      "executive_sees": "The assessment indicates that material change is evaluated across relevant domains, translated obligations are defined, and payment-specific controls are mapped and evaluable.\n",
+      "examination_question": "Examine whether the connection from proposed change through translated requirements to run-state controls is traceable for material changes.\n"
+    },
+    {
+      "output_id": "QERO-06-D02",
+      "type": "Disconnect",
+      "title": "Change governance is established without comparable translation of obligations into requirements.",
+      "pfi_sees": "Disconnect: Change governance is established without comparable translation of obligations into requirements.\n",
+      "executive_sees": "Material changes receive structured evaluation, while the assessment provides limited evidence that relevant obligations are consistently translated into payment-specific requirements.\n",
+      "examination_question": "Examine where approved changes depend on requirements that are not explicitly translated, owned or testable.\n"
+    },
+    {
+      "output_id": "QERO-06-D03",
+      "type": "Disconnect",
+      "title": "Change governance is established without comparable payment-control integration.",
+      "pfi_sees": "Disconnect: Change governance is established without comparable payment-control integration.\n",
+      "executive_sees": "Material changes receive structured evaluation, while the assessment provides limited evidence that payment-specific controls are mapped and evaluable in the resulting operating state.\n",
+      "examination_question": "Examine how material change decisions are carried into payment-control design, ownership and evaluability.\n"
+    },
+    {
+      "output_id": "QERO-06-D04",
+      "type": "Disconnect",
+      "title": "Translated requirements and payment controls are established without comparable pre-commitment change governance.",
+      "pfi_sees": "Disconnect: Translated requirements and payment controls are established without comparable pre-commitment change governance.\n",
+      "executive_sees": "Requirements and payment-control treatment are evident, while the assessment provides limited evidence of an equivalent cross-domain evaluation before material change is committed or launched.\n",
+      "examination_question": "Examine whether material changes are evaluated early enough to surface requirement, control and operating implications before commitment.\n"
+    },
+    {
+      "output_id": "QERO-07-D01",
+      "type": "Disconnect",
+      "title": "Revenue-source visibility is established without comparable dependency and sensitivity evidence.",
+      "pfi_sees": "Disconnect: Revenue-source visibility is established without comparable dependency and sensitivity evidence.\n",
+      "executive_sees": "Management can see material revenue sources, while the assessment provides limited evidence about how dependent those revenues are on underlying drivers or changing conditions.\n",
+      "examination_question": "Examine which material revenue sources are most sensitive to client, volume, pricing, market or structural changes.\n"
+    },
+    {
+      "output_id": "QERO-07-D02",
+      "type": "Disconnect",
+      "title": "Revenue dependency and sensitivity evidence are established without comparable source visibility.",
+      "pfi_sees": "Disconnect: Revenue dependency and sensitivity evidence are established without comparable source visibility.\n",
+      "executive_sees": "Management can assess important revenue sensitivities, while the underlying revenue-source view is not established to the same degree.\n",
+      "examination_question": "Examine whether sensitivity analysis is anchored to a sufficiently complete and decision-useful view of material payment revenue sources.\n"
+    },
+    {
+      "output_id": "QERO-08-A01",
+      "type": "Alignment",
+      "title": "Pricing intent is connected to realized revenue evidence.",
+      "pfi_sees": "Alignment: Pricing intent is connected to realized revenue evidence.\n",
+      "executive_sees": "The assessment indicates that pricing rationale is traceable and management can test intended pricing, fees or spreads against realized economics.\n",
+      "examination_question": "Examine whether realization evidence consistently feeds back into pricing decisions across material clients, products and flows.\n"
+    },
+    {
+      "output_id": "QERO-08-D02",
+      "type": "Disconnect",
+      "title": "Pricing intent is established without comparable evidence of realized economics.",
+      "pfi_sees": "Disconnect: Pricing intent is established without comparable evidence of realized economics.\n",
+      "executive_sees": "Management has a defined pricing rationale, while the assessment provides limited evidence that intended pricing, fees or spreads are consistently tested against what is actually realized.\n",
+      "examination_question": "Examine where intended and realized pricing economics diverge and what evidence explains the difference.\n"
+    },
+    {
+      "output_id": "QERO-08-D03",
+      "type": "Disconnect",
+      "title": "Revenue-realization evidence is established without comparable pricing rationale.",
+      "pfi_sees": "Disconnect: Revenue-realization evidence is established without comparable pricing rationale.\n",
+      "executive_sees": "Management can observe realized pricing economics, while the assessment provides limited evidence of a consistent rationale governing how prices, fees or spreads are set.\n",
+      "examination_question": "Examine whether realized economics can be traced back to explicit pricing objectives, segmentation and decision rules.\n"
+    },
+    {
+      "output_id": "QERO-10-A01",
+      "type": "Alignment",
+      "title": "Revenue visibility and realization are connected to integrated margin-driver evidence.",
+      "pfi_sees": "Alignment: Revenue visibility and realization are connected to integrated margin-driver evidence.\n",
+      "executive_sees": "The assessment indicates that material revenue sources and realized economics are connected with relevant costs at a common analytical level to establish margin drivers.\n",
+      "examination_question": "Examine whether this connection remains complete across material clients, products, currencies, corridors and flows.\n"
+    },
+    {
+      "output_id": "QERO-10-D02",
+      "type": "Disconnect",
+      "title": "Integrated margin evidence is established without comparable revenue-source visibility.",
+      "pfi_sees": "Disconnect: Integrated margin evidence is established without comparable revenue-source visibility.\n",
+      "executive_sees": "Management can identify margin drivers, while the assessment provides limited evidence that the underlying revenue-source view is sufficiently complete and decision-useful.\n",
+      "examination_question": "Examine which margin views depend on aggregated or incomplete revenue-source evidence.\n"
+    },
+    {
+      "output_id": "QERO-10-D03",
+      "type": "Disconnect",
+      "title": "Integrated margin evidence is established without comparable revenue-realization evidence.",
+      "pfi_sees": "Disconnect: Integrated margin evidence is established without comparable revenue-realization evidence.\n",
+      "executive_sees": "Management can identify margin drivers, while the assessment provides limited evidence that intended versus realized pricing economics are consistently established.\n",
+      "examination_question": "Examine whether margin analysis incorporates realized fees, spreads and pricing outcomes rather than assumed economics.\n"
+    },
+    {
+      "output_id": "QERO-10-D04",
+      "type": "Disconnect",
+      "title": "Revenue visibility and realization are established without comparable integrated margin-driver evidence.",
+      "pfi_sees": "Disconnect: Revenue visibility and realization are established without comparable integrated margin-driver evidence.\n",
+      "executive_sees": "Management can see material revenue sources and realized economics, while the assessment does not show an equivalent ability to connect those revenues with relevant costs at a common analytical level.\n",
+      "examination_question": "Examine where revenue evidence remains disconnected from the cost components needed to understand margin drivers.\n"
+    },
+    {
+      "output_id": "QERO-11-A01",
+      "type": "Alignment",
+      "title": "Delivery architecture is connected to balance-sheet resource and cost-to-serve evidence.",
+      "pfi_sees": "Alignment: Delivery architecture is connected to balance-sheet resource and cost-to-serve evidence.\n",
+      "executive_sees": "The assessment indicates that routing, clearing and settlement architecture is evaluated alongside material liquidity/resource consequences and attributable cost-to-serve.\n",
+      "examination_question": "Examine whether material delivery choices can be traced to both resource and cost consequences at a decision-useful level.\n"
+    },
+    {
+      "output_id": "QERO-11-D02",
+      "type": "Disconnect",
+      "title": "Delivery architecture is established without comparable balance-sheet resource evidence.",
+      "pfi_sees": "Disconnect: Delivery architecture is established without comparable balance-sheet resource evidence.\n",
+      "executive_sees": "Management has a defined view of payment delivery architecture, while the assessment provides limited evidence of the liquidity, prefunding, credit or capital consequences of those arrangements.\n",
+      "examination_question": "Examine which routing, clearing or settlement choices have material resource consequences that are not yet visible in decision evidence.\n"
+    },
+    {
+      "output_id": "QERO-11-D03",
+      "type": "Disconnect",
+      "title": "Balance-sheet resource evidence is established without comparable delivery-architecture evidence.",
+      "pfi_sees": "Disconnect: Balance-sheet resource evidence is established without comparable delivery-architecture evidence.\n",
+      "executive_sees": "Management can establish material payment resource consumption, while the assessment provides limited evidence that the underlying routing, clearing or settlement architecture is evaluated at a comparable level.\n",
+      "examination_question": "Examine whether resource evidence can be traced to the delivery arrangements and choices that generate it.\n"
+    },
+    {
+      "output_id": "QERO-12-A01",
+      "type": "Alignment",
+      "title": "Payment-associated balance behavior and funding value are connected to commercial decision use.",
+      "pfi_sees": "Alignment: Payment-associated balance behavior and funding value are connected to commercial decision use.\n",
+      "executive_sees": "Where applicable, the assessment indicates that balance behavior and attributed funding value are established and enter payments commercial decisions.\n",
+      "examination_question": "Examine whether balance and funding evidence is used consistently across material client, pricing and portfolio decisions.\n"
+    },
+    {
+      "output_id": "QERO-12-D02",
+      "type": "Disconnect",
+      "title": "Balance behavior and funding value are established without comparable decision use.",
+      "pfi_sees": "Disconnect: Balance behavior and funding value are established without comparable decision use.\n",
+      "executive_sees": "Where applicable, management can establish payment-associated balance behavior and funding value, while the assessment provides limited evidence that those economics enter payments commercial decisions.\n",
+      "examination_question": "Examine which material commercial decisions omit balance or funding evidence that is otherwise available.\n"
+    },
+    {
+      "output_id": "QERO-12-D03",
+      "type": "Disconnect",
+      "title": "Balance-sheet economics enter decisions without comparable evidence of balance behavior and stability.",
+      "pfi_sees": "Disconnect: Balance-sheet economics enter decisions without comparable evidence of balance behavior and stability.\n",
+      "executive_sees": "Management uses balance-sheet economics in payments decisions, while the assessment provides limited evidence about the nature, persistence or stability of the payment-associated balances involved.\n",
+      "examination_question": "Examine whether commercial treatment relies on balance assumptions that have not been tested against observed or stressed behavior.\n"
+    },
+    {
+      "output_id": "QERO-12-D04",
+      "type": "Disconnect",
+      "title": "Balance-sheet economics enter decisions without comparable evidence of attributed funding value.",
+      "pfi_sees": "Disconnect: Balance-sheet economics enter decisions without comparable evidence of attributed funding value.\n",
+      "executive_sees": "Management uses balance-sheet economics in payments decisions, while the assessment provides limited evidence that the institutional funding value of relevant payment-associated balances is established and attributed.\n",
+      "examination_question": "Examine whether decision treatment is using a sufficiently explicit and current view of attributable funding value.\n"
+    },
+    {
+      "output_id": "QERO-14-A01",
+      "type": "Alignment",
+      "title": "Margin drivers and margin dispersion are connected to management decision use.",
+      "pfi_sees": "Alignment: Margin drivers and margin dispersion are connected to management decision use.\n",
+      "executive_sees": "The assessment indicates that management can establish both what drives payment margin and how margin varies, and can use that evidence in commercial and portfolio decisions.\n",
+      "examination_question": "Examine whether material margin variation is consistently translated into pricing, service, investment or portfolio treatment.\n"
+    },
+    {
+      "output_id": "QERO-14-D02",
+      "type": "Disconnect",
+      "title": "Margin-driver and dispersion evidence are established without comparable decision use.",
+      "pfi_sees": "Disconnect: Margin-driver and dispersion evidence are established without comparable decision use.\n",
+      "executive_sees": "Management can identify margin drivers and meaningful variation, while the assessment provides limited evidence that this information systematically changes commercial or portfolio decisions.\n",
+      "examination_question": "Examine where margin evidence is visible but does not enter pricing, service, investment or portfolio treatment.\n"
+    },
+    {
+      "output_id": "QERO-14-D03",
+      "type": "Disconnect",
+      "title": "Economic decision use is established without comparable integrated margin-driver evidence.",
+      "pfi_sees": "Disconnect: Economic decision use is established without comparable integrated margin-driver evidence.\n",
+      "executive_sees": "Management uses economic evidence in decisions, while the assessment provides limited evidence that material revenue and cost components are connected well enough to establish margin drivers.\n",
+      "examination_question": "Examine whether decisions rely on aggregate economics where more integrated margin evidence is needed.\n"
+    },
+    {
+      "output_id": "QERO-15-A01",
+      "type": "Alignment",
+      "title": "Cost attribution and structural cost behavior are connected to management decision use.",
+      "pfi_sees": "Alignment: Cost attribution and structural cost behavior are connected to management decision use.\n",
+      "executive_sees": "The assessment indicates that cost-to-serve and cost sensitivity evidence are established and systematically used in commercial and portfolio decisions.\n",
+      "examination_question": "Examine whether material cost changes and sensitivities are consistently reflected in pricing, investment and operating choices.\n"
+    },
+    {
+      "output_id": "QERO-15-D02",
+      "type": "Disconnect",
+      "title": "Cost attribution and sensitivity evidence are established without comparable decision use.",
+      "pfi_sees": "Disconnect: Cost attribution and sensitivity evidence are established without comparable decision use.\n",
+      "executive_sees": "Management can establish cost-to-serve and important cost sensitivities, while the assessment provides limited evidence that this information systematically changes decisions.\n",
+      "examination_question": "Examine where cost evidence is available but does not materially enter pricing, investment, service or operating choices.\n"
+    },
+    {
+      "output_id": "QERO-15-D03",
+      "type": "Disconnect",
+      "title": "Economic decision use is established without comparable cost-attribution evidence.",
+      "pfi_sees": "Disconnect: Economic decision use is established without comparable cost-attribution evidence.\n",
+      "executive_sees": "Management uses economic evidence in decisions, while the assessment provides limited evidence that cost-to-serve is sufficiently complete and attributable across material payment activity.\n",
+      "examination_question": "Examine which decisions may be relying on cost evidence that is too aggregated or incomplete for the decision at hand.\n"
+    },
+    {
+      "output_id": "QERO-16-A01",
+      "type": "Alignment",
+      "title": "Capability lifecycle decisions are connected to material-change governance.",
+      "pfi_sees": "Alignment: Capability lifecycle decisions are connected to material-change governance.\n",
+      "executive_sees": "The assessment indicates that payment capability lifecycle choices and the governance of material changes operate as connected but distinct decision processes.\n",
+      "examination_question": "Examine whether add, maintain, partner, retire and material-change decisions remain traceable across the full decision lifecycle.\n"
+    },
+    {
+      "output_id": "QERO-16-D02",
+      "type": "Disconnect",
+      "title": "Capability lifecycle discipline is established without comparable material-change governance.",
+      "pfi_sees": "Disconnect: Capability lifecycle discipline is established without comparable material-change governance.\n",
+      "executive_sees": "Management has an evidence basis for capability lifecycle choices, while the assessment provides limited evidence of equivalent pre-commitment governance for material changes arising from those choices.\n",
+      "examination_question": "Examine how lifecycle decisions are translated into governed change before commitment or launch.\n"
+    },
+    {
+      "output_id": "QERO-16-D03",
+      "type": "Disconnect",
+      "title": "Material-change governance is established without comparable capability lifecycle discipline.",
+      "pfi_sees": "Disconnect: Material-change governance is established without comparable capability lifecycle discipline.\n",
+      "executive_sees": "Material changes receive structured governance, while the assessment provides limited evidence of a consistent strategic basis for deciding which payment capabilities should be added, maintained, partnered for or retired.\n",
+      "examination_question": "Examine whether governed changes originate from explicit lifecycle decisions or from isolated demand, legacy or external pressure.\n"
+    },
+    {
+      "output_id": "QERO-17-A01",
+      "type": "Alignment",
+      "title": "Emerging-model strategy is connected to infrastructure extensibility.",
+      "pfi_sees": "Alignment: Emerging-model strategy is connected to infrastructure extensibility.\n",
+      "executive_sees": "The assessment indicates that emerging-model optionality is considered alongside evidence about whether the payment architecture can support material new capabilities without disproportionate foundational change.\n",
+      "examination_question": "Examine whether strategic options are matched to realistic architectural pathways and constraints.\n"
+    },
+    {
+      "output_id": "QERO-17-D02",
+      "type": "Disconnect",
+      "title": "Emerging-model strategy is established without comparable infrastructure-extensibility evidence.",
+      "pfi_sees": "Disconnect: Emerging-model strategy is established without comparable infrastructure-extensibility evidence.\n",
+      "executive_sees": "Management has a structured strategic posture toward emerging payment models, while the assessment provides limited evidence that the architecture can support material new capabilities without disproportionate foundational change.\n",
+      "examination_question": "Examine which strategic options depend on architectural assumptions that have not been sufficiently established.\n"
+    },
+    {
+      "output_id": "QERO-17-D03",
+      "type": "Disconnect",
+      "title": "Infrastructure extensibility is established without comparable emerging-model strategy.",
+      "pfi_sees": "Disconnect: Infrastructure extensibility is established without comparable emerging-model strategy.\n",
+      "executive_sees": "The payment architecture appears capable of material extension, while the assessment provides limited evidence of a disciplined strategic posture toward emerging payment models and structural shifts.\n",
+      "examination_question": "Examine whether architectural optionality is being directed by explicit strategic choices rather than capability availability alone.\n"
+    },
+    {
+      "output_id": "QERO-17-A04",
+      "type": "Alignment",
+      "title": "Emerging-model strategy is connected to revenue-model adaptability.",
+      "pfi_sees": "Alignment: Emerging-model strategy is connected to revenue-model adaptability.\n",
+      "executive_sees": "The assessment indicates that emerging-model optionality is considered alongside the franchise's ability to adapt how economic value is captured if payment economics change.\n",
+      "examination_question": "Examine whether strategic options include explicit treatment of how value creation and revenue capture could change.\n"
+    },
+    {
+      "output_id": "QERO-17-D05",
+      "type": "Disconnect",
+      "title": "Emerging-model strategy is established without comparable revenue-model adaptability.",
+      "pfi_sees": "Disconnect: Emerging-model strategy is established without comparable revenue-model adaptability.\n",
+      "executive_sees": "Management has a structured strategic posture toward emerging payment models, while the assessment provides limited evidence that the revenue model can adapt if value creation or payment economics change.\n",
+      "examination_question": "Examine which strategic options depend on monetization assumptions that the current revenue model may not support.\n"
+    },
+    {
+      "output_id": "QERO-17-D06",
+      "type": "Disconnect",
+      "title": "Revenue-model adaptability is established without comparable emerging-model strategy.",
+      "pfi_sees": "Disconnect: Revenue-model adaptability is established without comparable emerging-model strategy.\n",
+      "executive_sees": "The franchise appears able to adapt revenue models, while the assessment provides limited evidence of a disciplined strategic posture toward emerging payment models and structural shifts.\n",
+      "examination_question": "Examine whether revenue-model flexibility is connected to explicit strategic options and trigger conditions.\n"
+    },
+    {
+      "output_id": "QERO-17-A07",
+      "type": "Alignment",
+      "title": "Emerging-model strategy is connected to material-change governance.",
+      "pfi_sees": "Alignment: Emerging-model strategy is connected to material-change governance.\n",
+      "executive_sees": "The assessment indicates that emerging-model choices are accompanied by a structured governance process for evaluating material changes before commitment or launch.\n",
+      "examination_question": "Examine whether emerging-model experiments and investments consistently pass through proportionate cross-domain change governance.\n"
+    },
+    {
+      "output_id": "QERO-17-D08",
+      "type": "Disconnect",
+      "title": "Emerging-model strategy is established without comparable material-change governance.",
+      "pfi_sees": "Disconnect: Emerging-model strategy is established without comparable material-change governance.\n",
+      "executive_sees": "Management has a structured posture toward emerging payment models, while the assessment provides limited evidence of equivalent governance for material changes that may follow.\n",
+      "examination_question": "Examine how emerging-model decisions are translated into governed evaluation before material commitment.\n"
+    },
+    {
+      "output_id": "QERO-17-D09",
+      "type": "Disconnect",
+      "title": "Material-change governance is established without comparable emerging-model strategy.",
+      "pfi_sees": "Disconnect: Material-change governance is established without comparable emerging-model strategy.\n",
+      "executive_sees": "Material changes receive structured governance, while the assessment provides limited evidence of a disciplined strategic posture toward emerging payment models and structural shifts.\n",
+      "examination_question": "Examine whether change-governance capacity is being applied to a clearly articulated set of emerging-model options and decisions.\n"
+    },
+    {
+      "output_id": "QERO-18-A01",
+      "type": "Alignment",
+      "title": "Operating or resilience evidence is connected to calibrated risk escalation.",
+      "pfi_sees": "Alignment: Operating or resilience evidence is connected to calibrated risk escalation.\n",
+      "executive_sees": "The assessment indicates that operating or resilience evidence is among the inputs used to identify, contextualize and escalate material payment issues.\n",
+      "examination_question": "Examine whether escalation thresholds consistently distinguish routine variation from issues requiring management attention.\n"
+    },
+    {
+      "output_id": "QERO-18-D02",
+      "type": "Disconnect",
+      "title": "Operating-performance evidence is established without comparable risk escalation.",
+      "pfi_sees": "Disconnect: Operating-performance evidence is established without comparable risk escalation.\n",
+      "executive_sees": "Management can establish material operating-performance evidence, while the assessment provides limited evidence that this information consistently feeds calibrated risk escalation.\n",
+      "examination_question": "Examine which operating signals should trigger escalation and whether current thresholds surface them before incidents or complaints do.\n"
+    },
+    {
+      "output_id": "QERO-18-D03",
+      "type": "Disconnect",
+      "title": "Resilience evidence is established without comparable risk escalation.",
+      "pfi_sees": "Disconnect: Resilience evidence is established without comparable risk escalation.\n",
+      "executive_sees": "Management can establish material resilience and dependency evidence, while the assessment provides limited evidence that this information consistently feeds calibrated risk escalation.\n",
+      "examination_question": "Examine which resilience signals should trigger escalation and how they are contextualized before disruption makes the condition visible.\n"
+    },
+    {
+      "output_id": "QERO-18-D04",
+      "type": "Disconnect",
+      "title": "Risk escalation is established without comparable operating or resilience evidence.",
+      "pfi_sees": "Disconnect: Risk escalation is established without comparable operating or resilience evidence.\n",
+      "executive_sees": "A calibrated escalation capability is evident, while the assessment provides limited evidence from normal operating performance or resilience/dependency conditions to feed that process.\n",
+      "examination_question": "Examine whether escalation decisions are drawing on a sufficiently complete set of payment operating and resilience signals.\n"
+    },
+    {
+      "output_id": "QERO-19-A01",
+      "type": "Alignment",
+      "title": "Access fit and adoption evidence are connected to migration enablement.",
+      "pfi_sees": "Alignment: Access fit and adoption evidence are connected to migration enablement.\n",
+      "executive_sees": "The assessment indicates that client access/connectivity fit and adoption evidence are connected to a repeatable capability for moving clients into effective use.\n",
+      "examination_question": "Examine whether access barriers and adoption conditions are consistently translated into specific migration and enablement actions.\n"
+    },
+    {
+      "output_id": "QERO-19-D02",
+      "type": "Disconnect",
+      "title": "Access/connectivity fit is established without comparable migration enablement.",
+      "pfi_sees": "Disconnect: Access/connectivity fit is established without comparable migration enablement.\n",
+      "executive_sees": "Management can establish how access mechanisms fit client workflows, while the assessment provides limited evidence of an equivalent capability for moving clients through migration and effective use.\n",
+      "examination_question": "Examine where known access conditions or constraints fail to translate into migration and enablement actions.\n"
+    },
+    {
+      "output_id": "QERO-19-D03",
+      "type": "Disconnect",
+      "title": "Adoption evidence is established without comparable migration enablement.",
+      "pfi_sees": "Disconnect: Adoption evidence is established without comparable migration enablement.\n",
+      "executive_sees": "Management can see material adoption conditions, while the assessment provides limited evidence of an equivalent capability for acting on that evidence through migration and enablement.\n",
+      "examination_question": "Examine which adoption barriers have defined owners, interventions and evidence of resolution.\n"
+    },
+    {
+      "output_id": "QERO-19-D04",
+      "type": "Disconnect",
+      "title": "Migration enablement is established without comparable access-fit or adoption evidence.",
+      "pfi_sees": "Disconnect: Migration enablement is established without comparable access-fit or adoption evidence.\n",
+      "executive_sees": "The franchise appears able to execute migration and enablement activity, while the assessment provides limited evidence about whether access mechanisms fit client workflows or where adoption is actually occurring.\n",
+      "examination_question": "Examine whether enablement activity is sufficiently informed by access-fit and adoption evidence.\n"
+    },
+    {
+      "output_id": "QERO-20-A01",
+      "type": "Alignment",
+      "title": "Growth targeting and acquisition conversion operate as a feedback loop.",
+      "pfi_sees": "Alignment: Growth targeting and acquisition conversion operate as a feedback loop.\n",
+      "executive_sees": "The assessment indicates that growth priorities are dynamically tested against market/client response and conversion evidence, with learning feeding back into future targeting.\n",
+      "examination_question": "Examine whether conversion evidence consistently changes targeting assumptions, qualification criteria or pursuit priorities.\n"
+    },
+    {
+      "output_id": "QERO-20-D02",
+      "type": "Disconnect",
+      "title": "Growth targeting is established without comparable acquisition-pipeline and conversion discipline.",
+      "pfi_sees": "Disconnect: Growth targeting is established without comparable acquisition-pipeline and conversion discipline.\n",
+      "executive_sees": "Management has defined and prioritized payments growth opportunities, while the assessment provides limited evidence that targeted opportunities move through a disciplined payment-specific pipeline with conversion learning.\n",
+      "examination_question": "Examine where growth priorities are not translating into qualified pipeline, conversion evidence and feedback to targeting.\n"
+    },
+    {
+      "output_id": "QERO-21-A01",
+      "type": "Alignment",
+      "title": "Growth priorities, investment choices and execution capacity are connected.",
+      "pfi_sees": "Alignment: Growth priorities, investment choices and execution capacity are connected.\n",
+      "executive_sees": "The assessment indicates that growth targeting, investment prioritization and execution-capacity evidence are considered together when deciding where the franchise should pursue growth.\n",
+      "examination_question": "Examine whether material growth priorities remain supported by both explicit investment choices and realistic execution capacity.\n"
+    },
+    {
+      "output_id": "QERO-21-D02",
+      "type": "Disconnect",
+      "title": "Growth priorities and investment discipline are established without comparable execution-capacity evidence.",
+      "pfi_sees": "Disconnect: Growth priorities and investment discipline are established without comparable execution-capacity evidence.\n",
+      "executive_sees": "Management has defined growth priorities and allocates investment among them, while the assessment provides limited evidence that execution capacity and constraints are established to the same degree.\n",
+      "examination_question": "Examine which funded growth priorities depend on commercial, product, implementation, operations, technology or management capacity that has not been sufficiently established.\n"
+    },
+    {
+      "output_id": "QERO-21-D03",
+      "type": "Disconnect",
+      "title": "Growth priorities and execution-capacity evidence are established without comparable investment discipline.",
+      "pfi_sees": "Disconnect: Growth priorities and execution-capacity evidence are established without comparable investment discipline.\n",
+      "executive_sees": "Management has defined growth priorities and can establish execution capacity, while the assessment provides limited evidence of a disciplined process for allocating scarce growth investment among those opportunities.\n",
+      "examination_question": "Examine whether capital and management attention are being allocated explicitly across competing growth priorities.\n"
+    },
+    {
+      "output_id": "QERO-23-A01",
+      "type": "Alignment",
+      "title": "Payment-data value is connected to recurring management review.",
+      "pfi_sees": "Alignment: Payment-data value is connected to recurring management review.\n",
+      "executive_sees": "The assessment indicates that payment data is deliberately reused in management decisions and incorporated into recurring evidence-based review.\n",
+      "examination_question": "Examine whether payment-data evidence remains decision-useful, traceable and appropriately scoped across material review processes.\n"
+    },
+    {
+      "output_id": "QERO-23-D02",
+      "type": "Disconnect",
+      "title": "Payment-data decision value is established without comparable recurring management review.",
+      "pfi_sees": "Disconnect: Payment-data decision value is established without comparable recurring management review.\n",
+      "executive_sees": "Management can deliberately use payment data in decisions, while the assessment provides limited evidence that this information is systematically incorporated into recurring portfolio review.\n",
+      "examination_question": "Examine how payment-data insights are revisited, compared and challenged through recurring management review.\n"
+    },
+    {
+      "output_id": "QERO-23-D03",
+      "type": "Disconnect",
+      "title": "Recurring management review is established without comparable payment-data decision use.",
+      "pfi_sees": "Disconnect: Recurring management review is established without comparable payment-data decision use.\n",
+      "executive_sees": "A recurring evidence-based review process is evident, while the assessment provides limited evidence that payment data is deliberately reused as a management input.\n",
+      "examination_question": "Examine where payment-data evidence could materially improve the review without assuming that more data is inherently better.\n"
+    },
+    {
+      "output_id": "QERPAT-01",
+      "type": "Higher-order Pattern",
+      "title": "Client Evidence to Portfolio Management",
+      "pfi_sees": "The combined evidence can locate a break not merely in client understanding or review independently, but in the management chain carrying client evidence from proposition/portfolio treatment into recurring review.\n",
+      "executive_sees": "The assessment indicates a break spans more than one point in the chain carrying client evidence into decisions and review, rather than being isolated to a single stage.\n",
+      "examination_question": "Examine where client evidence enters the management chain, where traceability is lost, and whether that break is deliberate, immaterial, or limiting management visibility."
+    },
+    {
+      "output_id": "QERPAT-02",
+      "type": "Higher-order Pattern",
+      "title": "Adoption Evidence to Migration Enablement",
+      "pfi_sees": "Multiple independent client-side evidence domains converging on the same enablement gap supports a broader examination of the enablement mechanism rather than a single isolated adoption or friction issue.\n",
+      "executive_sees": "More than one client-side evidence stream points to a common break between observed adoption, friction or access conditions and the franchise capability for moving clients into effective use.\n",
+      "examination_question": "Examine whether migration and enablement ownership, interventions and feedback mechanisms address the distinct barriers surfaced by the assessment.\n"
+    },
+    {
+      "output_id": "QERPAT-03",
+      "type": "Higher-order Pattern",
+      "title": "Operating Evidence to Escalation and Review",
+      "pfi_sees": "The combination can locate a multi-stage break across sensing, escalation, decision ownership and review rather than a single control gap.\n",
+      "executive_sees": "The assessment indicates a break across the management chain that should carry operating or resilience evidence through escalation into decision ownership and recurring review.\n",
+      "examination_question": "Trace a material operating or resilience signal from detection through escalation, decision ownership and subsequent review to determine where the chain is intentionally bounded or loses continuity.\n"
+    },
+    {
+      "output_id": "QERPAT-04",
+      "type": "Higher-order Pattern",
+      "title": "Management Evidence Inputs to Recurring Review",
+      "pfi_sees": "Two distinct evidence channels\u2014client evidence and payment-data evidence\u2014can show whether recurring review is broadly disconnected from decision-useful inputs rather than missing one isolated input.\n",
+      "executive_sees": "Recurring management review is not consistently connected to multiple forms of decision-useful evidence surfaced by the assessment.\n",
+      "examination_question": "Examine what evidence is required for recurring portfolio review, how missing evidence is treated, and whether review outputs remain traceable to the inputs that informed them.\n"
+    },
+    {
+      "output_id": "QERPAT-05",
+      "type": "Higher-order Pattern",
+      "title": "Pricing Intent to Realized Margin",
+      "pfi_sees": "The combination can establish a break across the economic chain from intended pricing through realized revenue into integrated margin evidence.\n",
+      "executive_sees": "The assessment indicates that commercial intent is not consistently traceable through realized revenue into the evidence used to establish payment margin drivers.\n",
+      "examination_question": "Trace a material pricing decision from intended fees or spreads through realized revenue and associated costs to determine where economic traceability is lost or intentionally aggregated.\n"
+    },
+    {
+      "output_id": "QERPAT-06",
+      "type": "Higher-order Pattern",
+      "title": "Margin and Cost Evidence to Management Decisions",
+      "pfi_sees": "Concordant breaks across both margin and cost evidence support examination of the economic decision architecture rather than one isolated analytical gap.\n",
+      "executive_sees": "Margin and cost evidence show a common break in how payment economics are established for, or carried into, management decisions.\n",
+      "examination_question": "Examine which economic inputs are required for material pricing, service, investment and portfolio decisions and whether the evidence is sufficiently complete for those uses.\n"
+    },
+    {
+      "output_id": "QERPAT-07",
+      "type": "Higher-order Pattern",
+      "title": "Client Value to Commercial Economics",
+      "pfi_sees": "The combination can show that the client-value trade-off and the pricing-realization mechanism are not connected through a coherent commercial-economics chain.\n",
+      "executive_sees": "The assessment indicates that client-value trade-offs and the pricing economics intended to support them are not consistently connected through to realized commercial evidence.\n",
+      "examination_question": "Examine how client value, pricing rationale and realized economics are connected when management makes material commercial choices.\n"
+    },
+    {
+      "output_id": "QERPAT-08",
+      "type": "Higher-order Pattern",
+      "title": "Delivery Architecture to Resource and Cost Economics",
+      "pfi_sees": "The combination can identify a broader inability to trace delivery choices through resource consumption and cost economics rather than a single architecture or costing gap.\n",
+      "executive_sees": "The assessment indicates that payment delivery choices are not consistently traceable through their resource and cost consequences into decision-useful economics.\n",
+      "examination_question": "Trace representative routing, clearing or settlement choices through liquidity/resource use and attributable cost to determine where economic visibility is incomplete or intentionally aggregated.\n"
+    },
+    {
+      "output_id": "QERPAT-09",
+      "type": "Higher-order Pattern",
+      "title": "Balance-Sheet Economics to Commercial Decision Use",
+      "pfi_sees": "The combination can show that balance-sheet economics and broader margin economics are not entering commercial decisions on a consistent evidentiary basis.\n",
+      "executive_sees": "The assessment indicates that balance-sheet and margin economics are not consistently connected to the evidence base used for material commercial decisions.\n",
+      "examination_question": "Examine which balance, funding and margin inputs are required for material decisions and whether their applicability, attribution and decision use are explicit.\n"
+    },
+    {
+      "output_id": "QERPAT-10",
+      "type": "Higher-order Pattern",
+      "title": "Capability Lifecycle to Governed Change",
+      "pfi_sees": "The combination can locate a break between deciding what capabilities should change and governing how those changes are translated into requirements and controls.\n",
+      "executive_sees": "Capability lifecycle choices are not consistently carried through the governance chain used to evaluate material change and translate it into payment requirements and controls.\n",
+      "examination_question": "Trace a material add, maintain, partner or retire decision into change evaluation, requirement translation and control treatment to determine where continuity is lost or intentionally separated.\n"
+    },
+    {
+      "output_id": "QERPAT-11",
+      "type": "Higher-order Pattern",
+      "title": "Growth Thesis to Conversion and Execution",
+      "pfi_sees": "The combination can show that a growth thesis is not connecting to conversion evidence and is also disconnected from the resources or capacity needed to execute it.",
+      "executive_sees": "Growth priorities are not consistently connected through acquisition conversion evidence to the investment and execution capacity needed to pursue them.\n",
+      "examination_question": "Examine representative growth priorities from targeting through qualified pipeline, conversion evidence, investment allocation and execution capacity.\n"
+    },
+    {
+      "output_id": "QERPAT-12",
+      "type": "Higher-order Pattern",
+      "title": "Established Front-End Growth with Downstream Investment/Execution Evidence Gap",
+      "pfi_sees": "The combination distinguishes a functioning targeting/conversion loop from a downstream evidence gap in investment or execution capacity, which neither relationship establishes alone.",
+      "executive_sees": "Growth targeting and acquisition conversion are connected, while the investment or execution capacity needed to pursue those priorities is not established to the same degree.\n",
+      "examination_question": "Examine whether converted opportunities and validated growth priorities are being constrained by investment allocation, delivery capacity or another intentionally bounded execution choice.\n"
+    },
+    {
+      "output_id": "QERPAT-13",
+      "type": "Higher-order Pattern",
+      "title": "Established Pricing Realization with Downstream Margin Gap",
+      "pfi_sees": "The combination distinguishes established pricing-realization traceability from a downstream inability to connect realized revenue to costs and margin drivers.",
+      "executive_sees": "Pricing intent is traceable into realized revenue, while the downstream connection from realized revenue to integrated margin-driver evidence is not established to the same degree.\n",
+      "examination_question": "Examine where realized revenue evidence stops short of the cost and attribution evidence required to establish decision-useful margin drivers.\n"
+    },
+    {
+      "output_id": "QERPAT-14",
+      "type": "Higher-order Pattern",
+      "title": "Established Economic Evidence with Downstream Decision-Use Gap",
+      "pfi_sees": "The combination distinguishes an analytical capability to establish economics from a management capability to use that evidence in decisions.\n",
+      "executive_sees": "The franchise can establish integrated margin evidence, but that evidence is not consistently carried into material management decisions.\n",
+      "examination_question": "Examine where established margin evidence enters pricing, service, investment and portfolio decisions and where decision processes use a different evidentiary basis.\n"
+    },
+    {
+      "output_id": "QERPAT-15",
+      "type": "Higher-order Pattern",
+      "title": "Established Risk Escalation with Upstream Evidence Gap",
+      "pfi_sees": "The combination distinguishes a functioning escalation/authority/review chain from an upstream evidence-input limitation.\n",
+      "executive_sees": "Decision authority, escalation and review are connected, while the operating or resilience evidence available to feed that governance chain is not established to the same degree.\n",
+      "examination_question": "Examine whether the governance chain receives sufficiently complete operating and resilience signals before incidents, complaints or disruptions make conditions visible.\n"
+    },
+    {
+      "output_id": "QERPAT-16",
+      "type": "Higher-order Pattern",
+      "title": "Established Friction-to-Enablement Connection with Access/Adoption Evidence Gap",
+      "pfi_sees": "The combination distinguishes an established connection between client-friction evidence and migration enablement from a separate upstream evidence limitation in access fit and adoption. It therefore localizes the examination target more narrowly than either atomic relationship does alone.\n",
+      "executive_sees": "Client-friction evidence is connected to migration enablement, while access-fit and adoption evidence are not established to the same degree.\n",
+      "examination_question": "Examine why migration and enablement can respond to identified client friction while evidence about access fit and actual adoption remains limited, and determine whether that asymmetry is deliberate, immaterial, or constraining management visibility.\n"
+    }
+  ],
+  "binding_boundary": [
+    "This binds only the 89 listed substantive output objects for the current methodology version.",
+    "No future methodology changes, relationships, predicates, or outputs are authorized.",
+    "Higher-order Patterns activate only under their separately governed predicates; co-occurrence alone is insufficient.",
+    "Counts, density, adjacency, repeated evidence, or multiple routes never imply severity, priority, confidence, or importance.",
+    "CRR43-17 may never render an omnibus emerging-model readiness judgment."
+  ]
+}

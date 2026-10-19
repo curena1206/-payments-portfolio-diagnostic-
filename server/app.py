@@ -24,6 +24,9 @@ from urllib.parse import unquote, urlparse
 import uuid
 
 from .report import generate_report
+from .executive_outputs import bind_executive_outputs, load_executive_output_registry
+from .qer import evaluate_qualified_outputs, evaluate_relationship_states
+from .respondent_language import bind_direct_es4_outputs, load_direct_es4_language_projection
 from .store import AssessmentRecord, AssessmentStore, Conflict, NotFound
 
 
@@ -85,6 +88,8 @@ class PFIApplication:
         self.engine_sha256 = verified_hash(engine_path, EXPECTED_ENGINE_SHA256, "Phase 2 engine")
         self.registry_sha256 = verified_hash(registry_path, EXPECTED_REGISTRY_SHA256, "registry")
         self.engine = PFIEngine(registry_path)
+        self.executive_output_registry = load_executive_output_registry()
+        self.direct_es4_language_projection = load_direct_es4_language_projection()
         self.questions = json.loads((SERVER_ROOT / "data" / "questions_43.json").read_text(encoding="utf-8"))
         self.question_by_id = {item["construct_id"]: item for item in self.questions}
         self.dimensions = list(self.engine.dimensions.values())
@@ -375,7 +380,19 @@ class PFIRequestHandler(BaseHTTPRequestHandler):
                     return self._json(self.app.respondent_result(record.result))
                 if len(record.responses) != 43:
                     raise ValueError(f"All 43 questions are required; {len(record.responses)} are complete.")
-                engine_result = self.app.engine.evaluate_request({"responses": record.responses})
+                relationship_states = evaluate_relationship_states(record.responses)
+                engine_result = self.app.engine.evaluate_request(
+                    {"responses": record.responses, "relationship_states": relationship_states}
+                )
+                engine_result = bind_executive_outputs(
+                    engine_result,
+                    evaluate_qualified_outputs(record.responses),
+                    self.app.executive_output_registry,
+                )
+                engine_result = bind_direct_es4_outputs(
+                    engine_result,
+                    self.app.direct_es4_language_projection,
+                )
                 completed_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
                 canonical = self.app.canonical_result(assessment_id, engine_result, completed_at)
                 completed = self.app.store.complete(assessment_id, session_hash, payload["version"], canonical)

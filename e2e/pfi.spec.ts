@@ -1,4 +1,14 @@
 import { expect, test, type Page } from "@playwright/test";
+import fixtureResponses from "../server/data/qa_fixture_responses.json" with { type: "json" };
+
+type ApiSession = { csrfToken: string };
+type ApiAssessment = { id: string; version: number };
+type ApiResult = {
+  published_result: number;
+  classification: string;
+  qer_evaluations: Array<{ relationship_id: string; relationship_state: string }>;
+  examination_agenda: Array<{ md_id: string; provenance: Array<{ source_family: string }>; executive_outputs?: Array<{ output_id: string; title: string; executive_sees: string }> }>;
+};
 
 async function expectNoHorizontalOverflow(page: Page) {
   const sizes = await page.evaluate(() => ({
@@ -41,32 +51,78 @@ async function completeAssessment(page: Page, optionIndex: number) {
   const complete = page.getByRole("button", { name: "Complete assessment" });
   await expect(complete).toBeEnabled();
   await complete.click();
-  await expect(page.getByRole("heading", { name: "Your portfolio result" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "A focused view of the payments franchise" })).toBeVisible();
   return page.url();
 }
 
-test("complete governed journey persists and exposes drill-down, agenda and canonical PDF", async ({ page, context }) => {
+async function submitResponsesThroughProductionApi(page: Page, responses: Record<string, unknown>) {
+  const sessionResponse = await page.request.get("/pfi/api/session");
+  expect(sessionResponse.ok()).toBe(true);
+  const session = await sessionResponse.json() as ApiSession;
+  const headers = { "X-PFI-CSRF": session.csrfToken };
+  const createResponse = await page.request.post("/pfi/api/assessments", { data: {}, headers });
+  expect(createResponse.ok()).toBe(true);
+  let assessment = await createResponse.json() as ApiAssessment;
+  for (const [constructId, raw] of Object.entries(responses)) {
+    const response = typeof raw === "number" ? { state: "numeric", level: raw } : raw;
+    const saved = await page.request.put(`/pfi/api/assessments/${assessment.id}/responses/${constructId}`, { data: { response, version: assessment.version }, headers });
+    expect(saved.ok()).toBe(true);
+    assessment = await saved.json() as ApiAssessment;
+  }
+  const submitted = await page.request.post(`/pfi/api/assessments/${assessment.id}/submit`, { data: { version: assessment.version }, headers });
+  expect(submitted.ok()).toBe(true);
+  return { assessment, result: await submitted.json() as ApiResult };
+}
+
+async function submitFixtureThroughProductionApi(page: Page) {
+  return submitResponsesThroughProductionApi(page, fixtureResponses);
+}
+
+test("ordinary completion evaluates QER and presents ES-2 findings through the live shell", async ({ page }) => {
+  const { assessment, result } = await submitFixtureThroughProductionApi(page);
+  expect(result.qer_evaluations).toHaveLength(23);
+  expect(result.qer_evaluations.filter((item: { relationship_state: string }) => item.relationship_state === "Disconnect").map((item: { relationship_id: string }) => item.relationship_id)).toEqual(["CRR43-01", "CRR43-11"]);
+  expect(result.examination_agenda.some((item: { provenance: Array<{ source_family: string }> }) => item.provenance.some((source) => source.source_family === "ES-2"))).toBe(true);
+  await page.goto(`results/${assessment.id}`);
+  await expect(page.locator(".illustrative-overall strong")).toContainText(String(result.published_result));
+  await expect(page.getByText(result.classification, { exact: true })).toBeVisible();
+  await expect(page.locator(".illustrative-observations article")).toHaveCount(3);
+  await page.getByRole("link", { name: "View all findings →" }).click();
+  await expect(page.locator(".agenda-list article")).toHaveCount(result.examination_agenda.length);
+  await expect(page.locator(".agenda-list")).toContainText("CRR43-01");
+});
+
+test("directional CRR43-02 and CRR43-19 outputs render exact approved executive language", async ({ page }) => {
+  const responses = Object.fromEntries(Object.keys(fixtureResponses).map((constructId) => [constructId, 2]));
+  Object.assign(responses, { CP4: 3, CP5: 3, PE5: 3, CG6: 0 });
+  const { assessment, result } = await submitResponsesThroughProductionApi(page, responses);
+  const md7 = result.examination_agenda.find((item) => item.md_id === "MD43-007")!;
+  const md8 = result.examination_agenda.find((item) => item.md_id === "MD43-008")!;
+  expect(md7.executive_outputs?.map((item) => item.output_id)).toEqual(["QERO-02-D02", "QERO-02-D03"]);
+  expect(md8.executive_outputs?.map((item) => item.output_id)).toEqual(["QERO-19-D02", "QERO-19-D03"]);
+
+  await page.goto(`results/${assessment.id}/agenda`);
+  await expect(page.getByText("Adoption evidence is established without comparable migration enablement.", { exact: true }).first()).toBeVisible();
+  await expect(page.getByText("Client-friction evidence is established without comparable migration enablement.", { exact: true })).toBeVisible();
+  await expect(page.getByText("Access/connectivity fit is established without comparable migration enablement.", { exact: true }).first()).toBeVisible();
+  await expect(page.getByText("Friction-to-adoption relationship", { exact: true })).toHaveCount(0);
+  await expect(page.getByText("Access-fit-to-adoption relationship", { exact: true })).toHaveCount(0);
+});
+
+test("complete governed journey persists and exposes the full agenda and canonical PDF", async ({ page, context }) => {
   const runtimeErrors: string[] = [];
   page.on("pageerror", (error) => runtimeErrors.push(error.message));
   page.on("console", (message) => { if (message.type() === "error") runtimeErrors.push(message.text()); });
   const resultUrl = await completeAssessment(page, 0);
   await expect(page.getByText("Reactive", { exact: true })).toBeVisible();
-  await expect(page.locator(".profile-row")).toHaveCount(8);
+  await expect(page.locator(".illustrative-profile > div")).toHaveCount(8);
+  await expect(page.locator(".illustrative-observations article")).toHaveCount(3);
+  await expect(page.getByRole("link", { name: "View all findings →" })).toBeVisible();
   expect(await page.evaluate(() => window.scrollY)).toBe(0);
-  await expect(page.locator(".signal-grid a")).toHaveCount(86);
-  await expect(page.getByText(/ES-1S · Level 0 ·/)).toHaveCount(43);
-  await expect(page.getByText(/ES-1U · Level 0 ·/)).toHaveCount(43);
   await page.reload();
-  await expect(page.getByRole("heading", { name: "Your portfolio result" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "A focused view of the payments franchise" })).toBeVisible();
 
-  await page.locator(".profile-row").first().click();
-  await expect(page.getByText("Governed response evidence")).toBeVisible();
-  await expect(page.getByText("Client payment needs and workflows are not captured in a way that gives the franchise a reliable view of what clients are trying to accomplish.", { exact: true })).toBeVisible();
-  const dimensionUrl = page.url();
-  await page.goBack(); await expect(page).toHaveURL(resultUrl);
-  await page.goForward(); await expect(page.getByText("Governed response evidence")).toBeVisible();
-
-  await page.getByRole("link", { name: "Examination Agenda" }).click();
+  await page.getByRole("link", { name: "View all findings →" }).click();
   await expect(page.getByRole("heading", { name: "Questions for deeper examination" })).toBeVisible();
   await expect(page.locator(".agenda-list article").first()).toBeVisible();
   const agendaUrl = page.url();
@@ -81,7 +137,7 @@ test("complete governed journey persists and exposes drill-down, agenda and cano
 
   for (const width of [320, 375, 768, 1280]) {
     await page.setViewportSize({ width, height: 900 });
-    for (const url of [resultUrl, dimensionUrl, agendaUrl, reportUrl]) {
+    for (const url of [resultUrl, agendaUrl, reportUrl]) {
       await page.goto(url);
       await expectNoHorizontalOverflow(page);
     }
@@ -150,6 +206,7 @@ test("a materially different complete response set produces a different live res
   await completeAssessment(page, 5);
   await expect(page.getByText("100", { exact: true }).first()).toBeVisible();
   await expect(page.getByText("Strategic", { exact: true })).toBeVisible();
+  await expect(page.getByText("No examination findings were generated.")).toBeVisible();
   expect(runtimeErrors).toEqual([]);
 });
 

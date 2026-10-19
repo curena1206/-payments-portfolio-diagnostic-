@@ -1,9 +1,18 @@
 import { Link, useParams } from "react-router-dom";
-import { EmptyEvidence, ErrorPanel, Loading, PageIntro, Profile, ResultNav } from "../components";
+import { EmptyEvidence, ErrorPanel, FrozenFooter, Loading, PageIntro, Profile, ResultNav } from "../components";
 import { useQuestionnaire, useResult } from "../hooks";
 import { agendaForDimension, dimensionByCode, qesForDimension, questionMap, sourceSummary } from "../resultHelpers";
 import { reportUrl } from "../api";
 import type { AgendaItem, CanonicalResult, Questionnaire } from "../types";
+
+function FindingLanguage({ item, compact = false }: { item: AgendaItem; compact?: boolean }) {
+  if (!item.executive_outputs?.length) return <><h3>{item.md_label}</h3><p>{item.unresolved_determination}</p></>;
+  return <div className="qer-executive-language">{item.executive_outputs.map((output) => <div key={output.output_id}>
+    <h3>{output.title.trim()}</h3>
+    <p>{output.executive_sees.trim()}</p>
+    {!compact && <p className="examination-question"><strong>Examine:</strong> {output.examination_question.trim().replace(/^Examine\s+/i, "")}</p>}
+  </div>)}</div>;
+}
 
 function ResultLoader({ children }: { children: (result: CanonicalResult, questionnaire: Questionnaire) => React.ReactNode }) {
   const { assessmentId } = useParams();
@@ -16,14 +25,17 @@ function ResultLoader({ children }: { children: (result: CanonicalResult, questi
 }
 
 export function ResultsPage() {
-  return <ResultLoader>{(result, questionnaire) => <div className="results-page">
-    <ResultNav id={result.assessment_id} />
-    <section className="result-hero"><div><p className="eyebrow">Payments Franchise Index</p><h1>Your portfolio result</h1><p className="lede">A connected view of current evidence across the payments franchise.</p></div><div className="score"><strong>{result.published_result}</strong><span>Standard PFI Composite</span><em>{result.classification}</em></div></section>
-    <section className="result-section profile-section"><div className="section-heading"><div><p className="eyebrow">Portfolio profile</p><h2>Eight dimensions. One connected view.</h2></div><p>Dimension results are shown on a 0–100 scale. Select any dimension to inspect the governed response evidence.</p></div><Profile result={result} dimensions={questionnaire.dimensions} /></section>
-    <section className="result-section"><div className="section-heading"><div><p className="eyebrow">Signals</p><h2>Evidence points worth carrying forward.</h2></div><p>Signals identify where the governed response pattern routes attention. They are not diagnoses, priorities or recommendations.</p></div>{result.signals.length ? <div className="signal-grid">{result.signals.map((signal) => { const question = questionnaire.questions.find((item) => item.construct_id === signal.construct_id)!; return <Link key={`${signal.source}-${signal.construct_id}`} to={`/results/${result.assessment_id}/dimensions/${question.dimension_code}`}><span>{signal.construct_id}</span><h3>{question.construct_name}</h3><p>{signal.source} · Level {signal.level} · {question.dimension_name}</p></Link>; })}</div> : <EmptyEvidence>No qualifying construct-level Signals were generated from this response set.</EmptyEvidence>}</section>
-    <section className="result-section agenda-preview"><div><p className="eyebrow">Examination Agenda</p><h2>{result.examination_agenda.length} unresolved {result.examination_agenda.length === 1 ? "determination" : "determinations"} to examine.</h2><p>The agenda consolidates direct, relational and approved cross-construct evidence without assigning priority or prescribing action.</p><Link className="button primary" to={`/results/${result.assessment_id}/agenda`}>Open the complete agenda</Link></div><div>{result.examination_agenda.slice(0, 4).map((item) => <article key={item.md_id}><span>{item.md_id}</span><h3>{item.md_label}</h3><p>{item.topic_name}</p></article>)}</div></section>
-    <section className="result-section principle"><p>PFI identifies where to look; deeper examination determines what, if anything, should change.</p></section>
-  </div>}</ResultLoader>;
+  return <ResultLoader>{(result, questionnaire) => {
+    const findings = result.examination_agenda;
+    const preview = findings.slice(0, 3);
+    return <div className="illustrative-page live-results-page"><header className="frozen-header"><div className="frozen-brand"><Link to="/">Carlos Ureña</Link><span>·</span><span>Payments Franchise Index</span></div><Link to="/">Back to PFI</Link></header><div className="illustrative-main frozen-container">
+      <header className="illustrative-intro"><p className="frozen-eyebrow">Completed assessment result</p><h1>A focused view of the payments franchise</h1><p>The on-screen result is designed for orientation. Deeper supporting analysis remains available in the Detailed PFI Report.</p></header>
+      <section className="illustrative-overall"><div><p className="frozen-eyebrow">PFI Composite</p><strong>{result.published_result} <span>/100</span></strong></div><div><p className="frozen-eyebrow">Classification</p><h2>{result.classification}</h2><p>The Composite establishes the overall position. The Profile reveals the shape of that position.</p></div></section>
+      <section className="illustrative-card"><p className="frozen-eyebrow">Eight-dimension profile</p><div className="illustrative-profile">{questionnaire.dimensions.map((dimension) => { const score = result.published_dimension_results[dimension.code]; return <div key={dimension.code}><span>{dimension.name}</span><i><b style={{ width: `${score}%` }} /></i><small>{score}</small></div>; })}</div></section>
+      <section className="illustrative-card"><p className="frozen-eyebrow">What stands out</p>{preview.length ? <div className="illustrative-observations">{preview.map((item) => <article key={item.md_id}><span className="illustrative-finding-meta">{item.topic_name}</span><FindingLanguage item={item} compact /></article>)}</div> : <div className="illustrative-empty"><h3>No examination findings were generated.</h3><p>This completed assessment did not qualify any governed Examination Agenda finding.</p></div>}{findings.length > 3 && <p className="illustrative-findings-link">PFI identified {findings.length} findings · <Link to={`/results/${result.assessment_id}/agenda`}>View all findings →</Link></p>}</section>
+      <section className="illustrative-closing"><div><h2>Continue into the Detailed PFI Report.</h2><p>Review the complete governed finding set, supporting evidence and examination agenda.</p></div><Link className="frozen-button" to={`/results/${result.assessment_id}/report`}>Detailed PFI Report →</Link></section>
+    </div><FrozenFooter left="" /></div>;
+  }}</ResultLoader>;
 }
 
 export function DimensionPage() {
@@ -44,7 +56,7 @@ export function DimensionPage() {
 }
 
 function AgendaList({ items }: { items: AgendaItem[] }) {
-  return <div className="agenda-list">{items.map((item) => <article key={item.md_id}><div className="agenda-id"><span>{item.topic_id}</span><strong>{item.md_id}</strong></div><div><p className="topic-name">{item.topic_name}</p><h3>{item.md_label}</h3><p>{item.unresolved_determination}</p><details><summary>Boundary and provenance</summary><p><strong>Boundary ceiling:</strong> {item.boundary_ceiling}</p><p><strong>Routed from:</strong> {sourceSummary(item)}</p></details></div></article>)}</div>;
+  return <div className="agenda-list">{items.map((item) => <article key={item.md_id}><div className="agenda-id"><span>{item.topic_id}</span><strong>{item.md_id}</strong></div><div><p className="topic-name">{item.topic_name}</p><FindingLanguage item={item} /><details><summary>Boundary and provenance</summary><p><strong>Internal determination:</strong> {item.md_label} — {item.unresolved_determination}</p><p><strong>Boundary ceiling:</strong> {item.boundary_ceiling}</p><p><strong>Routed from:</strong> {sourceSummary(item)}</p>{item.executive_outputs?.length && <p><strong>Approved output IDs:</strong> {item.executive_outputs.map((output) => output.output_id).join(", ")}</p>}</details></div></article>)}</div>;
 }
 
 export function AgendaPage() {

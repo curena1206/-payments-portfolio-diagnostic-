@@ -6,6 +6,14 @@ from pathlib import Path
 import unittest
 
 from server.app import CLOSED_ENGINE_ROOT, EXPECTED_ENGINE_SHA256, EXPECTED_REGISTRY_SHA256, create_application
+from server.executive_outputs import REGISTRY_PATH as EXECUTIVE_OUTPUT_REGISTRY_PATH, REGISTRY_SHA256 as EXECUTIVE_OUTPUT_REGISTRY_SHA256, load_executive_output_registry
+from server.respondent_language import (
+    DIRECT_SOURCE_SHA256,
+    ES4_SOURCE_SHA256,
+    PROJECTION_PATH,
+    PROJECTION_SHA256,
+    load_direct_es4_language_projection,
+)
 
 
 class ClosedEngineIntegrityTests(unittest.TestCase):
@@ -34,6 +42,26 @@ class ClosedEngineIntegrityTests(unittest.TestCase):
     def test_production_hash_pins_match_closed_package(self):
         self.assertEqual(hashlib.sha256((CLOSED_ENGINE_ROOT / "pfi_engine/engine.py").read_bytes()).hexdigest(), EXPECTED_ENGINE_SHA256)
         self.assertEqual(hashlib.sha256((CLOSED_ENGINE_ROOT / "pfi_registry_v1.1.1.json").read_bytes()).hexdigest(), EXPECTED_REGISTRY_SHA256)
+
+    def test_approved_executive_output_registry_is_byte_exact_and_complete(self):
+        self.assertEqual(hashlib.sha256(EXECUTIVE_OUTPUT_REGISTRY_PATH.read_bytes()).hexdigest(), EXECUTIVE_OUTPUT_REGISTRY_SHA256)
+        registry = load_executive_output_registry()
+        self.assertEqual(registry["version"], "1.0.0")
+        self.assertEqual(registry["status"], "APPROVED FOR GOVERNANCE BINDING")
+        self.assertEqual(len(registry["objects"]), 89)
+        self.assertEqual(sum(item["output_id"].startswith("QERO-") for item in registry["objects"]), 73)
+
+    def test_approved_direct_es4_sources_and_projection_are_byte_exact_and_complete(self):
+        source_paths = {
+            "Direct": Path("docs/review/PFI_Respondent_Language_Humanization_H2B1_Direct_Corpus_v0.2.0.md"),
+            "ES-4": Path("docs/review/PFI_Respondent_Language_Humanization_H2B2_ES4_Corpus_v0.2.0.md"),
+        }
+        self.assertEqual(hashlib.sha256(source_paths["Direct"].read_bytes()).hexdigest(), DIRECT_SOURCE_SHA256)
+        self.assertEqual(hashlib.sha256(source_paths["ES-4"].read_bytes()).hexdigest(), ES4_SOURCE_SHA256)
+        self.assertEqual(hashlib.sha256(PROJECTION_PATH.read_bytes()).hexdigest(), PROJECTION_SHA256)
+        projection = load_direct_es4_language_projection()
+        self.assertEqual(projection["counts"], {"Direct": 43, "ES-4": 10, "total": 53})
+        self.assertEqual(len(projection["records"]), 53)
 
     def test_startup_fails_closed_for_tampered_registry(self):
         # The production constructor performs pinned hash verification before loading.

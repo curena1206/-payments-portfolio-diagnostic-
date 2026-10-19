@@ -24,13 +24,18 @@ const result = {
   composite_full_precision: 65.29, published_result: 65, classification: "Established",
   qes: [], qer_evaluations: [], active_es4: ["E4-03"],
   signals: [{ source: "ES-1U", construct_id: "CP1", level: 1 }],
-  examination_agenda: [{ topic_id: "ET43-01", topic_name: "Client Needs", md_id: "MD43-001", md_label: "Material client payment needs", unresolved_determination: "Whether evidence is sufficient.", boundary_ceiling: "No diagnosis.", provenance: [{ source_family: "ES-1U", source_id: "CP1", route_id: "ETR-D01", level: 1 }] }],
+  examination_agenda: [
+    { topic_id: "ET43-01", topic_name: "Client Needs", md_id: "MD43-001", md_label: "Material client payment needs", unresolved_determination: "Whether evidence is sufficient.", boundary_ceiling: "No diagnosis.", provenance: [{ source_family: "ES-1U", source_id: "CP1", route_id: "ETR-D01", level: 1 }] },
+    { topic_id: "ET43-02", topic_name: "Client value", md_id: "MD43-004", md_label: "Client value framing", unresolved_determination: "Whether the trade-off framing is sufficient.", boundary_ceiling: "No diagnosis.", provenance: [{ source_family: "ES-1U", source_id: "CP3", route_id: "ETR-D03", level: 1 }] },
+    { topic_id: "ET43-03", topic_name: "Adoption", md_id: "MD43-006", md_label: "Adoption visibility", unresolved_determination: "Whether adoption evidence is sufficient.", boundary_ceiling: "No diagnosis.", provenance: [{ source_family: "ES-1U", source_id: "CP4", route_id: "ETR-D04", level: 1 }] },
+    { topic_id: "ET43-04", topic_name: "Decision use", md_id: "MD43-010", md_label: "Decision traceability", unresolved_determination: "Whether decision evidence is sufficient.", boundary_ceiling: "No diagnosis.", provenance: [{ source_family: "ES-1U", source_id: "CP6", route_id: "ETR-D06", level: 1 }] },
+  ],
 } satisfies CanonicalResult;
 
-function mockApi() {
+function mockApi(liveResult: CanonicalResult = result) {
   vi.spyOn(globalThis, "fetch").mockImplementation((input) => {
     const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
-    const body = url.endsWith("/questionnaire") ? questionnaire : result;
+    const body = url.endsWith("/questionnaire") ? questionnaire : liveResult;
     return Promise.resolve(new Response(JSON.stringify(body), { status: 200, headers: { "Content-Type": "application/json" } }));
   });
 }
@@ -75,10 +80,86 @@ describe("governed product contract", () => {
     mockApi(); history.replaceState({}, "", "/pfi/results/fixture"); render(<App />);
     expect(await screen.findByText("65")).toBeInTheDocument();
     expect(screen.getByText("Established")).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /^Client & Proposition Value:/ })).toHaveAccessibleName(/: 63 out of 100/);
+    const profile = document.querySelector(".illustrative-profile");
+    expect(profile).not.toBeNull();
+    expect(Array.from(profile!.querySelectorAll("small"), (node) => node.textContent)).toEqual(["63", "64", "53", "80", "69", "68", "72", "60"]);
+    expect(Array.from(profile!.querySelectorAll("b"), (node) => node.style.width)).toEqual(["63%", "64%", "53%", "80%", "69%", "68%", "72%", "60%"]);
     expect(document.body.textContent).not.toContain("63.333");
-    for (const dimension of dimensions) expect(screen.getByRole("link", { name: new RegExp(`^${dimension.name}:`) })).toBeInTheDocument();
+    for (const dimension of dimensions) expect(screen.getByText(dimension.name)).toBeInTheDocument();
     expect(screen.getByText("Material client payment needs")).toBeInTheDocument();
+    expect(document.querySelectorAll(".illustrative-observations article")).toHaveLength(3);
+    expect(screen.queryByText("Decision traceability")).not.toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "View all findings →" })).toHaveAttribute("href", "/pfi/results/fixture/agenda");
     expect(document.querySelector("[data-severity], [data-priority], .maturity-band")).toBeNull();
+  });
+
+  it("renders a bounded zero-finding live result without inventing cards", async () => {
+    mockApi({ ...result, examination_agenda: [] }); history.replaceState({}, "", "/pfi/results/fixture"); render(<App />);
+    expect(await screen.findByText("No examination findings were generated.")).toBeInTheDocument();
+    expect(document.querySelectorAll(".illustrative-observations article")).toHaveLength(0);
+    expect(screen.queryByRole("link", { name: "View all findings →" })).not.toBeInTheDocument();
+  });
+
+  it("shows every available finding when the governed set contains fewer than three", async () => {
+    mockApi({ ...result, examination_agenda: result.examination_agenda.slice(0, 2) }); history.replaceState({}, "", "/pfi/results/fixture"); render(<App />);
+    expect(await screen.findByText("Material client payment needs")).toBeInTheDocument();
+    expect(document.querySelectorAll(".illustrative-observations article")).toHaveLength(2);
+    expect(screen.queryByRole("link", { name: "View all findings →" })).not.toBeInTheDocument();
+  });
+
+  it("shows exactly three findings without implying a hidden remainder", async () => {
+    mockApi({ ...result, examination_agenda: result.examination_agenda.slice(0, 3) }); history.replaceState({}, "", "/pfi/results/fixture"); render(<App />);
+    expect(await screen.findByText("Material client payment needs")).toBeInTheDocument();
+    expect(document.querySelectorAll(".illustrative-observations article")).toHaveLength(3);
+    expect(screen.queryByRole("link", { name: "View all findings →" })).not.toBeInTheDocument();
+  });
+
+  it("renders approved QERO language while leaving direct finding language unchanged", async () => {
+    const qerResult: CanonicalResult = {
+      ...result,
+      examination_agenda: [
+        result.examination_agenda[0]!,
+        {
+          topic_id: "ET43-03", topic_name: "Adoption", md_id: "MD43-007",
+          md_label: "Friction-to-adoption relationship",
+          unresolved_determination: "Whether observed client friction and migration/adoption enablement warrant examination as distinct contributors to adoption/utilization behavior.",
+          boundary_ceiling: "No causal attribution.",
+          provenance: [{ source_family: "ES-2", source_id: "CRR43-02", route_id: "ETR-R02", relationship_state: "Disconnect", output_ids: ["QERO-02-D03"] }],
+          executive_outputs: [{
+            output_id: "QERO-02-D03", type: "Disconnect",
+            title: "Client-friction evidence is established without comparable migration enablement.",
+            pfi_sees: "Disconnect: Client-friction evidence is established without comparable migration enablement.",
+            executive_sees: "Management can identify material client friction, but the assessment does not show an equivalent capability for resolving those barriers through migration and adoption enablement.",
+            examination_question: "Examine which recurring friction points have defined owners, resolution paths and evidence of follow-through.",
+            relationship_id: "CRR43-02", relationship_state: "Disconnect",
+          }],
+        },
+      ],
+    };
+    mockApi(qerResult); history.replaceState({}, "", "/pfi/results/fixture"); render(<App />);
+    expect(await screen.findByText("Client-friction evidence is established without comparable migration enablement.")).toBeInTheDocument();
+    expect(screen.getByText("Management can identify material client friction, but the assessment does not show an equivalent capability for resolving those barriers through migration and adoption enablement.")).toBeInTheDocument();
+    expect(screen.queryByText("Friction-to-adoption relationship")).not.toBeInTheDocument();
+    expect(screen.getByText("Material client payment needs")).toBeInTheDocument();
+  });
+
+  it("keeps Stage 1 Direct and ES-4 bindings out of respondent rendering", async () => {
+    const boundResult: CanonicalResult = {
+      ...result,
+      examination_agenda: result.examination_agenda.map((item, index) => index ? item : {
+        ...item,
+        atomic_language_outputs: [{
+          output_id: "ETR-D01",
+          family: "Direct",
+          title: "The view of client payment needs is fragmented.",
+          explanation: "There is no consistent view of the payment needs and workflows that matter across client groups and use cases. Available understanding may depend on individual requests, anecdotes or local knowledge.",
+          examination_direction: "Which client groups and use cases are well understood, and where do needs still depend on individual requests or local knowledge?",
+          protection_classification: "Section-level boundary.",
+        }],
+      }),
+    };
+    mockApi(boundResult); history.replaceState({}, "", "/pfi/results/fixture"); render(<App />);
+    expect(await screen.findByText("Material client payment needs")).toBeInTheDocument();
+    expect(screen.queryByText("The view of client payment needs is fragmented.")).not.toBeInTheDocument();
   });
 });

@@ -62,6 +62,28 @@ export type Provenance = {
   level?: number;
   relationship_state?: string;
   constructs?: string[];
+  output_ids?: string[];
+};
+
+export type ExecutiveOutput = {
+  output_id: string;
+  type: "Alignment" | "Disconnect" | "Higher-order Pattern";
+  title: string;
+  pfi_sees: string;
+  executive_sees: string;
+  examination_question: string;
+  relationship_id: string;
+  relationship_state: string;
+  proposition_id?: string | null;
+};
+
+export type AtomicLanguageOutput = {
+  output_id: string;
+  family: "Direct" | "ES-4";
+  title: string;
+  explanation: string;
+  examination_direction: string;
+  protection_classification: "Section-level boundary." | "Bounded wording." | "Explicit item-level limitation.";
 };
 
 export type AgendaItem = {
@@ -72,6 +94,8 @@ export type AgendaItem = {
   unresolved_determination: string;
   boundary_ceiling: string;
   provenance: Provenance[];
+  executive_outputs?: ExecutiveOutput[];
+  atomic_language_outputs?: AtomicLanguageOutput[];
 };
 
 export type QerEvaluation = {
@@ -79,6 +103,7 @@ export type QerEvaluation = {
   relationship_state: string;
   authorized_relational_object?: string;
   inference_boundary?: string;
+  output_ids?: string[];
 };
 
 export type CanonicalResult = {
@@ -99,6 +124,14 @@ export type CanonicalResult = {
   qer_evaluations: QerEvaluation[];
   active_es4: string[];
   examination_agenda: AgendaItem[];
+  qer_executive_outputs?: ExecutiveOutput[];
+  executive_output_authority?: { registry: string; version: string; sha256: string };
+  direct_es4_language_authority?: {
+    projection: string;
+    version: string;
+    sha256: string;
+    source_sha256: { Direct: string; "ES-4": string };
+  };
 };
 
 export type SessionState = {

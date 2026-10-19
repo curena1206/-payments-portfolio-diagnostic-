@@ -8,6 +8,7 @@ import threading
 import unittest
 
 from server.app import PFIApplication, PFIServer
+from server.qer import evaluate_relationship_states
 from server.report import extract_pdf_text, generate_report
 
 
@@ -110,7 +111,20 @@ class ProductionApplicationTests(unittest.TestCase):
         draft = self.h.save_all(self.h.create(), self.fixture)
         status, result, _ = self.h.request("POST", f"/pfi/api/assessments/{draft['id']}/submit", {"version": draft["version"]})
         self.assertEqual(status, 200); self.assertEqual(result["published_result"], 65); self.assertEqual(result["classification"], "Established")
-        self.assertEqual(len(result["dimension_results"]), 8); self.assertEqual(len(result["published_dimension_results"]), 8); self.assertEqual(len(result["signals"]), 2); self.assertEqual(len(result["examination_agenda"]), 7)
+        self.assertEqual(len(result["dimension_results"]), 8); self.assertEqual(len(result["published_dimension_results"]), 8); self.assertEqual(len(result["signals"]), 2); self.assertEqual(len(result["examination_agenda"]), 12)
+        self.assertEqual(len(result["qer_evaluations"]), 23)
+        self.assertEqual(
+            [
+                output["output_id"]
+                for item in result["examination_agenda"]
+                for output in item.get("atomic_language_outputs", [])
+            ],
+            ["ETR-D01", "E4-03", "E4-04", "E4-05", "E4-07", "ETR-D30", "E4-10"],
+        )
+        self.assertEqual(result["direct_es4_language_authority"]["version"], "1.0.0")
+        disconnects = {item["relationship_id"] for item in result["qer_evaluations"] if item["relationship_state"] == "Disconnect"}
+        self.assertEqual(disconnects, {"CRR43-01", "CRR43-11"})
+        self.assertTrue(any(source["source_family"] == "ES-2" for item in result["examination_agenda"] for source in item["provenance"]))
         status, stored, _ = self.h.request("GET", f"/pfi/api/results/{draft['id']}")
         self.assertEqual(status, 200); self.assertEqual(stored, result)
         status, pdf, headers = self.h.request("GET", f"/pfi/api/results/{draft['id']}/report.pdf")
@@ -132,6 +146,81 @@ class ProductionApplicationTests(unittest.TestCase):
         _, result_b, _ = self.h.request("POST", f"/pfi/api/assessments/{second['id']}/submit", {"version": second["version"]})
         self.assertNotEqual(result_a["composite_full_precision"], result_b["composite_full_precision"])
         self.assertNotEqual(result_a["dimension_results"]["CPV"], result_b["dimension_results"]["CPV"])
+
+    def test_qer_production_path_preserves_scoring_signals_and_es4(self):
+        raw = self.h.app.engine.evaluate_request({"responses": self.fixture})
+        relationship_states = evaluate_relationship_states({
+            construct_id: value if isinstance(value, dict) else {"state": "numeric", "level": value}
+            for construct_id, value in self.fixture.items()
+        })
+        with_qer = self.h.app.engine.evaluate_request({"responses": self.fixture, "relationship_states": relationship_states})
+        for field in ("dimension_results", "composite_full_precision", "published_result", "classification", "signals", "active_es4"):
+            self.assertEqual(with_qer[field], raw[field])
+        self.assertEqual(len(with_qer["qer_evaluations"]), 23)
+        self.assertTrue(any(item["relationship_state"] == "Disconnect" for item in with_qer["qer_evaluations"]))
+        self.assertTrue(any(source["source_family"] == "ES-2" for item in with_qer["examination_agenda"] for source in item["provenance"]))
+
+    def test_qer_structural_na_and_intentional_choice_remain_neutral(self):
+        responses = {construct_id: {"state": "numeric", "level": 5} for construct_id in self.h.app.engine.constructs}
+        responses["BL1"] = {"state": "structural_na"}
+        responses["NS1"] = {"state": "numeric", "level": 5, "path": "intentional_choice"}
+        responses["NS2"] = {"state": "numeric", "level": 5, "path": "intentional_choice"}
+        responses["NS3"] = {"state": "numeric", "level": 5, "path": "intentional_choice"}
+        states = evaluate_relationship_states(responses)
+        self.assertEqual(states["CRR43-01"], "none")
+        self.assertEqual(states["CRR43-16"], "none")
+        self.assertEqual(states["CRR43-17"], "none")
+        result = self.h.app.engine.evaluate_request({"responses": responses, "relationship_states": states})
+        crr12 = next(item for item in result["qer_evaluations"] if item["relationship_id"] == "CRR43-12")
+        self.assertEqual(crr12["relationship_state"], "Terminated")
+        self.assertFalse(crr12["routeable_disconnect"])
+
+    def test_directional_qer_language_survives_convergence_without_changing_direct_or_es4(self):
+        responses = {construct_id: 2 for construct_id in self.h.app.engine.constructs}
+        responses.update({"CP4": 3, "CP5": 3, "PE5": 3, "CG6": 0})
+        draft = self.h.save_all(self.h.create(), responses)
+        status, result, _ = self.h.request("POST", f"/pfi/api/assessments/{draft['id']}/submit", {"version": draft["version"]})
+        self.assertEqual(status, 200)
+
+        qer_by_id = {item["relationship_id"]: item for item in result["qer_evaluations"]}
+        self.assertEqual(qer_by_id["CRR43-02"]["output_ids"], ["QERO-02-D02", "QERO-02-D03"])
+        self.assertEqual(qer_by_id["CRR43-19"]["output_ids"], ["QERO-19-D02", "QERO-19-D03"])
+
+        md7 = next(item for item in result["examination_agenda"] if item["md_id"] == "MD43-007")
+        self.assertEqual([item["output_id"] for item in md7["executive_outputs"]], ["QERO-02-D02", "QERO-02-D03"])
+        self.assertEqual(md7["executive_outputs"][0]["title"], "Adoption evidence is established without comparable migration enablement.")
+        self.assertEqual(md7["executive_outputs"][0]["executive_sees"].strip(), "Management can see material adoption or utilization conditions, but the assessment does not show an equivalent capability for acting on that evidence through migration and enablement.")
+        self.assertNotEqual(md7["executive_outputs"][0]["title"], md7["md_label"])
+
+        md8 = next(item for item in result["examination_agenda"] if item["md_id"] == "MD43-008")
+        self.assertEqual([item["output_id"] for item in md8["executive_outputs"]], ["QERO-19-D02", "QERO-19-D03"])
+
+        approved = {item["output_id"]: item for item in self.h.app.executive_output_registry["objects"]}
+        for output in [*md7["executive_outputs"], *md8["executive_outputs"]]:
+            for field in ("type", "title", "pfi_sees", "executive_sees", "examination_question"):
+                self.assertEqual(output[field], approved[output["output_id"]][field])
+
+        raw = self.h.app.engine.evaluate_request({"responses": responses})
+        for field in ("dimension_results", "composite_full_precision", "published_result", "classification", "signals", "active_es4"):
+            self.assertEqual(result[field], raw[field])
+        direct_or_es4 = [item for item in result["examination_agenda"] if any(source["source_family"] != "ES-2" for source in item["provenance"]) and not any(source["source_family"] == "ES-2" for source in item["provenance"])]
+        self.assertTrue(direct_or_es4)
+        self.assertTrue(all("executive_outputs" not in item for item in direct_or_es4))
+
+        governed_responses = {construct_id: {"state": "numeric", "level": level} for construct_id, level in responses.items()}
+        analytical = self.h.app.engine.evaluate_request({
+            "responses": responses,
+            "relationship_states": evaluate_relationship_states(governed_responses),
+        })
+        stripped_qer = [{key: value for key, value in item.items() if key != "output_ids"} for item in result["qer_evaluations"]]
+        self.assertEqual(stripped_qer, analytical["qer_evaluations"])
+        stripped_agenda = []
+        for item in result["examination_agenda"]:
+            clean = {key: value for key, value in item.items() if key != "executive_outputs"}
+            clean.pop("atomic_language_outputs", None)
+            clean["provenance"] = [{key: value for key, value in source.items() if key != "output_ids"} for source in item["provenance"]]
+            stripped_agenda.append(clean)
+        self.assertEqual(stripped_agenda, analytical["examination_agenda"])
 
     def test_incomplete_malformed_and_invalid_ids_fail_safely(self):
         draft = self.h.create()

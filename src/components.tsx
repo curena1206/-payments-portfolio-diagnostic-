@@ -4,7 +4,7 @@ import type { CanonicalResult, Dimension } from "./types";
 
 export function Shell({ children }: PropsWithChildren) {
   const { pathname } = useLocation();
-  const frozenSurface = pathname === "/" || pathname === "/assessment" || pathname === "/illustrative-results";
+  const frozenSurface = pathname === "/" || pathname === "/assessment" || pathname === "/illustrative-results" || /^\/results\/[^/]+$/.test(pathname);
   if (frozenSurface) return <><a className="skip-link" href="#main">Skip to main content</a><main id="main">{children}</main></>;
   return (
     <>
