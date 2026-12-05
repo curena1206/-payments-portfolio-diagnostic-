@@ -1,0 +1,27 @@
+discovery_identity,feedback_variant,qualifying_conditions,provenance,maturity_purpose,approval_status,implementation_status,evidence_resolution
+BD-CPV-01,CP1 Direct Level 0,CP1=L0 numeric,ETR-D01,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-01,CP1 Direct Level 1,CP1=L1 numeric,ETR-D01,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-01,CP1 enriched Level 0,CP1=L0 AND CP2=L3–L5 AND NS1=L3–L5,QERO-01-D04 → BD-CPV-01,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-01,CP1 enriched Level 1,CP1=L1 AND CP2=L3–L5 AND NS1=L3–L5,QERO-01-D04 → BD-CPV-01,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-02,CP2 Direct Levels 0–1,CP2=L0 or L1 numeric,ETR-D02,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-02,CP2 enriched Level 0,CP2=L0 AND CP1=L4–L5; NS1 unconstrained,QERO-01-D02 → BD-CPV-02,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-02,CP2 enriched Level 1,CP2=L1 AND CP1=L4–L5; NS1 unconstrained,QERO-01-D02 → BD-CPV-02,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-03,CP3 Direct Level 0,CP3=L0 numeric,ETR-D03,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-03,CP3 Direct Level 1,CP3=L1 numeric,ETR-D03,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-03,CP3 enriched Level 0,CP3=L0 AND RM2=L3–L5 AND MC5=L3–L5,QERO-04-D04 → BD-CPV-03,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-03,CP3 enriched Level 1,CP3=L1 AND RM2=L3–L5 AND MC5=L3–L5,QERO-04-D04 → BD-CPV-03,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-04,CP4 Direct Level 0,CP4=L0 numeric,ETR-D04,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-04,CP4 Direct Level 1,CP4=L1 numeric,ETR-D04,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-04,CP4 enriched Level 0,CP4=L0 AND CG6=L4–L5 through QERO-02-D04 and/or QERO-19-D04,QERO-02-D04 and/or QERO-19-D04 → BD-CPV-04,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-04,CP4 enriched Level 1,CP4=L1 AND CG6=L4–L5 through QERO-02-D04 and/or QERO-19-D04,QERO-02-D04 and/or QERO-19-D04 → BD-CPV-04,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-05,CP5 Direct Level 0,CP5=L0 numeric,ETR-D05,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-05,CP5 Direct Level 1,CP5=L1 numeric,ETR-D05,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-05,CP5 enriched Level 0,CP5=L0 AND CP4=L0/L1 AND CG6=L4–L5 through QERO-02-D04,QERO-02-D04 → BD-CPV-05,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,FOUNDER-APPROVED WORDING CORRECTION — EVIDENCE CONCERN RESOLVED
+BD-CPV-05,CP5 enriched Level 1,CP5=L1 AND CP4=L0/L1 AND CG6=L4–L5 through QERO-02-D04,QERO-02-D04 → BD-CPV-05,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-06,CP6 Direct Level 0,CP6=L0 numeric,ETR-D06,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-CPV-06,CP6 Direct Level 1,CP6=L1 numeric,ETR-D06,Levels 0–1: area worth examining,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-ES4-02,ES4-02 exact Level 2,CP4=L2 AND CP5=L2 AND CG6=L2; all applicable,E4-02 → BD-ES4-02,Level 2: improve or better connect existing practices,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+BD-ES4-02,IMP-01 improvement opportunity,"CP4, CP5, CG6 numeric L2–L5; at least two L3–L5; at least one L2/L3; exact all-L2 remains E4-02",IMP-01 extends BD-ES4-02,Levels 2–3: improve or better connect existing practices,FOUNDER-APPROVED,NOT IMPLEMENTED,FOUNDER-APPROVED WORDING CORRECTION — EVIDENCE CONCERN RESOLVED
+L25-ADV-01,ADV-01 existing-client expansion,CP4=L4/L5 AND CG4=L4/L5; CP6 optional and does not activate,ADV-01,Levels 4–5: explore additional value,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+L25-ADV-01,ADV-01 with CP6 enrichment,CP4=L4/L5 AND CG4=L4/L5 AND CP6=L4/L5,ADV-01; CP6 optional enrichment,Levels 4–5: explore additional value,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
+L25-ADV-02,ADV-02 effective client enablement practices,CP4=L4/L5 AND CP5=L4/L5 AND CG6=L4/L5,ADV-02,Levels 4–5: explore additional value,FOUNDER-APPROVED,NOT IMPLEMENTED,UNCHANGED FROM v1.0.0
