@@ -1,0 +1,13 @@
+record_range,discovery,states,form_count,status,provenance,decision
+GMC-A01:A04,BD-GMC-01,"GM1 L0/L1; Direct only when QERO-05-D02 does not qualify, otherwise GM2-enriched",4,FOUNDER-APPROVED NOT IMPLEMENTED,"ETR-D07;QERO-05-D02","Verbatim supplied wording"
+GMC-A05:A12,BD-GMC-02,"GM2 L0/L1; none/A/B/C",8,FOUNDER-APPROVED NOT IMPLEMENTED,"ETR-D08;QERO-05-D04;QERO-18-D02;QERO-18-D03","Verbatim supplied wording"
+GMC-P01:P08,BD-GMC-02,"GM2 L0/L1; AB/AC/BC/ABC",8,FOUNDER-APPROVED NOT IMPLEMENTED,"QERO-05-D04;QERO-18-D02;QERO-18-D03","One deterministic combined form per state"
+GMC-P09:P24,BD-GMC-03,"GM3 L0/L1; none/D/R/P/DR/DP/RP/DRP",16,FOUNDER-APPROVED NOT IMPLEMENTED,"ETR-D09;QERO-03-D02;QERO-05-D03;QERO-23-D02","One deterministic form per state; P11–P12 questions avoid assuming portfolio review records"
+GMC-P25:P28,BD-GMC-04,"GM4 L0/L1; direct or NS2-enriched",4,FOUNDER-APPROVED NOT IMPLEMENTED,"ETR-D10;QERO-16-D02","Questions test which evidence could affect scope, timing or approval"
+GMC-P29:P30,BD-GMC-05,"GM5 L0/L1",2,FOUNDER-APPROVED NOT IMPLEMENTED,ETR-D11,"Questions distinguish interpretation from any resulting requirement, ownership or decision"
+GMC-P31,BD-GMC-03,"GM2=L2 AND GM3=L2",1,FOUNDER-APPROVED NOT IMPLEMENTED,E4-03,"Independent Level-2 activation; asks when an escalated risk merits a portfolio decision"
+GMC-P32,L25-ADV-03,"GM2/GM3/GM4 each L4-L5",1,FOUNDER-APPROVED NOT IMPLEMENTED,L25-ADV-03,"Higher-maturity exploration"
+GMC-P33:P36,BD-XD-03,"D02;D03;D02+D03;D04",4,FOUNDER-APPROVED NOT IMPLEMENTED,"QERO-06-D02/D03/D04","Independent cross-dimensional discovery; questions test links among obligations, change decisions and controls"
+DEFER-E406,BD-ES4-06,"NS2=L2 AND GM4=L2",1,DEFERRED TO PFSR,E4-06,"Authoritative PFSR ownership"
+DEFER-E407,BD-ES4-07,"PE4=L2 AND PE7=L2 AND GM2=L2",1,DEFERRED TO PEAR,E4-07,"Authoritative PEAR ownership"
+
